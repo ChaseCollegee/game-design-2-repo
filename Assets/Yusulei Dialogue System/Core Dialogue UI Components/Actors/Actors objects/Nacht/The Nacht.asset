@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93fe22ae93b2a434488d4942252ba2f3, type: 3}
+  m_Name: The Nacht
+  m_EditorClassIdentifier: Assembly-CSharp::Actor
+  dialogueActor: {fileID: 2262063886723914717, guid: 72dc8d8d755c74541afed60f93a23b0e, type: 3}
+  actorList: {fileID: 11400000, guid: f9c281fc71b00e944ab972e8249e9a30, type: 2}
+  actorName: The Nacht
+  actorSprites:
+  - {fileID: 21300000, guid: eba111e3eb2ff574fa24fb306086281e, type: 3}

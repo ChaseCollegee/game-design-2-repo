@@ -1,0 +1,357 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8489634514378398024
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 597020351ccabee438cf0cc0502eed10
+  editorPosition: {x: 1823, y: 433}
+  dialogue: Farewell, helper of Kokobo.
+  dialogueOptions:
+  - optionText: Finish
+    onExecute:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 11400000, guid: be41fe14f3457ed4d87682c63fe62d99, type: 2}
+          m_TargetAssemblyTypeName: TeleporterSO, Assembly-CSharp
+          m_MethodName: TeleportToLocation
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    nextNode: {fileID: 0}
+  actor: {fileID: 11400000, guid: 7436b8e2f3cc0f646a6d44c20e84deb2, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 0}
+--- !u!114 &-7368794233949918324
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 95937999c8267bf4c9a22e15fbd4da37
+  editorPosition: {x: 919, y: 433}
+  dialogue: No? You best watch your filthy running mouth in my presence.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 7436b8e2f3cc0f646a6d44c20e84deb2, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -2299588003248085598}
+--- !u!114 &-6367526793804726670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: f3cebefb5b3780b4a9989399175e7c26
+  editorPosition: {x: 1198.6754, y: 203.00003}
+  dialogue: What is this? You helped protect her home, and she's promised that I
+    would give you a reward?
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 7436b8e2f3cc0f646a6d44c20e84deb2, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 4000403136702175053}
+--- !u!114 &-3239192723819534005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 7cba9151d53a13745affba5b522887d9
+  editorPosition: {x: 585, y: 433}
+  dialogue: For your work, I shall make you...
+  dialogueOptions:
+  - optionText: No!
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
+    nextNode: {fileID: -7368794233949918324}
+  - optionText: Keep Listening
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
+    nextNode: {fileID: 5838930433501588086}
+  actor: {fileID: 11400000, guid: 7436b8e2f3cc0f646a6d44c20e84deb2, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 0}
+--- !u!114 &-2299588003248085598
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 4efe31d053691be48b70db839451e433
+  editorPosition: {x: 1221, y: 433}
+  dialogue: If you do not wish to associate yourself with me, then I shall simply
+    return you to where you once came from.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 7436b8e2f3cc0f646a6d44c20e84deb2, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 8346715486882781870}
+--- !u!114 &-2267545656899277101
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: cb2e11fe2d8e4154d979b95fe741ff1d
+  editorPosition: {x: 273, y: 203}
+  dialogue: Well come... Who may you be, intruding into my domain?
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 7436b8e2f3cc0f646a6d44c20e84deb2, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 1536604465614706982}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdbcfb4090ef21c49abb826b04611106, type: 3}
+  m_Name: Nacht Speech
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueGraph
+  list: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
+  conversationName: Nacht Speech
+  entryNode: {fileID: -2267545656899277101}
+  nodes:
+  - {fileID: -2267545656899277101}
+  - {fileID: 1536604465614706982}
+  - {fileID: 1834190687392679849}
+  - {fileID: -6367526793804726670}
+  - {fileID: 4000403136702175053}
+  - {fileID: -3239192723819534005}
+  - {fileID: -7368794233949918324}
+  - {fileID: -2299588003248085598}
+  - {fileID: 8346715486882781870}
+  - {fileID: -8489634514378398024}
+  - {fileID: 5838930433501588086}
+  - {fileID: 4449220963972696254}
+--- !u!114 &1536604465614706982
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 599f8282fb3812841a5dc1d7f60dc3e9
+  editorPosition: {x: 570, y: 203}
+  dialogue: You introduce yourself, mentioning Kokobo's name.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 1834190687392679849}
+--- !u!114 &1834190687392679849
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: fb180641e888d1d48bed9d6766c1ae43
+  editorPosition: {x: 865, y: 203}
+  dialogue: That insolent little girl. I didn't give her the authority to send guests
+    my way whenever she pleases.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 7436b8e2f3cc0f646a6d44c20e84deb2, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -6367526793804726670}
+--- !u!114 &4000403136702175053
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 8203d7dbcd21c704a9d0ae1c659f7c0d
+  editorPosition: {x: 273, y: 420}
+  dialogue: I suppose I'll have no other choice but to oblige. She may be a foolish
+    brat, but without her, I would not have been able to conquer as much as I have.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 7436b8e2f3cc0f646a6d44c20e84deb2, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -3239192723819534005}
+--- !u!114 &4449220963972696254
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: fe03283a37ebcec45a949a3891989160
+  editorPosition: {x: 1208, y: 706}
+  dialogue: Journey well, helper of Kokobo.
+  dialogueOptions:
+  - optionText: Finish
+    onExecute:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 11400000, guid: be41fe14f3457ed4d87682c63fe62d99, type: 2}
+          m_TargetAssemblyTypeName: TeleporterSO, Assembly-CSharp
+          m_MethodName: TeleportToLocation
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    nextNode: {fileID: 0}
+  actor: {fileID: 11400000, guid: 7436b8e2f3cc0f646a6d44c20e84deb2, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 0}
+--- !u!114 &5838930433501588086
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 0cc8db03c01758e499de6d1ac43f9dce
+  editorPosition: {x: 919, y: 706}
+  dialogue: I shall make you a grandiose weapon infused with my strength. If you
+    continue to aid others like how you did Kokobo, I do hope this weapon will be
+    of great use to you.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 7436b8e2f3cc0f646a6d44c20e84deb2, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 4449220963972696254}
+--- !u!114 &8346715486882781870
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 6bc9c5c5d1d8ed24f8c78dc345740847
+  editorPosition: {x: 1522, y: 433}
+  dialogue: You should be glad I won't kill you after you interrupted me. I shall
+    grant you a fraction of my strength as a small parting gift.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 7436b8e2f3cc0f646a6d44c20e84deb2, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -8489634514378398024}

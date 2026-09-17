@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a1f8662d07300146aac9778f18fd7de, type: 3}
+  m_Name: Test 1
+  m_EditorClassIdentifier: Assembly-CSharp::Conversation
+  conversationName: Test 1
+  conversationDataList:
+  - dialogue: My name is Lei-Lei. I was once blessed with the Blind Soul that granted
+      me abilities to protect.
+    dialogueOptions: []
+    actor: {fileID: 11400000, guid: 45249dc01aad8774f9220da1c8be5be2, type: 2}
+    actorPortraitIndex: 0
+    audioClip: {fileID: 0}
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
+  - dialogue: Now, I am free... I can love now, and I choose to dedicate my newfound
+      powers to protect myself and the one I hold dearest to my heart.
+    dialogueOptions:
+    - optionText: What else?
+      onExecute:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 11400000, guid: 90b7a8d534c2c8e4a98b8ff7e750a149, type: 2}
+            m_TargetAssemblyTypeName: InteractionListSO, Assembly-CSharp
+            m_MethodName: AddToInteractionDataList
+            m_Mode: 2
+            m_Arguments:
+              m_ObjectArgument: {fileID: 11400000, guid: 564cc000940ee8746b8125491753cf77, type: 2}
+              m_ObjectArgumentAssemblyTypeName: InteractionData, Assembly-CSharp
+              m_IntArgument: 0
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+      nextConversation: {fileID: 11400000, guid: 0bee55c7196302843bbdc1eacca72a77, type: 2}
+    - optionText: Done
+      onExecute:
+        m_PersistentCalls:
+          m_Calls: []
+      nextConversation: {fileID: 0}
+    actor: {fileID: 11400000, guid: 45249dc01aad8774f9220da1c8be5be2, type: 2}
+    actorPortraitIndex: 0
+    audioClip: {fileID: 0}
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []

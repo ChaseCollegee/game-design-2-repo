@@ -1,0 +1,21 @@
+1. put the dialogue graph manager onto the root dialogue manager object
+	1.5 fill in the fields
+
+2. right click in the project window -> create -> Yusulei Dialogue System -> Dialogue -> New Dialogue Graph
+
+3. double click your newq dialogue graph and then set up the dialogue tree.
+   you can right click in the Dialogue Graph window and create a new dialogue node.
+   The "In" and "Next" tabs in a dialogue node can be dragged so that they can link to other nodes.
+
+4. uhhhh make sure you create actors so that the player knows who is talking in the dialogue
+
+
+If you have questions dm me on discord @yusulei
+
+I made the dialogue system MYSELF with minimal use of AI (i got stuck on one part and asked Claude to help me realize something)
+The only part that's fully AI is this node-based system, but it just takes my original work and creates a format that's
+more readable (the node graph). The code is still all still mine and should be pretty easy to read.
+
+You can always use the non-node system, but it's way easier to use the node-system.
+
+YUSULEI OUT!

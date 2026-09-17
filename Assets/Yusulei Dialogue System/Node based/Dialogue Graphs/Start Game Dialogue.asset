@@ -1,0 +1,193 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7213824346817611323
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: a0ac6d365ccf65c459e54cdf4ce84792
+  editorPosition: {x: 832, y: 257}
+  dialogue: If you help me, I'll give you plenty of rewards! I have guns, bullets,
+    whatever you need!
+  dialogueOptions:
+  - optionText: Why do you have guns and bullets?
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
+    nextNode: {fileID: -6614433091642920503}
+  actor: {fileID: 11400000, guid: 52b35343091d54f4fa31681919899a10, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 0}
+--- !u!114 &-6614433091642920503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 9fb70685b697243458340147e70b3ff9
+  editorPosition: {x: 1135, y: 270}
+  dialogue: Focus, wanderer! Is that really what you should concern yourself with
+    right now!?
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 52b35343091d54f4fa31681919899a10, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 1972913931912656608}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdbcfb4090ef21c49abb826b04611106, type: 3}
+  m_Name: Start Game Dialogue
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueGraph
+  list: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
+  conversationName: Start Game Dialogue
+  entryNode: {fileID: 4679457046999767882}
+  nodes:
+  - {fileID: 4679457046999767882}
+  - {fileID: 4686433523368220759}
+  - {fileID: -7213824346817611323}
+  - {fileID: -6614433091642920503}
+  - {fileID: 1972913931912656608}
+  - {fileID: 6290927628080987881}
+--- !u!114 &1972913931912656608
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 4efd4a11883b27947afa63b70457c048
+  editorPosition: {x: 1450, y: 270}
+  dialogue: As I was saying, there are a group of monsters on their way! Please help
+    me! I'll be waiting here for your return, so go on!
+  dialogueOptions:
+  - optionText: Start Game
+    onExecute:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 11400000, guid: 90b7a8d534c2c8e4a98b8ff7e750a149, type: 2}
+          m_TargetAssemblyTypeName: InteractionListSO, Assembly-CSharp
+          m_MethodName: AddToInteractionDataList
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 11400000, guid: 70e1122a565bb18419e75737837ecd68, type: 2}
+            m_ObjectArgumentAssemblyTypeName: InteractionData, Assembly-CSharp
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    nextNode: {fileID: 0}
+  actor: {fileID: 11400000, guid: 52b35343091d54f4fa31681919899a10, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 6290927628080987881}
+--- !u!114 &4679457046999767882
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 61ba0bedd2f9e3949af1b247b9446377
+  editorPosition: {x: 126.45004, y: 256.50003}
+  dialogue: Please, you gotta help me!
+  dialogueOptions:
+  - optionText: What's wrong?
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
+    nextNode: {fileID: 4686433523368220759}
+  actor: {fileID: 11400000, guid: 52b35343091d54f4fa31681919899a10, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 0}
+--- !u!114 &4686433523368220759
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 57c697d628c57f742bdfb781db36333e
+  editorPosition: {x: 524, y: 257}
+  dialogue: A group of monsters are on their way to destory my home! I can't defend
+    it all on my own!
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 52b35343091d54f4fa31681919899a10, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -7213824346817611323}
+--- !u!114 &6290927628080987881
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 060418b7f9bb7d34a931e528dec232b7
+  editorPosition: {x: 1758, y: 270}
+  dialogue: You can talk to Kokobo again to access her shop.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 0}

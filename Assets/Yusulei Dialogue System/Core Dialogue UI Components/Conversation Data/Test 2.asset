@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a1f8662d07300146aac9778f18fd7de, type: 3}
+  m_Name: Test 2
+  m_EditorClassIdentifier: Assembly-CSharp::Conversation
+  conversationName: Test 2
+  conversationDataList:
+  - dialogue: What else?
+    dialogueOptions: []
+    actor: {fileID: 11400000, guid: 45249dc01aad8774f9220da1c8be5be2, type: 2}
+    actorPortraitIndex: 0
+    audioClip: {fileID: 0}
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
+  - dialogue: Well... There's nothing that special about me. I enjoy staring at my
+      love, and I'm working hard at waking him up from his deep slumber.
+    dialogueOptions: []
+    actor: {fileID: 11400000, guid: 45249dc01aad8774f9220da1c8be5be2, type: 2}
+    actorPortraitIndex: 0
+    audioClip: {fileID: 0}
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
