@@ -60,19 +60,34 @@ public class GraphDialogueManager : MonoBehaviour
         inputNextDialogue.action.performed -= Next;
     }
 
+    void Start()
+    {
+        if (currentGraph != null)
+        {
+            // if the player was in a dialogue when the scene reloaded, restore it
+            if (currentNode == null)
+            {
+                // start the whatever dialogue was already in the inspector
+                // mainly used for testing. the else is more likely to run
+                TriggerDialogue(currentGraph);  
+            }
+            else
+            {
+                DisplayNode(currentGraph.entryNode);
+            }
+        }
+    }
+
     #region dialogue triggering/continuation
     public void TriggerDialogue(DialogueGraph graph)
     {
         if (graph == null || graph.entryNode == null)
         {
-            Debug.LogWarning("Tried to trigger a DialogueGraph with no entry node!");
+            Debug.LogWarning("Tried to trigger a DialogueGraph with no entry node");
             return;
         }
 
         onEnterDialogue?.Invoke();
-
-        _claim = inputModes.AcquireMap("Enter Dialogue"); // disable player input
-        Cursor.lockState = CursorLockMode.None;
 
         currentGraph = graph;
         dialoguePanel.SetActive(true);
@@ -80,7 +95,7 @@ public class GraphDialogueManager : MonoBehaviour
         inDialogue = true;
 
         DisplayNode(graph.entryNode);
-        Debug.Log("Dialogue Triggered");
+        _claim = inputModes.AcquireMap("Enter Dialogue"); // disable player input
     }
 
     // Shows a node's dialogue/actor/portrait, fires its event, and shows options if it has any.
@@ -190,6 +205,7 @@ public class GraphDialogueManager : MonoBehaviour
     }
     #endregion
 
+    // this method runs when the player finishes a dialogue
     public void DialogueEnd()
     {
         inDialogue = false;
@@ -208,6 +224,7 @@ public class GraphDialogueManager : MonoBehaviour
         Debug.Log("Dialogue Finished. Disabling.");
     }
 
+    // destroys all the option buttons in the options panel and clears the list
     void DestroyOptions()
     {
         foreach (GameObject optionButton in optionButtons)

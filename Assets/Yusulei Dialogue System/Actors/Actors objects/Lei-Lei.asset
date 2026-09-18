@@ -12,7 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93fe22ae93b2a434488d4942252ba2f3, type: 3}
   m_Name: Lei-Lei
   m_EditorClassIdentifier: Assembly-CSharp::Actor
+  dialogueActor: {fileID: 0}
   actorList: {fileID: 11400000, guid: f9c281fc71b00e944ab972e8249e9a30, type: 2}
   actorName: Lei-Lei
   actorSprites:
-  - {fileID: 0}
+  - {fileID: 21300000, guid: 7c57ab4b34d2301488ca34f1cf48f188, type: 3}

@@ -106,30 +106,46 @@ public class DialogueNodeView : UnityEditor.Experimental.GraphView.Node
         }
     }
 
-    private void BuildOptionRow(int index)
+private void BuildOptionRow(int index)
+{
+    var row = new VisualElement();
+    row.style.flexDirection = FlexDirection.Row;
+    row.style.alignItems = Align.Center;
+    row.style.maxWidth = Length.Percent(100);
+
+    var textField = new TextField { multiline = true };
+    textField.style.flexGrow = 1;
+    textField.style.flexShrink = 1;   // UIElements defaults this to 0
+    textField.style.minWidth = 0;     // min-width:auto blocks shrinking
+    textField.style.whiteSpace = WhiteSpace.Normal;  // wrap instead of run off
+    textField.BindProperty(serializedNode.FindProperty("dialogueOptions")
+        .GetArrayElementAtIndex(index)
+        .FindPropertyRelative("optionText"));
+
+    // the inner input element lays out separately and needs the same treatment
+    VisualElement input = textField.Q(TextField.textInputUssName);
+    if (input != null)
     {
-        var row = new VisualElement();
-        row.style.flexDirection = FlexDirection.Row;
-        row.style.alignItems = Align.Center;
-
-        var textField = new TextField();
-        textField.style.flexGrow = 1;
-        textField.BindProperty(serializedNode.FindProperty("dialogueOptions")
-            .GetArrayElementAtIndex(index)
-            .FindPropertyRelative("optionText"));
-
-        var removeButton = new Button(() => RemoveOption(index)) { text = "X" };
-
-        Port port = InstantiatePort(Orientation.Horizontal, Direction.Output, Port.Capacity.Single, typeof(bool));
-        port.portName = "";
-        port.userData = index; // which option this port belongs to
-        optionPorts.Add(port);
-
-        row.Add(textField);
-        row.Add(removeButton);
-        row.Add(port);
-        optionsContainer.Add(row);
+        input.style.minWidth = 0;
+        input.style.flexShrink = 1;
+        input.style.whiteSpace = WhiteSpace.Normal;
     }
+
+    var removeButton = new Button(() => RemoveOption(index)) { text = "X" };
+    removeButton.style.flexShrink = 0;  // never squash the button
+
+    Port port = InstantiatePort(Orientation.Horizontal, Direction.Output, Port.Capacity.Single, typeof(bool));
+    port.portName = "";
+    port.userData = index;
+    port.style.flexShrink = 0;          // or the port itself gets squashed to nothing
+
+    optionPorts.Add(port);
+
+    row.Add(textField);
+    row.Add(removeButton);
+    row.Add(port);
+    optionsContainer.Add(row);
+}
 
     // ---------- option add/remove ----------
 

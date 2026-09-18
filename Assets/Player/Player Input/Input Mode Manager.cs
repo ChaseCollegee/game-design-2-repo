@@ -52,7 +52,6 @@ public class InputModeManager : MonoBehaviour
         // CRUDE FIX FOR LOCKING CURSOR WHENEVER IT SWITCHES BACK TO PLAYER
         if (map == baseMap)
         {
-            Cursor.lockState = CursorLockMode.Locked;
         }
 
         return claim;
@@ -63,11 +62,11 @@ public class InputModeManager : MonoBehaviour
         if (_claims.Remove(claim)) Apply();
         
         // CRUDE FIX FOR LOCKING CURSOR WHENEVER IT SWITCHES BACK TO PLAYER
-        if (currentMap == baseMap)
-        {
-            Debug.Log("Current map = " + currentMap);
-            Cursor.lockState = CursorLockMode.Locked;
-        }
+        // if (currentMap == baseMap)
+        // {
+        //     Debug.Log("Current map = " + currentMap);
+        //     Cursor.lockState = CursorLockMode.Locked;
+        // }
     }
 
     private void Apply()
@@ -76,6 +75,7 @@ public class InputModeManager : MonoBehaviour
         var target = _claims.Count > 0 ? _claims[^1].Map : baseMap;
         if (playerInput.currentActionMap?.name != target)
             playerInput.SwitchCurrentActionMap(target);
+        Debug.Log("Current map = " + currentMap);
     } 
 
     #region old
