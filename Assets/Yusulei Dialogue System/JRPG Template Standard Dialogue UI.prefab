@@ -90,7 +90,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &2574730914222299916
 RectTransform:
   m_ObjectHideFlags: 0
@@ -439,6 +439,8 @@ MonoBehaviour:
   m_FlexibleWidth: -1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
+  m_MaxWidth: -1
+  m_MaxHeight: -1
 --- !u!1 &962110038238902292
 GameObject:
   m_ObjectHideFlags: 0
@@ -782,6 +784,8 @@ MonoBehaviour:
   m_FlexibleWidth: 1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
+  m_MaxWidth: -1
+  m_MaxHeight: -1
 --- !u!114 &1575737754139450167
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -867,7 +871,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1144,6 +1148,8 @@ MonoBehaviour:
   m_FlexibleWidth: 1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
+  m_MaxWidth: -1
+  m_MaxHeight: -1
 --- !u!114 &8415940298551963967
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1179,12 +1185,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: One brings shadow, one brings light; you are the light One brings shadow,
-    one brings light; you are the light One brings shadow, one brings light; you
-    are the light One brings shadow, one brings light; you are the light
+  m_text: One brings shadow, one brings light; you are the light One brings shadow, one brings light; you are the light One brings shadow, one brings light; you are the light One brings shadow, one brings light; you are the light
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 9aab96ce4525bf0449ad2aae12df1f4d, type: 2}
-  m_sharedMaterial: {fileID: -1339975247196868156, guid: 9aab96ce4525bf0449ad2aae12df1f4d, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1231,7 +1235,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1503,6 +1507,8 @@ MonoBehaviour:
   m_FlexibleWidth: -1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
+  m_MaxWidth: -1
+  m_MaxHeight: -1
 --- !u!1 &3628538654605275316
 GameObject:
   m_ObjectHideFlags: 0
@@ -1645,6 +1651,8 @@ MonoBehaviour:
   m_FlexibleWidth: -1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
+  m_MaxWidth: -1
+  m_MaxHeight: -1
 --- !u!114 &6944397331102265847
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1667,8 +1675,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Continue
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 9aab96ce4525bf0449ad2aae12df1f4d, type: 2}
-  m_sharedMaterial: {fileID: -1339975247196868156, guid: 9aab96ce4525bf0449ad2aae12df1f4d, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1715,7 +1723,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -2311,10 +2319,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 6879560559557315307}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 9, y: -43.8}
-  m_SizeDelta: {x: 403.53, y: 39.8}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
 --- !u!222 &8990026682711331378
 CanvasRenderer:
@@ -2359,6 +2367,8 @@ MonoBehaviour:
   m_FlexibleWidth: -1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
+  m_MaxWidth: -1
+  m_MaxHeight: -1
 --- !u!114 &7482731742213707977
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2381,8 +2391,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Nescion, Warrior of Darkness
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 9aab96ce4525bf0449ad2aae12df1f4d, type: 2}
-  m_sharedMaterial: {fileID: -1339975247196868156, guid: 9aab96ce4525bf0449ad2aae12df1f4d, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2429,7 +2439,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -2489,7 +2499,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 1, y: 0.5}
   m_AnchoredPosition: {x: 103, y: 95.5}
-  m_SizeDelta: {x: 221.53, y: 43.8}
+  m_SizeDelta: {x: 0, y: 43.8}
   m_Pivot: {x: 0, y: 0}
 --- !u!222 &3407654622600208481
 CanvasRenderer:
@@ -2723,6 +2733,8 @@ MonoBehaviour:
   m_FlexibleWidth: -1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
+  m_MaxWidth: -1
+  m_MaxHeight: -1
 --- !u!1 &6958893923786089628
 GameObject:
   m_ObjectHideFlags: 0
@@ -2898,6 +2910,8 @@ MonoBehaviour:
   m_FlexibleWidth: -1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
+  m_MaxWidth: -1
+  m_MaxHeight: -1
 --- !u!1 &7769616882057804756
 GameObject:
   m_ObjectHideFlags: 0

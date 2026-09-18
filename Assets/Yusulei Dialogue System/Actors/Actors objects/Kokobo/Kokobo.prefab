@@ -9,7 +9,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3676937844051230646}
-  - component: {fileID: 4616255108727954748}
   - component: {fileID: 4006230260704498936}
   - component: {fileID: 8699587674289185011}
   m_Layer: 0
@@ -35,19 +34,6 @@ Transform:
   - {fileID: 6381816708060217104}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
---- !u!114 &4616255108727954748
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6863216104853525859}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 07e63d3bdbe8d4443b311def81d4786b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Billboard
-  lockY: 1
 --- !u!114 &4006230260704498936
 MonoBehaviour:
   m_ObjectHideFlags: 0
