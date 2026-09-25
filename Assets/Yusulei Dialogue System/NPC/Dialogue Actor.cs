@@ -9,6 +9,8 @@ public class DialogueActor : MonoBehaviour, IInteractable
     public DialogueGraph dialogueGraph;
     public DialogueManagerSO dialogueManagerSO;
 
+    // allows the player to interact with the dialogue actor 
+    // and trigger a dialogue graph
     public bool Interact()
     {
         if (useDialogueGraph)
@@ -22,15 +24,20 @@ public class DialogueActor : MonoBehaviour, IInteractable
         return true;
     }
 
+    // gets the dialogue graph from the dialgoue graph dictionary in DialogueGraphList
+    // and sets the dialogue actor's current dialogue graph to the one found.
+    // if nothing is found, the dialogue graph will be set to null
     public void ChangeDialogue(string dialogueName)
     {
         Debug.Log("About to change dialogue");
         if (dialogueGraphList != null)
         {
-            Debug.Log("Dialogue list was not null. continuing");
             dialogueGraphList.TryGetGraph(dialogueName, out DialogueGraph graph);
             dialogueGraph = graph;
-            Debug.Log("Dialogue graph: " + graph + ". in actuality, it became " + dialogueGraph);
+        }
+        else
+        {
+            dialogueGraph = null;
         }
     }
 }

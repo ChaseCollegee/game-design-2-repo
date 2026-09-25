@@ -8,7 +8,8 @@ using UnityEngine.InputSystem;
 public class DialogueManager : MonoBehaviour
 {
     [Header("input")]
-    public InputActionReference inputNextDialogue;
+    public InputActionReference inputNextDialogue; // the input action that Next() should subscribe to
+                                                   // lets us press 'E' to trigger next dialogue
 
     [Header("References")]
     public DialogueManagerSO dialogueManagerSO;
@@ -56,6 +57,9 @@ public class DialogueManager : MonoBehaviour
     }
 
     #region dialogue triggering/continuation
+    
+    // display the dialogue ui
+    // also plays the first dialogue index    
     void DisplayDialogue(ConversationData conversation)
     {
         dialogueTextBox.text = conversation.dialogue;
@@ -77,6 +81,9 @@ public class DialogueManager : MonoBehaviour
         dialogueManagerSO.TriggerTypeWriterEffect(conversation.dialogue);
     }
 
+    // triggers the next dialogue in the current conversation
+    // mainly used when the player clicks on a player option
+    // and needs to be redirected to another branch
     public void TriggerDialogue(Conversation conversation)
     {
         currentIndex = 0;
@@ -90,7 +97,8 @@ public class DialogueManager : MonoBehaviour
         DisplayDialogue(convData);
     }
 
-    // put in usual next button ui or used in Player Input
+    // put in usual next button ui or used in Player Input.
+    // Triggers the next dialogue in the current conversation
     public void NextDialogue()
     {
         if (!inDialogue) return;

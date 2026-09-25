@@ -37,11 +37,13 @@ public class ConversationData
     [Header("Events")]
     public UnityEvent onExecute;
 
+    // checks if a conversation node has dialogue options
     public bool HasDialogueOptions()
     {
         return dialogueOptions.Count > 0;
     }
 
+    // returns the desired portrait of the actor for this conversation data
     public Sprite GetDesiredPortrait()
     {
         Sprite sprite = actor.actorSprites[actorPortraitIndex];
@@ -49,11 +51,13 @@ public class ConversationData
         return actor.actorSprites[actorPortraitIndex];
     }
 
-    public string GetActorName()
+    // returns the name of the actor for this conversation data
+    public string GetActorName()    
     {
         return actor.actorName;
     }
 
+    // invokes the onExecute event for this conversation data
     public void InvokeOnExecute()
     {
         onExecute?.Invoke();
@@ -67,6 +71,7 @@ public class DialogueOption
     public UnityEvent onExecute;
     public Conversation nextConversation;
 
+    // if the player clicks this dialogue option, invoke this event
     public void InvokeOnExecute()
     {
         onExecute?.Invoke();
