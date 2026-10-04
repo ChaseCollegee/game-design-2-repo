@@ -47,29 +47,9 @@
                     "priority": 0
                 },
                 {
-                    "name": "Unlock Cursor",
+                    "name": "Whistle",
                     "type": "Button",
-                    "id": "bd11b084-d00b-403f-9863-f0d758822708",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
-                    "priority": 0
-                },
-                {
-                    "name": "Shoot",
-                    "type": "Button",
-                    "id": "65faae72-42cd-41e8-b311-7c9aff2b7aa8",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
-                    "priority": 0
-                },
-                {
-                    "name": "Reload",
-                    "type": "Button",
-                    "id": "90cd7e55-5534-48cc-8153-e1b08b7b87a2",
+                    "id": "abfb37ce-c00d-438c-a982-102dbb93bc3e",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -168,45 +148,12 @@
                 },
                 {
                     "name": "",
-                    "id": "ccf001ed-f000-49ea-9f0e-49772bfec94b",
-                    "path": "<Keyboard>/ctrl",
+                    "id": "5fc1c28d-2488-45b7-8dd1-fff3265e0f78",
+                    "path": "<Keyboard>/q",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Unlock Cursor",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "31c09356-d95f-44a0-942c-1633e4c75bf3",
-                    "path": "<Mouse>/middleButton",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Unlock Cursor",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "c6f494a6-0fcd-4190-838d-0d1733d78ce1",
-                    "path": "<Mouse>/leftButton",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Shoot",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "7b93efcb-57cb-4172-b4a6-21b8a53e554b",
-                    "path": "<Keyboard>/r",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Reload",
+                    "action": "Whistle",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
