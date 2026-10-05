@@ -13,7 +13,7 @@ public class UseInteractables : MonoBehaviour
     [Tooltip("Used for debugging purposes. Shows me what gameobjects have come into interact range.")]
     public List<GameObject> interactableGameObjectsTouched = new List<GameObject>();
 
-    void OnTriggerEnter(Collider collision)
+    void OnTriggerEnter2D(Collider2D collision)
     {
         IInteractable interactable = collision.GetComponent<IInteractable>();
         if (interactable != null && !interactablesTouched.Contains(interactable))
@@ -34,7 +34,7 @@ public class UseInteractables : MonoBehaviour
         }
     }
 
-    void OnTriggerExit(Collider collision)
+    void OnTriggerExit2D(Collider2D collision)
     {
         IInteractable interactable = collision.GetComponent<IInteractable>();
         if (interactable != null)
@@ -49,16 +49,11 @@ public class UseInteractables : MonoBehaviour
     {
         if (interactablesTouched.Count == 0)
         {
-            Debug.Log("There was nothing to interact with.");
+            //Debug.Log("There was nothing to interact with.");
             return;
         }
 
-        Debug.Log("Interacting with " + interactableGameObjectsTouched[interactableGameObjectsTouched.Count - 1].name);
-        // interactablesTouched[interactablesTouched.Count - 1].Interact();
-        // there is currently an issue where the game object can be set to inactive
-        // which then prevents sound from being played at all.
-        // also, it gets removed from the list immediately after being interacted with
-        // so it cant play sound that way either.   
+        //Debug.Log("Interacting with " + interactableGameObjectsTouched[interactableGameObjectsTouched.Count - 1].name);
         if(interactablesTouched[interactablesTouched.Count - 1].Interact())
         {
             // if an interaction sfx exist and the player succesfully interacts, play it.
@@ -66,7 +61,7 @@ public class UseInteractables : MonoBehaviour
             Debug.Log("interact game object exists? " + interactableGameObjectsTouched[interactableGameObjectsTouched.Count - 1] != null);     
         }
 
-        Debug.Log("used interaction");
+        //Debug.Log("used interaction");
         interactablesTouched.RemoveAt(interactablesTouched.Count - 1);
         interactableGameObjectsTouched.RemoveAt(interactableGameObjectsTouched.Count - 1);
     }
