@@ -119,32 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1 &27000916 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7692810971063436179, guid: bee054c360c3ad547a5d78622f508a36, type: 3}
-  m_PrefabInstance: {fileID: 7611128484106153939}
-  m_PrefabAsset: {fileID: 0}
---- !u!212 &27000917 stripped
-SpriteRenderer:
-  m_CorrespondingSourceObject: {fileID: 2057922373448177447, guid: bee054c360c3ad547a5d78622f508a36, type: 3}
-  m_PrefabInstance: {fileID: 7611128484106153939}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &27000919
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 27000916}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 025e2a019b2413548af0bd4e22b9c71e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DetectionCircle
-  sprite: {fileID: 27000917}
-  pulseScale: 1.2
-  pulseTime: 0.4
-  fadeTime: 0.25
 --- !u!1 &72126721
 GameObject:
   m_ObjectHideFlags: 0
@@ -180,11 +154,90 @@ MonoBehaviour:
   detectableMask:
     serializedVersion: 2
     m_Bits: 4294967295
+  filter:
+    useTriggers: 0
+    useLayerMask: 0
+    useDepth: 0
+    useOutsideDepth: 0
+    useNormalAngle: 0
+    useOutsideNormalAngle: 0
+    layerMask:
+      serializedVersion: 2
+      m_Bits: 0
+    minDepth: 0
+    maxDepth: 0
+    minNormalAngle: 0
+    maxNormalAngle: 0
   whistleAudio: {fileID: 72126724}
   whistling: 0
   elapsedWhistleTime: 0
   detectionEffectPrefab: {fileID: 7692810971063436179, guid: bee054c360c3ad547a5d78622f508a36, type: 3}
   circleLifetime: 2
+  hits:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
 --- !u!4 &72126723
 Transform:
   m_ObjectHideFlags: 0
@@ -895,11 +948,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1078091266050490353, guid: bee054c360c3ad547a5d78622f508a36, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -8.14
+      value: -6.787
       objectReference: {fileID: 0}
     - target: {fileID: 1078091266050490353, guid: bee054c360c3ad547a5d78622f508a36, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.324
       objectReference: {fileID: 0}
     - target: {fileID: 1078091266050490353, guid: bee054c360c3ad547a5d78622f508a36, type: 3}
       propertyPath: m_LocalPosition.z
@@ -933,21 +986,26 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2057922373448177447, guid: bee054c360c3ad547a5d78622f508a36, type: 3}
+      propertyPath: m_Color.a
+      value: 0.59607846
+      objectReference: {fileID: 0}
+    - target: {fileID: 2057922373448177447, guid: bee054c360c3ad547a5d78622f508a36, type: 3}
+      propertyPath: m_SortingOrder
+      value: 400
+      objectReference: {fileID: 0}
     - target: {fileID: 7692810971063436179, guid: bee054c360c3ad547a5d78622f508a36, type: 3}
       propertyPath: m_Name
       value: Detection Circle
       objectReference: {fileID: 0}
     - target: {fileID: 7692810971063436179, guid: bee054c360c3ad547a5d78622f508a36, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7692810971063436179, guid: bee054c360c3ad547a5d78622f508a36, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 27000919}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: bee054c360c3ad547a5d78622f508a36, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
