@@ -49,6 +49,8 @@ public class Whistle : MonoBehaviour
         // {
         //     nextWhistleTime = Time.time + cooldown;
         // }
+
+        // sets cooldown on whistling
         if (whistling)
         {
             elapsedWhistleTime += Time.deltaTime;
@@ -60,6 +62,7 @@ public class Whistle : MonoBehaviour
             return;
         }
 
+        // test input
         if (Input.GetKeyDown(KeyCode.H))
         {
             DoWhistle();
