@@ -106,6 +106,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DetectionCircle
   sprite: {fileID: 2057922373448177447}
-  pulseScale: 1.2
+  pulseScale: 15
   pulseTime: 0.4
   fadeTime: 0.25
+  alpha: 0.1
