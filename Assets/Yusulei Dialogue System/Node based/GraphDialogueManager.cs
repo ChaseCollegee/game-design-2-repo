@@ -62,19 +62,25 @@ public class GraphDialogueManager : MonoBehaviour
 
     void Start()
     {
-        if (currentGraph != null)
+        // if (currentGraph != null)
+        // {
+        //     if (currentNode == null)
+        //     {
+        //         // start the whatever dialogue was already in the inspector
+        //         // mainly used for testing. the else is more likely to run
+        //         TriggerDialogue(currentGraph);  
+        //     }
+        //     else
+        //     {
+        //         // if the player was in a dialogue when the scene reloaded, restore it
+        //         DisplayNode(currentGraph.entryNode);
+        //     }
+        // }
+
+        // if the player was in a dialogue when the scene reloaded, restore it
+        if (currentNode != null)
         {
-            // if the player was in a dialogue when the scene reloaded, restore it
-            if (currentNode == null)
-            {
-                // start the whatever dialogue was already in the inspector
-                // mainly used for testing. the else is more likely to run
-                TriggerDialogue(currentGraph);  
-            }
-            else
-            {
-                DisplayNode(currentGraph.entryNode);
-            }
+            DisplayNode(currentNode);
         }
     }
 

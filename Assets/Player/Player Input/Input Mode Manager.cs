@@ -11,6 +11,12 @@ public class InputModeManager : MonoBehaviour
 
     [SerializeField] private List<Claim> _claims = new();
 
+    void Awake()
+    {
+        if (playerInput == null)
+            playerInput = GetComponent<PlayerInput>();
+    }
+
     void OnEnable()
     {
         inputModeManagerSO.OnAcquireMap += Acquire;
