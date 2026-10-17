@@ -1,15 +1,13 @@
 using UnityEngine;
 
-public class DashArtifact : Artifact
+[CreateAssetMenu(menuName = "Abilities/Dash")]
+public class DashArtifact : AbilityDefinition
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    public override void GrantAbility(AbilityManager abilities)
-    {
-        abilities.UnlockDash();
-    }
+    public float force = 20f;
 
-    public override void UseAbility()
+    public override void Activate(AbilityContext ctx)
     {
-        Debug.Log("DASHING");
+        if (ctx.Caster.TryGetComponent(out Rigidbody rb))
+            rb.AddForce(ctx.AimDirection * force, ForceMode.Impulse);
     }
 }
