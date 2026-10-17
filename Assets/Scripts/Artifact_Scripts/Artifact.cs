@@ -5,16 +5,16 @@ using UnityEngine;
 /// </summary>
 public abstract class Artifact : MonoBehaviour
 {
-    public abstract void GrantAbility(PlayerAbilities player);
+    public abstract void GrantAbility(AbilityManager player);
 
     private void OnTriggerEnter(Collider other)
     {
-        PlayerAbilities player = other.GetComponentInParent<PlayerAbilities>();
+        // PlayerAbilities player = other.GetComponentInParent<PlayerAbilities>();
 
-        if (player == null) return;
+        // if (player == null) return;
 
-        GrantAbility(player);
-        Destroy(gameObject);
+        // GrantAbility(player);
+        // Destroy(gameObject);
     }
 
 }

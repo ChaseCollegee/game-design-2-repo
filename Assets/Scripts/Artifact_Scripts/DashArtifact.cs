@@ -1,16 +1,15 @@
 using UnityEngine;
 
-public class DashArtifact : MonoBehaviour
+public class DashArtifact : Artifact
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public override void GrantAbility(AbilityManager abilities)
     {
-        
+        abilities.UnlockDash();
     }
 
-    // Update is called once per frame
-    void Update()
+    public override void UseAbility()
     {
-        
+        Debug.Log("DASHING");
     }
 }

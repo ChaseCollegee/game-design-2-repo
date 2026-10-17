@@ -17,7 +17,7 @@ public class Movement : MonoBehaviour
     public float maxFallSpeed = 20f; // maximum fall speed
     public float acceleration = 20f; // how fast the player accelerates to max speed
     public float deceleration = 20f; // how fast the player deccelerates to 0 speed
-
+    
     void Start()
     {
         originalMoveSpeed = moveSpeed;
