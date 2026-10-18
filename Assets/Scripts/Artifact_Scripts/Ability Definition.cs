@@ -2,9 +2,14 @@ using UnityEngine;
 
 public abstract class AbilityDefinition : ScriptableObject
 {
-    public string name;
+    public string id;
     public Sprite icon;
     public float cooldown = 1f;
+
+    void OnValidate()
+    {
+        id = name;
+    }
 
     public abstract void Activate(AbilityContext ctx);
 }
