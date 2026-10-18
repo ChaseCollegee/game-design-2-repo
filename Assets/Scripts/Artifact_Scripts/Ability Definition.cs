@@ -1,5 +1,6 @@
 using UnityEngine;
 
+// Base class for all abilities
 public abstract class AbilityDefinition : ScriptableObject
 {
     public string id;
