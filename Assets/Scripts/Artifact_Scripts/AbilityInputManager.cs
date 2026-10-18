@@ -13,7 +13,7 @@ public class AbilityInputManager : MonoBehaviour
 
     void Awake()
     {
-        slotActions = new InputActionReference[slotCount];
+        // slotActions = new InputActionReference[slotCount];
     }
 
     void OnEnable()
@@ -35,10 +35,11 @@ public class AbilityInputManager : MonoBehaviour
 
     void OnAbilityPressed(InputAction.CallbackContext ctx)
     {
-        int slotIndex = Array.IndexOf(slotActions, ctx.action);
+        int slotIndex = Array.FindIndex(slotActions, s => s.action.id == ctx.action.id);
         if (slotIndex >= 0)
         {
-            abilityManager.UseSlot(slotIndex, ctx.ReadValue<Vector2>());
+            Vector2 facing = new Vector2(Mathf.Sign(transform.localScale.x), 0f);
+            abilityManager.UseSlot(slotIndex, facing);
         }
     }
 }

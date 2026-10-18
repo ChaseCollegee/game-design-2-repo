@@ -1,17 +1,27 @@
 using UnityEngine;
 using System;
+using System.Collections.Generic;
 
 public class AbilityManager : MonoBehaviour
 {
     [SerializeField] int slotCount = 10;
-    [SerializeField] AbilityInstance[] _slots;
-    
+    AbilityInstance[] _slots;
+    [SerializeField] AbilityDefinition[] startingAbilities;
+
     // an event that'll be used to update the ability UI (if we make one)
     public event Action<int, AbilityInstance> OnAbilityChanged;
 
     void Awake()
     {
         _slots = new AbilityInstance[slotCount];
+    }
+
+    void Start()
+    {
+        for (int i = 0; i < startingAbilities.Length; i++)
+        {
+            TryAdd(startingAbilities[i]);
+        }
     }
 
     // add an ability to the hotbat (_slots)
@@ -37,7 +47,7 @@ public class AbilityManager : MonoBehaviour
         return true;
     }
 
-    public void UseSlot(int index, Vector3 aimDirection)
+    public void UseSlot(int index, Vector2 aimDirection)
     {
         if (index < 0 || index >= slotCount || _slots[index] == null) return;
         _slots[index].TryUse(new AbilityContext { Caster = gameObject, Runner = this, AimDirection = aimDirection});

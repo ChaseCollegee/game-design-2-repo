@@ -30,6 +30,8 @@ public class Movement : MonoBehaviour
     public void Move(InputAction.CallbackContext context)
     {
         moveInput = context.ReadValue<Vector2>();
+        if (moveInput == Vector2.zero) return;
+        transform.localScale = new Vector3(moveInput.x, 1f, 1f);
     }
 
     public void OnJump(InputAction.CallbackContext context)

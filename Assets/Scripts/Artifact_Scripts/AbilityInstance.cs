@@ -1,9 +1,10 @@
 using UnityEngine;
 
+[System.Serializable]
 public class AbilityInstance
 {
     public AbilityDefinition definition { get; }
-    float _readyTime;
+    public float _readyTime;
     public AbilityInstance(AbilityDefinition definition)
     {
         this.definition = definition;
@@ -14,9 +15,14 @@ public class AbilityInstance
 
     public bool TryUse(AbilityContext ctx)
     {
-        if (!IsReady) return false;
+        if (!IsReady)
+        {
+            Debug.Log("Ability not ready");
+            return false;
+        }
 
         definition.Activate(ctx);
+        Debug.Log("Ability used");
         _readyTime = Time.time + definition.cooldown;
         return true;
     }
