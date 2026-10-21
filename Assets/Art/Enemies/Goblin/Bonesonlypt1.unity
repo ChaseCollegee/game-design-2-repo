@@ -735,6 +735,167 @@ Transform:
   m_Children: []
   m_Father: {fileID: 69574294}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1767736058
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8653719598885068355, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: MC_layers
+      objectReference: {fileID: 0}
+    - target: {fileID: -8418952305964933109, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Right shoe
+      objectReference: {fileID: 0}
+    - target: {fileID: -8353284069482802744, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Hood
+      objectReference: {fileID: 0}
+    - target: {fileID: -8060927261705919073, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7552582706839291426, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.0189376
+      objectReference: {fileID: 0}
+    - target: {fileID: -7552582706839291426, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -5.561274
+      objectReference: {fileID: 0}
+    - target: {fileID: -7552582706839291426, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7552582706839291426, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7552582706839291426, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7552582706839291426, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7552582706839291426, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7552582706839291426, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7552582706839291426, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7552582706839291426, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7552582706839291426, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -5013857770379595656, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Bottom right arm
+      objectReference: {fileID: 0}
+    - target: {fileID: -4795894483930155531, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Upper right arm
+      objectReference: {fileID: 0}
+    - target: {fileID: -3560403441603482234, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Bag
+      objectReference: {fileID: 0}
+    - target: {fileID: -3001345613735138363, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Right thigh
+      objectReference: {fileID: 0}
+    - target: {fileID: -2753139818762222325, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Face
+      objectReference: {fileID: 0}
+    - target: {fileID: -1404872034015784988, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Collar
+      objectReference: {fileID: 0}
+    - target: {fileID: -1259207931831329295, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Left calf
+      objectReference: {fileID: 0}
+    - target: {fileID: 494165960090194818, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Cloak
+      objectReference: {fileID: 0}
+    - target: {fileID: 1910784843629642066, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Left thigh
+      objectReference: {fileID: 0}
+    - target: {fileID: 3851855526864100474, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Bottom left arm
+      objectReference: {fileID: 0}
+    - target: {fileID: 4216893914495207724, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Right calf
+      objectReference: {fileID: 0}
+    - target: {fileID: 4924107560107291945, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Left shoe
+      objectReference: {fileID: 0}
+    - target: {fileID: 5781334853739952557, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Upper left arm
+      objectReference: {fileID: 0}
+    - target: {fileID: 6510896742796755977, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Coat fluff
+      objectReference: {fileID: 0}
+    - target: {fileID: 6632185806319111064, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Right arm
+      objectReference: {fileID: 0}
+    - target: {fileID: 6925977164323343081, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Bag strap
+      objectReference: {fileID: 0}
+    - target: {fileID: 8546051270451499108, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9218662
+      objectReference: {fileID: 0}
+    - target: {fileID: 8546051270451499108, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8546051270451499108, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8546051270451499108, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.3875084
+      objectReference: {fileID: 0}
+    - target: {fileID: 8546051270451499108, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -45.599
+      objectReference: {fileID: 0}
+    - target: {fileID: 8629573129551625697, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
+      propertyPath: m_Name
+      value: Left hand
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 4843985084834002234, guid: 011a42fdd0da4c3418ded480ef9899d4, type: 3}
 --- !u!1 &1841124659
 GameObject:
   m_ObjectHideFlags: 0
@@ -833,3 +994,4 @@ SceneRoots:
   - {fileID: 519420032}
   - {fileID: 619394802}
   - {fileID: 69574292}
+  - {fileID: 1767736058}
