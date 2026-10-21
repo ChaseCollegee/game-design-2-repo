@@ -49,7 +49,20 @@ public class AbilityManager : MonoBehaviour
 
     public void UseSlot(int index, Vector2 aimDirection)
     {
-        if (index < 0 || index >= slotCount || _slots[index] == null) return;
+        // Debug.Log("UseSlot called! Index: " + index);
+        // Debug.Log("Requested Index: " + index);
+        // Debug.Log("Total Slots: " + _slots.Length);
+        if (index < 0 || index >= slotCount || _slots[index] == null) 
+        {
+            Debug.Log("Invalid slot index!");
+            return;
+        }
+        if (_slots[index] == null)
+        {
+            // Debug.Log("Ability slot is EMPTY!");
+            return;
+        }
+        // Debug.Log("Activating: " + _slots[index].definition.name);
         _slots[index].TryUse(new AbilityContext { Caster = gameObject, Runner = this, AimDirection = aimDirection});
     }
 

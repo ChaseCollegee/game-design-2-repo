@@ -8,9 +8,23 @@ public class DashArtifact : AbilityDefinition
 
     public override void Activate(AbilityContext ctx)
     {
+        Debug.Log("Dash Activate called!");
+
         if (ctx.Caster.TryGetComponent(out Rigidbody2D rb))
         {
-            rb.AddForce(ctx.AimDirection * force, ForceMode2D.Impulse);          
+            Debug.Log("Rigidbody2D found!");
+            Debug.Log("Dash direction: " + ctx.AimDirection);
+
+            rb.AddForce(
+                ctx.AimDirection.normalized * force,
+                ForceMode2D.Impulse
+            );
+
+            Debug.Log("Dash force applied!");
+        }
+        else
+        {
+            Debug.LogError("No Rigidbody2D found on " + ctx.Caster.name);
         }
     }
 }
