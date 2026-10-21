@@ -2,6 +2,9 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using System;
 
+/// <summary>
+/// This class focuses on taking on input from the Player.
+/// </summary>
 public class AbilityInputManager : MonoBehaviour
 {
     [SerializeField] AbilityManager abilityManager;
@@ -35,6 +38,7 @@ public class AbilityInputManager : MonoBehaviour
 
     void OnAbilityPressed(InputAction.CallbackContext ctx)
     {
+        // Debug.Log("KEY 1 INPUT DETECTED!");
         int slotIndex = Array.FindIndex(slotActions, s => s.action.id == ctx.action.id);
         if (slotIndex >= 0)
         {
