@@ -5,22 +5,19 @@ using UnityEngine;
 // requires no input requirements like E to start dialogue
 public class OnEnterStartDialogue : InteractionRequirementBase
 {
-    [TextArea(2, 10)]
-    public string dialogueName;
+    public DialogueManagerSO dialogueGraphManager;
+    public DialogueGraph dialogue;
 
     [Header("play count")]
-    public bool hasMaxPlayCount = false;
     public int maxPlayCount = 1;
     public int currentPlayCount;
-    void OnTriggerEnter(Collider collision)
+    void OnTriggerEnter2D(Collider2D collision)
     {
-        if (currentPlayCount >= maxPlayCount && hasMaxPlayCount) return;
+        if (currentPlayCount >= maxPlayCount) return;
         Debug.Log("Entered the collider" + collision.gameObject.name);
         if(MetRequirements() && collision.CompareTag("Player"))
         {
-            Debug.Log("Entered the collider" + collision.gameObject.name);
-            Debug.Log("Met requirements");
-            // DialogueManager.StartConversation(dialogueName);
+            dialogueGraphManager.TriggerDialogueGraph(dialogue);
             currentPlayCount++;
         }
     }

@@ -10,16 +10,10 @@ public abstract class InteractionRequirementBase : MonoBehaviour
     public List<InteractionData> requiredInteractions = new List<InteractionData>();
     public List<InteractionData> mustNotHaveInteractions = new List<InteractionData>();
 
-    [Header("Item requirements")]
-    public List<ItemAmount> requiredItems = new List<ItemAmount>();
-    public List<ItemAmount> mustNotHaveItems = new List<ItemAmount>();
-
     public bool MetRequirements()
     {
         if (!HasRequiredInteractions()) return false;
         if (!HasRequiredMustNotHaveInteractions()) return false;
-        if (!HasRequiredItems()) return false;
-        if (!HasRequiredMustNotHaveItems()) return false;
         return true;
     }
 
@@ -51,40 +45,6 @@ public abstract class InteractionRequirementBase : MonoBehaviour
         }
         return true;
     }
-    #endregion
-
-    #region item requirements
-
-    public bool HasRequiredItems()
-    {
-        if (requiredItems.Count == 0) return true;
-
-        foreach (ItemAmount item in requiredItems)
-        {
-            // if (!inventorySO.HasItem(item.item.GetItemName(), item.amount))
-            // {
-            //     return false;
-            // }
-        }
-
-        return true;
-    }
-
-    public bool HasRequiredMustNotHaveItems()
-    {
-        if (mustNotHaveItems.Count == 0) return true;
-
-        foreach (ItemAmount item in mustNotHaveItems)
-        {
-            // if (inventorySO.HasItem(item.item.GetItemName(), item.amount))
-            // {
-            //     return false;
-            // }
-        }
-
-        return true;
-    }
-
     #endregion
 }
 

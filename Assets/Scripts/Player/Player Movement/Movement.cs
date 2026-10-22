@@ -31,6 +31,10 @@ public class Movement : MonoBehaviour
     {
         moveInput = context.ReadValue<Vector2>();
         if (moveInput == Vector2.zero) return;
+
+        // if pressing up or down dont do anything
+        if (moveInput.y > 0 || moveInput.y < 0) return;
+
         transform.localScale = new Vector3(moveInput.x, 1f, 1f);
     }
 

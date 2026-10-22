@@ -12,15 +12,7 @@ public class DashArtifact : AbilityDefinition
 
         if (ctx.Caster.TryGetComponent(out Rigidbody2D rb))
         {
-            Debug.Log("Rigidbody2D found!");
-            Debug.Log("Dash direction: " + ctx.AimDirection);
-
-            rb.AddForce(
-                ctx.AimDirection.normalized * force,
-                ForceMode2D.Impulse
-            );
-
-            Debug.Log("Dash force applied!");
+            rb.AddForce(ctx.AimDirection * force, ForceMode2D.Impulse);
         }
         else
         {
