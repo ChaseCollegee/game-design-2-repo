@@ -914,25 +914,73 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 38918429174375085, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
+      propertyPath: m_text
+      value: 'Interact [E]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 38918429174375085, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
+      propertyPath: m_fontSize
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 38918429174375085, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
+      propertyPath: m_margin.w
+      value: 30.945877
+      objectReference: {fileID: 0}
+    - target: {fileID: 38918429174375085, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
       propertyPath: m_fontColor.b
-      value: 0.4528302
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 38918429174375085, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
       propertyPath: m_fontColor.g
-      value: 0.4528302
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 38918429174375085, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
       propertyPath: m_fontColor.r
-      value: 0.4528302
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 38918429174375085, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 25
       objectReference: {fileID: 0}
     - target: {fileID: 38918429174375085, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
       propertyPath: m_fontColor32.rgba
-      value: 4285756275
+      value: 4278190080
       objectReference: {fileID: 0}
     - target: {fileID: 2405738476391008349, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+    - target: {fileID: 2653868720981837690, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 150.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2653868720981837690, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 35
+      objectReference: {fileID: 0}
+    - target: {fileID: 2653868720981837690, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2653868720981837690, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2653868720981837690, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2653868720981837690, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2653868720981837690, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 470
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134264682005498621, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -15.2
+      objectReference: {fileID: 0}
     - target: {fileID: 4949379743113409713, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
       propertyPath: m_Name
       value: Interact notification
@@ -39578,23 +39626,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
---- !u!1 &725313330 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7845515081676316839, guid: 15d65da72e2f79b42a55c54c8d3bf11f, type: 3}
-  m_PrefabInstance: {fileID: 3404280458255001895}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &725313334
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 725313330}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a3884719a5cec74438eeaf069b9cb960, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Detectable
 --- !u!1 &744960775
 GameObject:
   m_ObjectHideFlags: 0
@@ -43506,10 +43537,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7845515081676316839, guid: 15d65da72e2f79b42a55c54c8d3bf11f, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 725313334}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 15d65da72e2f79b42a55c54c8d3bf11f, type: 3}
 --- !u!1001 &3404593843453391043
 PrefabInstance:
