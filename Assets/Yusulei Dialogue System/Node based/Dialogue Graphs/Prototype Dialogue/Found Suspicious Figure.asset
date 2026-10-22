@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   guid: b78ccbee4c1eb8d48927d81b3881c6cd
   editorPosition: {x: 491, y: 162}
-  dialogue: This is where the prototype ends.
+  dialogue: Who... Who are you!?
   dialogueOptions: []
   actor: {fileID: 11400000, guid: eb25ffb57d0b50f4e81b4dc1b7c022d6, type: 2}
   actorPortraitIndex: 0
@@ -23,6 +23,29 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   nextNode: {fileID: 6380973291408252906}
+--- !u!114 &-3493239353210645542
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: ad797fcefd75f1a4780ae7dfedd1859a
+  editorPosition: {x: 1410, y: 162}
+  dialogue: Just you wait! Go down any further, and you'll realize why the chasm has yet to be conquered!
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: eb25ffb57d0b50f4e81b4dc1b7c022d6, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 2527420862774600513}
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -36,13 +59,17 @@ MonoBehaviour:
   m_Name: Found Suspicious Figure
   m_EditorClassIdentifier: Assembly-CSharp::DialogueGraph
   list: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
-  conversationName: 
+  conversationName: Found Suspicious Figure
   entryNode: {fileID: 2500893665412937827}
   nodes:
   - {fileID: 2500893665412937827}
   - {fileID: -8415212587129112518}
   - {fileID: 6380973291408252906}
   - {fileID: 2322513781226884128}
+  - {fileID: -3493239353210645542}
+  - {fileID: 2527420862774600513}
+  - {fileID: 4181002004833344782}
+  - {fileID: 5039864416316936566}
 --- !u!114 &2322513781226884128
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -56,16 +83,28 @@ MonoBehaviour:
   m_Name: Dialogue Node
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   guid: 0796bfc8677e5654bb816396c2057438
-  editorPosition: {x: 1095.5, y: 162}
-  dialogue: You should head back where you came from.
+  editorPosition: {x: 1096, y: 162}
+  dialogue: This chasm... You must have sought the glory and treasures that lie within it. Yes, I see it all over your face. All boys your age have that curious look, that ignorant gleam!
   dialogueOptions: []
   actor: {fileID: 11400000, guid: eb25ffb57d0b50f4e81b4dc1b7c022d6, type: 2}
   actorPortraitIndex: 0
   audioClip: {fileID: 0}
   onExecute:
     m_PersistentCalls:
-      m_Calls: []
-  nextNode: {fileID: 0}
+      m_Calls:
+      - m_Target: {fileID: 11400000, guid: 90b7a8d534c2c8e4a98b8ff7e750a149, type: 2}
+        m_TargetAssemblyTypeName: InteractionListSO, Assembly-CSharp
+        m_MethodName: AddToInteractionDataList
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 11400000, guid: 30a1334a79491804e92c70fc66c94f0d, type: 2}
+          m_ObjectArgumentAssemblyTypeName: InteractionData, Assembly-CSharp
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: efeffef
+          m_BoolArgument: 0
+        m_CallState: 2
+  nextNode: {fileID: -3493239353210645542}
 --- !u!114 &2500893665412937827
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -80,7 +119,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   guid: 6daf3d687e001074f9877292f4d7dcd7
   editorPosition: {x: 184, y: 162}
-  dialogue: You found me.
+  dialogue: Ack!
   dialogueOptions: []
   actor: {fileID: 11400000, guid: eb25ffb57d0b50f4e81b4dc1b7c022d6, type: 2}
   actorPortraitIndex: 0
@@ -89,6 +128,75 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   nextNode: {fileID: -8415212587129112518}
+--- !u!114 &2527420862774600513
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 441c711a8038ba9498e6895e9a214a39
+  editorPosition: {x: 1727, y: 162}
+  dialogue: The suspicious figure shook violently, his eyes swelling.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 4181002004833344782}
+--- !u!114 &4181002004833344782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 20821a98cd39e7a40be4e1bd3719a110
+  editorPosition: {x: 2047, y: 162}
+  dialogue: I promised my little girl I'd come back and buy her a castle with the chasm's fortunes... Did I think I was special? Perhaps I am. I'm still alive...
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: eb25ffb57d0b50f4e81b4dc1b7c022d6, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 5039864416316936566}
+--- !u!114 &5039864416316936566
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 45ae3d0a44e39094a8fbed6828ec0c2f
+  editorPosition: {x: 2380, y: 162}
+  dialogue: 'The drop behind you beckons for another adventurous soul... '
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 0}
 --- !u!114 &6380973291408252906
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -103,7 +211,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   guid: b564cd68cd1f95540bee5f1cf1e7bc42
   editorPosition: {x: 793.0079, y: 162}
-  dialogue: Sorry we didn't get to showcase much. We had actual enemies in mind but we couldn't get to them on time.
+  dialogue: Stay away! Leave at once! Do you understand where you are, explorer?
   dialogueOptions: []
   actor: {fileID: 11400000, guid: eb25ffb57d0b50f4e81b4dc1b7c022d6, type: 2}
   actorPortraitIndex: 0

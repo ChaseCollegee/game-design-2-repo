@@ -82,7 +82,7 @@ MonoBehaviour:
   m_Name: Prototype Sign
   m_EditorClassIdentifier: Assembly-CSharp::DialogueGraph
   list: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
-  conversationName: 
+  conversationName: Prototype Sign
   entryNode: {fileID: -2296152912830969666}
   nodes:
   - {fileID: -2296152912830969666}
@@ -90,6 +90,7 @@ MonoBehaviour:
   - {fileID: 1049594952067657797}
   - {fileID: -1182158397747501942}
   - {fileID: 6691644664609446671}
+  - {fileID: 4612874295619534654}
 --- !u!114 &1049594952067657797
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -113,6 +114,29 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   nextNode: {fileID: -1182158397747501942}
+--- !u!114 &4612874295619534654
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: e61775b708d508043ababe92dab98142
+  editorPosition: {x: 1724, y: 109}
+  dialogue: '"Go go goooooooooo!"'
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 0}
 --- !u!114 &6691644664609446671
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -127,7 +151,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   guid: d92dcc93160ef4247b3f46b482b7e53a
   editorPosition: {x: 1400.5201, y: 109}
-  dialogue: Go go goooooooooo!
+  dialogue: '"Hold [Shift] to sprint!"'
   dialogueOptions: []
   actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
   actorPortraitIndex: 0
@@ -135,4 +159,4 @@ MonoBehaviour:
   onExecute:
     m_PersistentCalls:
       m_Calls: []
-  nextNode: {fileID: 0}
+  nextNode: {fileID: 4612874295619534654}
