@@ -7,6 +7,7 @@ public class DetectionCircle : MonoBehaviour
     [SerializeField] SpriteRenderer sprite;
     [SerializeField] float pulseScale = 1.2f;
     [SerializeField] float pulseTime = 0.4f;   // one grow (or one shrink)
+    [SerializeField] int loops = 1;
     [SerializeField] float fadeTime = 0.25f;
     [Range(0, 1)]
     [SerializeField] float alpha = 1f;
@@ -29,8 +30,8 @@ public class DetectionCircle : MonoBehaviour
 
         seq?.Kill();
 
-        int loops = Mathf.Max(1, Mathf.RoundToInt(lifetime / pulseTime));
-        if (loops % 2 != 0) loops++; // even count so it ends back at base size
+        // int loops = Mathf.Max(1, Mathf.RoundToInt(lifetime / pulseTime));
+        // if (loops % 2 != 0) loops++; // even count so it ends back at base size
 
         seq = DOTween.Sequence()
             .Append(transform.DOScale(baseScale * pulseScale, pulseTime)

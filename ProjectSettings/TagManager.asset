@@ -13,8 +13,8 @@ TagManager:
   - UI
   - Player
   - Surface
-  - 
-  - 
+  - Drops
+  - Detectable
   - 
   - 
   - 
@@ -40,6 +40,27 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 4026649405
+    locked: 0
+  - name: Background Details
+    uniqueID: 1425788937
+    locked: 0
+  - name: Ground
+    uniqueID: 1704463937
+    locked: 0
+  - name: Buildings
+    uniqueID: 1812224709
+    locked: 0
+  - name: Decoration
+    uniqueID: 3036378799
+    locked: 0
+  - name: Player Layer
+    uniqueID: 3268878553
+    locked: 0
+  - name: Foreground
+    uniqueID: 3019401907
     locked: 0
   m_RenderingLayers:
   - Default

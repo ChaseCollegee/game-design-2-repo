@@ -91,10 +91,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23ce1af4310b00143a2a189ae79f8b39, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OnEnterStartDialogue
-  inventorySO: {fileID: 11400000, guid: a08193bb0933ab74abbd518509dc8e5d, type: 2}
   interactionListSO: {fileID: 11400000, guid: 90b7a8d534c2c8e4a98b8ff7e750a149, type: 2}
   requiredInteractions: []
   mustNotHaveInteractions: []
-  requiredItems: []
-  mustNotHaveItems: []
-  dialogueName: 
+  dialogueGraphManager: {fileID: 11400000, guid: efd2ce641d7dc55409f417e3dc8007b0, type: 2}
+  dialogue: {fileID: 11400000, guid: 6994af63d9dda394696fba761c1e1ee1, type: 2}
+  hasMaxPlayCount: 0
+  maxPlayCount: 1
+  currentPlayCount: 0

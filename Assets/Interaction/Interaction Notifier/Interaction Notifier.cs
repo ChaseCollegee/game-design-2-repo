@@ -17,7 +17,7 @@ public class InteractionNotifier : MonoBehaviour
         interactionNotifierSO.onDisableInteractNotification -= DisableInteractNotification;
     }
 
-    void OnTriggerEnter(Collider other)
+    void OnTriggerEnter2D(Collider2D other)
     {
         IInteractable interactable = other.GetComponent<IInteractable>();
         if (interactable != null)
@@ -48,7 +48,7 @@ public class InteractionNotifier : MonoBehaviour
         }
     }
 
-    void OnTriggerExit(Collider other)
+    void OnTriggerExit2D(Collider2D other)
     {
         if (other.GetComponent<IInteractable>() != null)
         {
