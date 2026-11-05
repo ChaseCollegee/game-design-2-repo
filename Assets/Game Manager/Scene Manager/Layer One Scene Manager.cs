@@ -6,10 +6,10 @@ public class LayerOneSceneManager : SceneManager
     {
         // if the person has the "Met Suspicious Person" interaction flag,
         // remove the suspicious person.
-        
-        if (HasInteraction("Met Suspicious Person"))
+
+        if (HasInteraction("Met Suspicious Figure"))
         {
-            RemoveNPC("Suspicious Person", true);
+            RemoveNPC("Prototype NPC", true);
         }
     }
 }
