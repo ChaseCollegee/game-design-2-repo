@@ -24,8 +24,6 @@ public class InteractionManager : MonoBehaviour
         {
             Destroy(gameObject);
         }
-
-        interactionListSO.InitializeInteractionDataDict();
     }
 
     void OnEnable()

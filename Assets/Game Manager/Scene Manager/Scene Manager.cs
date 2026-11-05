@@ -1,6 +1,7 @@
 using UnityEngine;
 using System.Collections.Generic;
 
+// THERE SHOULD ONLY BE ONE OF THESE PER SCENE
 public abstract class SceneManager : MonoBehaviour
 {
     public DialogueGraphList dialogueList;
