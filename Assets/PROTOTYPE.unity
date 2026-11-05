@@ -3560,9 +3560,9 @@ MonoBehaviour:
   npcDatabase: {fileID: 11400000, guid: 673d18dbeda37fb47809b3c743f8a7b5, type: 2}
   interactionList: {fileID: 11400000, guid: 90b7a8d534c2c8e4a98b8ff7e750a149, type: 2}
   Objects: []
-  NPCSpawnLocations:
+  NPCSpawnLocations: []
+  SpawnedNPCReferences:
   - {fileID: 273385331}
-  SpawnedNPCReferences: []
   Cutscenes: []
 --- !u!4 &1710539033
 Transform:
