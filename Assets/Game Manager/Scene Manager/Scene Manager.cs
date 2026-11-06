@@ -10,7 +10,6 @@ public abstract class SceneManager : MonoBehaviour
     public List<GameObject> Objects = new List<GameObject>();
     public List<GameObject> NPCSpawnLocations = new List<GameObject>();
     public List<GameObject> SpawnedNPCReferences = new List<GameObject>();
-    public List<GameObject> Cutscenes = new List<GameObject>();
 
     void Awake()
     {
@@ -50,20 +49,6 @@ public abstract class SceneManager : MonoBehaviour
                 return;
             }
         }
-    }
-
-    public void EnableCutscene(string cutsceneName, bool t)
-    {
-        if(InteractionManager.instance.HasInteraction(cutsceneName)) t = false;
-        foreach (GameObject obj in Cutscenes)
-        {
-            if (obj.name == cutsceneName)
-            {
-                obj.SetActive(t);
-                return;
-            }
-        }
-
     }
 
     public abstract void SetupScene();
