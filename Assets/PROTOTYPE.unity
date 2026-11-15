@@ -1514,6 +1514,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3cc90d5db8d926842af303d16660bf9b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerCheckpoint
+--- !u!114 &609597737
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 606395151}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ac94b19e4f7cce4dae22e2efdbfba96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
+  hearts: 10
 --- !u!1 &613750356 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6292215093232192526, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
@@ -3563,7 +3576,6 @@ MonoBehaviour:
   NPCSpawnLocations: []
   SpawnedNPCReferences:
   - {fileID: 273385331}
-  Cutscenes: []
 --- !u!4 &1710539033
 Transform:
   m_ObjectHideFlags: 0
@@ -4354,15 +4366,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6508970842088429550, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
       propertyPath: m_ActionEvents.Array.size
-      value: 9
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 6508970842088429550, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
       propertyPath: m_ActionEvents.Array.data[8].m_ActionId
       value: da1c23b9-45f1-4df5-bb8d-ae5cc131bf1f
       objectReference: {fileID: 0}
     - target: {fileID: 6508970842088429550, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
+      propertyPath: m_ActionEvents.Array.data[9].m_ActionId
+      value: 1c10be82-cfcb-4cd1-bdc3-d233b3c50c0c
+      objectReference: {fileID: 0}
+    - target: {fileID: 6508970842088429550, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
+      propertyPath: m_ActionEvents.Array.data[10].m_ActionId
+      value: d3450fbf-88fd-46aa-8f3e-9e01696fdd6d
+      objectReference: {fileID: 0}
+    - target: {fileID: 6508970842088429550, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
       propertyPath: m_ActionEvents.Array.data[8].m_ActionName
       value: 'Player/Use Artifact 2[/Keyboard/2]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 6508970842088429550, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
+      propertyPath: m_ActionEvents.Array.data[9].m_ActionName
+      value: 'Player/Use Artifact 3[/Keyboard/e]'
+      objectReference: {fileID: 0}
+    - target: {fileID: 6508970842088429550, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
+      propertyPath: m_ActionEvents.Array.data[10].m_ActionName
+      value: 'Player/Use Artifact 4[/Keyboard/r]'
       objectReference: {fileID: 0}
     - target: {fileID: 8556558822280670698, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
       propertyPath: m_LocalPosition.y
@@ -4392,6 +4420,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3784693513070911107, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
       insertIndex: -1
       addedObject: {fileID: 609597736}
+    - targetCorrespondingSourceObject: {fileID: 3784693513070911107, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 609597737}
   m_SourcePrefab: {fileID: 100100000, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
 --- !u!70 &4337540279010943259
 CapsuleCollider2D:
