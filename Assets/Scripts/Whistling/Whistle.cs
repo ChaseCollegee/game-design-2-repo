@@ -22,11 +22,11 @@ public class Whistle : MonoBehaviour
     public float elapsedWhistleTime;
 
     [Header("Detected")]
-    public List<IWhistleDetectable> detectedObjects = new List<IWhistleDetectable>();
+    public List<IDetectable> detectedObjects = new List<IDetectable>();
     public GameObject detectionEffectPrefab;
     ObjectPool<DetectionCircle> detectionCirclePool;
     [SerializeField] float circleLifetime = 2f;
-    [SerializeField] Collider2D[] hits = new Collider2D[64];
+    [SerializeField] List<Collider2D> hits;
 
     void Awake()
     {
@@ -80,6 +80,9 @@ public class Whistle : MonoBehaviour
 
     void DoWhistle()
     {
+        hits.Clear();
+        detectedObjects.Clear();
+
         whistleAudio?.Play();
         whistling = true;
         detectedObjects.Clear();
@@ -92,7 +95,7 @@ public class Whistle : MonoBehaviour
             // GetComponentInParent in case the collider is on a child object
             var detectable = hits[i].GetComponentInParent<IDetectable>();
             detectable?.OnWhistleDetected(transform.position);
-            detectedObjects.Add(detectable as IWhistleDetectable);
+            detectedObjects.Add(detectable);
             Detected(detectable);
             // Instantiate(whistleEffectPrefab, hits[i].transform.position, Quaternion.identity);
         }
