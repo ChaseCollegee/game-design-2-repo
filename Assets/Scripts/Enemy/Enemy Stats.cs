@@ -40,14 +40,6 @@ public class EnemyStats : ScriptableObject
 
     [Header("Pursuit")]
     public bool stopAtLedges = true;
-
-
-
-    // IDetectable is here so that it may detect anything with EnemyStats
-    public void OnWhistleDetected(Vector3 whistleOrigin)
-    {
-        
-    }
 }
 
 // not being used but keeping jusst in case

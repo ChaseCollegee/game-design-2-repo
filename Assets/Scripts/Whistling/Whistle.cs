@@ -54,7 +54,7 @@ public class Whistle : MonoBehaviour
         if (whistling)
         {
             elapsedWhistleTime += Time.deltaTime;
-            if (elapsedWhistleTime >= circleLifetime)
+            if (elapsedWhistleTime >= cooldown)
             {
                 whistling = false;
                 elapsedWhistleTime = 0f;
@@ -92,12 +92,15 @@ public class Whistle : MonoBehaviour
 
         for (int i = 0; i < count; i++)
         {
-            // GetComponentInParent in case the collider is on a child object
-            var detectable = hits[i].GetComponentInParent<IDetectable>();
-            detectable?.OnWhistleDetected(transform.position);
+            if (hits[i].GetComponentInParent<IDetectable>() is not IDetectable detectable)
+                continue;
+
+            if (detectedObjects.Contains(detectable))
+                continue;
+
+            detectable.OnWhistleDetected(transform.position);
             detectedObjects.Add(detectable);
             Detected(detectable);
-            // Instantiate(whistleEffectPrefab, hits[i].transform.position, Quaternion.identity);
         }
     }
 

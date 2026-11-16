@@ -1616,6 +1616,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Goblin_layers (1)
       objectReference: {fileID: 0}
+    - target: {fileID: -8653719598885068355, guid: a48db0cb0e0934f449f2b31046e670f7, type: 3}
+      propertyPath: m_Layer
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: -7552582706839291426, guid: a48db0cb0e0934f449f2b31046e670f7, type: 3}
       propertyPath: m_LocalPosition.x
       value: -17.63
@@ -1701,6 +1705,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8653719598885068355, guid: a48db0cb0e0934f449f2b31046e670f7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1217375514}
+    - targetCorrespondingSourceObject: {fileID: -8653719598885068355, guid: a48db0cb0e0934f449f2b31046e670f7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1217375515}
+    - targetCorrespondingSourceObject: {fileID: -8653719598885068355, guid: a48db0cb0e0934f449f2b31046e670f7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1217375516}
   m_SourcePrefab: {fileID: 4843985084834002234, guid: a48db0cb0e0934f449f2b31046e670f7, type: 3}
 --- !u!4 &662453852 stripped
 Transform:
@@ -2211,7 +2221,7 @@ MonoBehaviour:
   cooldown: 2
   detectableMask:
     serializedVersion: 2
-    m_Bits: 512
+    m_Bits: 1792
   filter:
     useTriggers: 1
     useLayerMask: 1
@@ -2772,6 +2782,33 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InflictDamage
   damage: 1
+--- !u!114 &1217375515
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1217375508}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c81e41a305956241981adaf66cf0677, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyDetectable
+  enemyStats: {fileID: 11400000, guid: 948158123b35f2b49b2a7907ecedb013, type: 2}
+--- !u!114 &1217375516
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1217375508}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afc3d2997ab698b459ad4a4ff783e4d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyBrain
+  detectable: {fileID: 1217375515}
+  movement: {fileID: 1217375511}
 --- !u!1001 &1218789982
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2787,6 +2824,10 @@ PrefabInstance:
     - target: {fileID: 859299743266529585, guid: 2e5f93ca15d9c3844b9ebc1baa76ee70, type: 3}
       propertyPath: m_Name
       value: Something to Detect
+      objectReference: {fileID: 0}
+    - target: {fileID: 2876976449547043893, guid: 2e5f93ca15d9c3844b9ebc1baa76ee70, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3554492365934726709, guid: 2e5f93ca15d9c3844b9ebc1baa76ee70, type: 3}
       propertyPath: m_LocalPosition.x

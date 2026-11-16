@@ -31,6 +31,8 @@ public class EnemyMovement : MonoBehaviour
     [SerializeField] private float maxChaseDistanceFromHome = 0f;
     [Tooltip("The enemy stops moving when it's this close to the player (horizontally), so it doesn't jitter.")]
     [SerializeField] private float stopDistance = 0.5f;
+    private float forceChaseTimer;
+    [SerializeField] private float forceChaseDuration = 3f;
 
     [Header("Return")]
     [Tooltip("How close to the start point counts as 'home'.")]
@@ -49,8 +51,6 @@ public class EnemyMovement : MonoBehaviour
     private int patrolDirection = 1;
     private float waitTimer;
     private float lastJumpTime = -Mathf.Infinity;
-
-    // Unity 6 renamed velocity to linearVelocity, so this works on both.
     private Vector2 Velocity
     {
 #if UNITY_6000_0_OR_NEWER
@@ -142,10 +142,24 @@ public class EnemyMovement : MonoBehaviour
                 break;
 
             case State.Chase:
+                if (forceChaseTimer > 0f)
+                {
+                    forceChaseTimer -= Time.fixedDeltaTime;
+                    break;
+                }
+
                 if (distanceToPlayer > enemyStats.loseRange || tooFarFromHome)
                     CurrentState = State.Return;
                 break;
         }
+    }
+
+    public void ForceChase()
+    {
+        if (player == null) return;
+        CurrentState = State.Chase;
+        waitTimer = 0f;
+        forceChaseTimer = forceChaseDuration;
     }
 
     private float GetPatrolDirection()
