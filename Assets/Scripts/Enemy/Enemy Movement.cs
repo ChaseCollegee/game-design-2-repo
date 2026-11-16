@@ -217,7 +217,10 @@ public class EnemyMovement : MonoBehaviour
     {
         if (!enemyStats.flipSprite) return;
         Vector3 scale = transform.localScale;
-        scale.x = Mathf.Abs(scale.x) * Mathf.Sign(direction);
+
+        float xScale = enemyStats.facesLeft ? -1f : 1f;
+
+        scale.x = Mathf.Abs(scale.x) * Mathf.Sign(direction) * xScale;
         transform.localScale = scale;
     }
 

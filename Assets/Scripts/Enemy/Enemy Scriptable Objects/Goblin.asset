@@ -17,12 +17,13 @@ MonoBehaviour:
   patrolSpeed: 2
   patrolWaitTime: 1
   chaseSpeed: 4
-  detectionRange: 5
+  detectionRange: 7
   loseRange: 8
   returnSpeed: 3
   canJump: 1
-  jumpForce: 8
+  jumpForce: 5
   jumpCooldown: 1
+  facesLeft: 1
   flipSprite: 1
   loseInterestTime: 3
   stopAtLedges: 1

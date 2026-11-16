@@ -32,6 +32,8 @@ public class EnemyStats : ScriptableObject
     [SerializeField] public float jumpCooldown = 1f;
 
     [Header("Visuals")]
+    [Tooltip("set true if the enemy's original sprite facing direction is left. right otherwise")]
+    public bool facesLeft;
     [Tooltip("Flip the enemy's X scale to face the direction it's moving.")]
     [SerializeField] public bool flipSprite = true;
     public float loseInterestTime = 3f;

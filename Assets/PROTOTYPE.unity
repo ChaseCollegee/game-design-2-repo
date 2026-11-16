@@ -1527,7 +1527,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
   playerStatsSO: {fileID: 0}
-  hearts: 10
+  currentHearts: 0
+  elapsedInvincibleTime: 0
 --- !u!1 &613750356 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6292215093232192526, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
@@ -2687,26 +2688,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a9257565fb3cc96458688c6cb1d02002, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyMovement
+  enemyStats: {fileID: 11400000, guid: 948158123b35f2b49b2a7907ecedb013, type: 2}
   player: {fileID: 609597716}
   playerTag: Player
-  patrolSpeed: 2
   patrolDistance: 3
-  patrolWaitTime: 1
-  chaseSpeed: 4
-  detectionRange: 5
-  loseRange: 8
   maxChaseDistanceFromHome: 0
   stopDistance: 0.5
-  returnSpeed: 3
   homeTolerance: 0.1
-  canJump: 1
-  jumpForce: 8
-  jumpCooldown: 1
   groundLayer:
     serializedVersion: 2
     m_Bits: 128
   obstacleCheckDistance: 0.3
-  flipSprite: 1
 --- !u!50 &1217375512
 Rigidbody2D:
   serializedVersion: 5
@@ -3381,6 +3373,10 @@ PrefabInstance:
     - target: {fileID: 2693904505932987923, guid: e493f6617ed3e3f449b523baba660ed5, type: 3}
       propertyPath: m_Name
       value: OnEnterStartDialogue
+      objectReference: {fileID: 0}
+    - target: {fileID: 2693904505932987923, guid: e493f6617ed3e3f449b523baba660ed5, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4045696041664693702, guid: e493f6617ed3e3f449b523baba660ed5, type: 3}
       propertyPath: m_LocalPosition.x
