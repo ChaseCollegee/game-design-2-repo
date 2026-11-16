@@ -227,6 +227,9 @@ public class EnemyMovement : MonoBehaviour
         Vector2 home = Application.isPlaying ? homePosition : (Vector2)transform.position;
 
         Gizmos.color = Color.yellow;
+        
+        if (enemyStats == null) return;
+
         Gizmos.DrawWireSphere(transform.position, enemyStats.detectionRange);
 
         Gizmos.color = Color.red;
