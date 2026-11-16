@@ -14,6 +14,8 @@ using UnityEngine;
 public class EnemyMovement : MonoBehaviour
 {
     public enum State { Patrol, Chase, Return }
+    [Header("Stats ScriptableObject")]
+    [SerializeField] private EnemyStats enemyStats;
 
     [Header("Target")]
     [Tooltip("Leave empty to find the object with the player tag automatically.")]
@@ -21,41 +23,22 @@ public class EnemyMovement : MonoBehaviour
     [SerializeField] private string playerTag = "Player";
 
     [Header("Patrol")]
-    [SerializeField] private float patrolSpeed = 2f;
     [Tooltip("How far left and right of the start position the enemy walks.")]
     [SerializeField] private float patrolDistance = 3f;
-    [Tooltip("Seconds the enemy pauses at each end of its patrol.")]
-    [SerializeField] private float patrolWaitTime = 1f;
 
     [Header("Chase")]
-    [SerializeField] private float chaseSpeed = 4f;
-    [Tooltip("The enemy starts chasing when the player is this close.")]
-    [SerializeField] private float detectionRange = 5f;
-    [Tooltip("The enemy gives up when the player is farther away than this. Keep it bigger than Detection Range.")]
-    [SerializeField] private float loseRange = 8f;
     [Tooltip("The enemy also gives up if it gets this far from its start point. 0 = no limit.")]
     [SerializeField] private float maxChaseDistanceFromHome = 0f;
     [Tooltip("The enemy stops moving when it's this close to the player (horizontally), so it doesn't jitter.")]
     [SerializeField] private float stopDistance = 0.5f;
 
     [Header("Return")]
-    [SerializeField] private float returnSpeed = 3f;
     [Tooltip("How close to the start point counts as 'home'.")]
     [SerializeField] private float homeTolerance = 0.1f;
-
-    [Header("Jumping")]
-    [SerializeField] private bool canJump = true;
-    [SerializeField] private float jumpForce = 8f;
-    [Tooltip("Minimum seconds between jumps (lower = jumps more often).")]
-    [SerializeField] private float jumpCooldown = 1f;
     [Tooltip("Layer(s) the enemy stands on and jumps over.")]
     [SerializeField] private LayerMask groundLayer;
     [Tooltip("How far in front of the enemy to look for obstacles.")]
     [SerializeField] private float obstacleCheckDistance = 0.3f;
-
-    [Header("Visuals")]
-    [Tooltip("Flip the enemy's X scale to face the direction it's moving.")]
-    [SerializeField] private bool flipSprite = true;
 
     /// <summary>What the enemy is doing right now. Handy for hooking up animations.</summary>
     public State CurrentState { get; private set; } = State.Patrol;
@@ -109,17 +92,17 @@ public class EnemyMovement : MonoBehaviour
         {
             case State.Patrol:
                 moveDirection = GetPatrolDirection();
-                speed = patrolSpeed;
+                speed = enemyStats.patrolSpeed;
                 break;
 
             case State.Chase:
                 moveDirection = GetDirectionTo(player.position.x, stopDistance);
-                speed = chaseSpeed;
+                speed = enemyStats.chaseSpeed;
                 break;
 
             case State.Return:
                 moveDirection = GetDirectionTo(homePosition.x, homeTolerance);
-                speed = returnSpeed;
+                speed = enemyStats.returnSpeed;
                 if (moveDirection == 0f) CurrentState = State.Patrol; // made it home
                 break;
         }
@@ -151,7 +134,7 @@ public class EnemyMovement : MonoBehaviour
         {
             case State.Patrol:
             case State.Return:
-                if (distanceToPlayer <= detectionRange && !tooFarFromHome)
+                if (distanceToPlayer <= enemyStats.detectionRange && !tooFarFromHome)
                 {
                     CurrentState = State.Chase;
                     waitTimer = 0f;
@@ -159,7 +142,7 @@ public class EnemyMovement : MonoBehaviour
                 break;
 
             case State.Chase:
-                if (distanceToPlayer > loseRange || tooFarFromHome)
+                if (distanceToPlayer > enemyStats.loseRange || tooFarFromHome)
                     CurrentState = State.Return;
                 break;
         }
@@ -179,12 +162,12 @@ public class EnemyMovement : MonoBehaviour
                                               : transform.position.x <= targetX;
 
         // Turn around at the end of the patrol, or at a wall we can't jump over
-        bool blocked = !canJump && IsObstacleAhead(patrolDirection);
+        bool blocked = !enemyStats.canJump && IsObstacleAhead(patrolDirection);
 
         if (reachedEnd || blocked)
         {
             patrolDirection *= -1;
-            waitTimer = patrolWaitTime;
+            waitTimer = enemyStats.patrolWaitTime;
             return 0f;
         }
 
@@ -203,11 +186,11 @@ public class EnemyMovement : MonoBehaviour
 
     private void TryJump(float moveDirection)
     {
-        if (!canJump) return;
-        if (Time.time < lastJumpTime + jumpCooldown) return;
+        if (!enemyStats.canJump) return;
+        if (Time.time < lastJumpTime + enemyStats.jumpCooldown) return;
         if (!IsGrounded() || !IsObstacleAhead(moveDirection)) return;
 
-        Velocity = new Vector2(Velocity.x, jumpForce);
+        Velocity = new Vector2(Velocity.x, enemyStats.jumpForce);
         lastJumpTime = Time.time;
     }
 
@@ -232,7 +215,7 @@ public class EnemyMovement : MonoBehaviour
 
     private void Face(float direction)
     {
-        if (!flipSprite) return;
+        if (!enemyStats.flipSprite) return;
         Vector3 scale = transform.localScale;
         scale.x = Mathf.Abs(scale.x) * Mathf.Sign(direction);
         transform.localScale = scale;
@@ -244,10 +227,10 @@ public class EnemyMovement : MonoBehaviour
         Vector2 home = Application.isPlaying ? homePosition : (Vector2)transform.position;
 
         Gizmos.color = Color.yellow;
-        Gizmos.DrawWireSphere(transform.position, detectionRange);
+        Gizmos.DrawWireSphere(transform.position, enemyStats.detectionRange);
 
         Gizmos.color = Color.red;
-        Gizmos.DrawWireSphere(transform.position, loseRange);
+        Gizmos.DrawWireSphere(transform.position, enemyStats.loseRange);
 
         Gizmos.color = Color.cyan;
         Gizmos.DrawLine(home + Vector2.left * patrolDistance, home + Vector2.right * patrolDistance);

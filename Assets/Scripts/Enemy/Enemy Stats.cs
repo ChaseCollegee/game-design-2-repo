@@ -10,8 +10,30 @@ public class EnemyStats : ScriptableObject
     public float sneakDetectionRange; // how close the player must be while sneaking for the enemy to detect them
     
     [Header("Movement")]
-    public float patrolSpeed = 2f;
-    public float chaseSpeed = 5f;
+    [Header("Patrol")]
+    [SerializeField] public float patrolSpeed = 2f;
+    [Tooltip("Seconds the enemy pauses at each end of its patrol.")]
+    [SerializeField] public float patrolWaitTime = 1f;
+
+    [Header("Chase")]
+    [SerializeField] public float chaseSpeed = 4f;
+    [Tooltip("The enemy starts chasing when the player is this close.")]
+    [SerializeField] public float detectionRange = 5f;
+    [Tooltip("The enemy gives up when the player is farther away than this. Keep it bigger than Detection Range.")]
+    [SerializeField] public float loseRange = 8f;
+
+    [Header("Return")]
+    [SerializeField] public float returnSpeed = 3f;
+
+    [Header("Jumping")]
+    [SerializeField] public bool canJump = true;
+    [SerializeField] public float jumpForce = 8f;
+    [Tooltip("Minimum seconds between jumps (lower = jumps more often).")]
+    [SerializeField] public float jumpCooldown = 1f;
+
+    [Header("Visuals")]
+    [Tooltip("Flip the enemy's X scale to face the direction it's moving.")]
+    [SerializeField] public bool flipSprite = true;
     public float loseInterestTime = 3f;
 
     [Header("Pursuit")]
