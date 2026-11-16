@@ -1526,7 +1526,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9ac94b19e4f7cce4dae22e2efdbfba96, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
-  playerStatsSO: {fileID: 0}
+  playerStatsSO: {fileID: 11400000, guid: 654e071d369d20c4a81fcd6bfaafc3f2, type: 2}
   currentHearts: 0
   elapsedInvincibleTime: 0
 --- !u!1 &613750356 stripped
@@ -1691,9 +1691,6 @@ PrefabInstance:
       addedObject: {fileID: 1217375510}
     - targetCorrespondingSourceObject: {fileID: -8653719598885068355, guid: a48db0cb0e0934f449f2b31046e670f7, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1217375509}
-    - targetCorrespondingSourceObject: {fileID: -8653719598885068355, guid: a48db0cb0e0934f449f2b31046e670f7, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 1217375512}
     - targetCorrespondingSourceObject: {fileID: -8653719598885068355, guid: a48db0cb0e0934f449f2b31046e670f7, type: 3}
       insertIndex: -1
@@ -1701,6 +1698,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8653719598885068355, guid: a48db0cb0e0934f449f2b31046e670f7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1217375513}
+    - targetCorrespondingSourceObject: {fileID: -8653719598885068355, guid: a48db0cb0e0934f449f2b31046e670f7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1217375514}
   m_SourcePrefab: {fileID: 4843985084834002234, guid: a48db0cb0e0934f449f2b31046e670f7, type: 3}
 --- !u!4 &662453852 stripped
 Transform:
@@ -2617,19 +2617,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: -8653719598885068355, guid: a48db0cb0e0934f449f2b31046e670f7, type: 3}
   m_PrefabInstance: {fileID: 662453851}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1217375509
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1217375508}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 26b170ee308d62048b46c3e6150e0f58, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ReturntoCamp
-  campSpawnPoint: {x: 0, y: 1.5}
 --- !u!61 &1217375510
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2772,6 +2759,19 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 3}
   m_EdgeRadius: 0
+--- !u!114 &1217375514
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1217375508}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9b2ec1c0b8b8c942965a88b712fac6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InflictDamage
+  damage: 1
 --- !u!1001 &1218789982
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4429,11 +4429,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1184505781808948531, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 142.6
+      value: 71.1
       objectReference: {fileID: 0}
     - target: {fileID: 1184505781808948531, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 9.37
+      value: 8.1
       objectReference: {fileID: 0}
     - target: {fileID: 1184505781808948531, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
       propertyPath: m_LocalPosition.z

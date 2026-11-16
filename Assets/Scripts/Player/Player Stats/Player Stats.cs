@@ -23,14 +23,16 @@ public class PlayerStats : MonoBehaviour, IDamageable
     }
 
     public void TakeDamage(int dmg)
-    {
-        elapsedInvincibleTime = 0f;
-        
+    {   
         if (Time.time < elapsedInvincibleTime || currentHearts <= 0) return;
-        
-        elapsedInvincibleTime = Time.time + elapsedInvincibleTime;
         currentHearts -= dmg;
+        elapsedInvincibleTime = Time.time + playerStatsSO.invincibilityTime;
         playerStatsSO.PlayerTakeDamage();
+
+        if (currentHearts <= 0)
+        {
+            playerStatsSO.PlayerDead();
+        }
     }
 
     public bool PlayerDead()
