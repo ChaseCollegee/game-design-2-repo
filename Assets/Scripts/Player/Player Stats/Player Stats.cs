@@ -3,27 +3,40 @@ using UnityEngine;
 public class PlayerStats : MonoBehaviour, IDamageable
 {
     public PlayerStatsSO playerStatsSO;
-    public int hearts = 10;
+    public int currentHearts;
+    public float elapsedInvincibleTime = 0f;
+
+    void Awake()
+    {
+        if (playerStatsSO == null) return;
+        currentHearts = playerStatsSO.hearts;
+    }
 
     void OnEnable()
     {
         playerStatsSO.OnPlayerDead += PlayerDead;
-        playerStatsSO.OnPlayerTakeDamage += TakeDamage;
     }
 
     void OnDisable()
     {
         playerStatsSO.OnPlayerDead -= PlayerDead;
-        playerStatsSO.OnPlayerTakeDamage += TakeDamage;
     }
 
     public void TakeDamage(int dmg)
-    {
-        hearts -= dmg;
+    {   
+        if (Time.time < elapsedInvincibleTime || currentHearts <= 0) return;
+        currentHearts -= dmg;
+        elapsedInvincibleTime = Time.time + playerStatsSO.invincibilityTime;
+        playerStatsSO.PlayerTakeDamage();
+
+        if (currentHearts <= 0)
+        {
+            playerStatsSO.PlayerDead();
+        }
     }
 
     public bool PlayerDead()
     {
-        return hearts <= 0;
+        return currentHearts <= 0;
     }
 }

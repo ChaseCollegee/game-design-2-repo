@@ -7,15 +7,18 @@ using UnityEngine;
 public class PlayerStatsSO : ScriptableObject
 {
     public Func<bool> OnPlayerDead;
-    public event Action<int> OnPlayerTakeDamage;
+    public event Action OnPlayerTakeDamage;
+
+    public int hearts = 10;
+    public float invincibilityTime = 1f;
 
     public bool PlayerDead()
     {
         return OnPlayerDead.Invoke();
     }
 
-    public void PlayerTakeDamage(int dmg)
+    public void PlayerTakeDamage()
     {
-        OnPlayerTakeDamage?.Invoke(dmg);
+        OnPlayerTakeDamage?.Invoke();
     }
 }
