@@ -26,4 +26,4 @@ MonoBehaviour:
   facesLeft: 1
   flipSprite: 1
   loseInterestTime: 3
-  stopAtLedges: 1
+  stopAtLedges: 0
