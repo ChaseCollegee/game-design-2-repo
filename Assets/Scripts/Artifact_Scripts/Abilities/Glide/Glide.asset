@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 71bae7e1f9ac52e40b4d5756705a388e, type: 3}
   m_Name: Glide
   m_EditorClassIdentifier: Assembly-CSharp::Glide
-  id: 
+  id: Glide
   icon: {fileID: 0}
-  cooldown: 1
+  cooldown: 15
   jumpVelocity: 12
   glideFallSpeed: 1.5
   glideBrake: 30

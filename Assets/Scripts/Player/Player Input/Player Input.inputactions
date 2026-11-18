@@ -298,6 +298,17 @@
                 {
                     "name": "",
                     "id": "16c659f6-b233-4417-a10d-5d20394b70cc",
+                    "path": "<Keyboard>/3",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Queue Artifact 3",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "78ea3f7b-4895-4b6d-8325-e7cf63190127",
                     "path": "<Keyboard>/e",
                     "interactions": "",
                     "processors": "",
@@ -309,6 +320,17 @@
                 {
                     "name": "",
                     "id": "32f67e11-0625-45be-8b91-bc04e2ada976",
+                    "path": "<Keyboard>/4",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Queue Artifact 4",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "9b08e3bb-b9f8-498d-a6cd-f707a6bafd2e",
                     "path": "<Keyboard>/r",
                     "interactions": "",
                     "processors": "",
