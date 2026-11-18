@@ -138,7 +138,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.99648666, y: 0.99151134}
+  m_Size: {x: 1, y: 7}
   m_EdgeRadius: 0
 --- !u!114 &4655911009883684543
 MonoBehaviour:
@@ -153,3 +153,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PurificationBlocker
   purificationScript: {fileID: 0}
+  purificationThreshold: 0

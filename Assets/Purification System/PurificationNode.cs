@@ -1,28 +1,20 @@
 using UnityEngine;
 
-public class PurificationNode : InteractionRequirementBase, IInteractable
-{    
-    [Header("Interaction to add")]
-    public InteractionData interationData;
+[RequireComponent(typeof(BoxCollider2D))]
+public class PurificationNode : MonoBehaviour, IInteractable
+{
     //Reference to global object, feel free to change
     [SerializeField] private PurificationManager purificationScript;
     [SerializeField] private int purificationAdded = 0;
 
-
+    [Header("Interaction to add")]
+    public InteractionData interationData;
 
     private bool purified = false;
 
     void Awake()
     {
-        if (purified || interactionListSO.HasInteraction(interationData))
-        {
-            gameObject.SetActive(false);
-        }
-
-        if (purificationScript == null)
-        {
-            purificationScript = FindAnyObjectByType<PurificationManager>();
-        }
+        GetComponent<BoxCollider2D>().isTrigger = true;
     }
 
     //Adds to global purification level, check if purified already before using this
@@ -35,9 +27,8 @@ public class PurificationNode : InteractionRequirementBase, IInteractable
     {
         if (!purified)
         {
-            increasePurification();
             purified = true;
-            interactionListSO.AddToInteractionDataList(interationData);
+            increasePurification();
             return true;
         }
         return false;

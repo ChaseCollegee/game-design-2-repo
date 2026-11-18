@@ -10,6 +10,14 @@ public class PurificationBlocker : MonoBehaviour
     private SpriteRenderer spriteRenderer;
     private bool purified = false;
 
+    void Awake()
+    {
+        if (purificationScript == null)
+        {
+            purificationScript = FindAnyObjectByType<PurificationManager>();
+        }
+    }
+
     void Start()
     {
         boxCollider = GetComponent<BoxCollider2D>();
