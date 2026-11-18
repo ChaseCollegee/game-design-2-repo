@@ -1,9 +1,16 @@
+using System;
 using TMPro;
+using Unity.Hierarchy.Editor;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class AbilitySlot : MonoBehaviour
 {
+    [Header("Cooldown")]
+    public event Action OnAbilitySlotUsed;
+    public bool onCoolDown;
+
+    [Header("State")]
     public InputActionReference slotAction;
     public AbilityManager abilityManager;
     public AbilityDefinition abilityDefinition;
@@ -12,6 +19,7 @@ public class AbilitySlot : MonoBehaviour
     [Header("UI Elements")]
     public GameObject self;
     public GameObject selectedBorder;
+    public ArtifactUICooldown artifactUICooldown;
 
     void Awake()
     {
@@ -65,5 +73,11 @@ public class AbilitySlot : MonoBehaviour
     {
         unlocked = true;
         self.SetActive(true);
+    }
+
+    public void AbilityUsed()
+    {
+        OnAbilitySlotUsed?.Invoke();
+        onCoolDown = true;
     }
 }
