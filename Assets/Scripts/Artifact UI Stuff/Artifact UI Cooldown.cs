@@ -21,12 +21,18 @@ public class ArtifactUICooldown : MonoBehaviour
 
     public IEnumerator BeginSlotCooldown(float time)
     {
-        while(elapsedTime < time)
+        string baseText = text.text;
+        float elapsed = 0f;         
+
+        while (elapsed < time)
         {
-            text.text += "(" + ((int) (time - elapsedTime)).ToString() + ")";
+            elapsed += Time.deltaTime;
+            int secondsLeft = Mathf.CeilToInt(time - elapsed);
+            text.text = $"{baseText} ({secondsLeft})";
             yield return null;
         }
-        yield break;
+
+        text.text = baseText;
     }
 
     public void InvokeBeginSlotCooldown(float time)
