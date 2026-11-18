@@ -7,8 +7,8 @@ using UnityEngine.InputSystem;
 public class AbilitySlot : MonoBehaviour
 {
     [Header("Cooldown")]
-    public event Action OnAbilitySlotUsed;
     public bool onCoolDown;
+    public event Action OnAbilitySlotUsed;
 
     [Header("State")]
     public InputActionReference slotAction;
