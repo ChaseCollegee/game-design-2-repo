@@ -231,7 +231,7 @@ SpriteRenderer:
   m_Size: {x: 0.5133333, y: 0.53}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &13933915
@@ -499,7 +499,7 @@ SpriteRenderer:
   m_Size: {x: 0.8933333, y: 0.5366667}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &54849259
@@ -740,7 +740,7 @@ SpriteRenderer:
   m_Size: {x: 1.0466666, y: 0.53333336}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &101997304
@@ -3285,7 +3285,7 @@ SpriteRenderer:
   m_Size: {x: 0.5133333, y: 0.53}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1001 &560712777
@@ -3585,7 +3585,7 @@ SpriteRenderer:
   m_Size: {x: 0.34333333, y: 0.33666667}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1001 &589448041
@@ -4086,7 +4086,7 @@ SpriteRenderer:
   m_Size: {x: 0.31666666, y: 0.7133333}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &721014569
@@ -4446,6 +4446,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 731706160}
   m_CullTransparentMesh: 1
+--- !u!95 &740149588 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 7284872079834269022, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
+  m_PrefabInstance: {fileID: 3733969884731949997}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &760134139 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8556558822280670698, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
@@ -4765,7 +4770,7 @@ SpriteRenderer:
   m_Size: {x: 0.67, y: 0.8566667}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &827850462
@@ -4885,7 +4890,7 @@ SpriteRenderer:
   m_Size: {x: 0.67, y: 0.8566667}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1001 &828832268
@@ -5140,7 +5145,7 @@ SpriteRenderer:
   m_Size: {x: 0.8933333, y: 0.5366667}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &861834525
@@ -5260,7 +5265,7 @@ SpriteRenderer:
   m_Size: {x: 0.61333334, y: 0.49333334}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &884730212
@@ -5825,7 +5830,7 @@ SpriteRenderer:
   m_Size: {x: 0.37, y: 0.28333333}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &1052083273
@@ -5940,7 +5945,7 @@ SpriteRenderer:
   m_Size: {x: 0.34333333, y: 0.33666667}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &1098608681
@@ -6373,7 +6378,7 @@ SpriteRenderer:
   m_Size: {x: 1.0466666, y: 0.53333336}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &1179348811
@@ -6959,7 +6964,7 @@ SpriteRenderer:
   m_Size: {x: 0.79333335, y: 0.80333334}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &1222110332
@@ -7715,7 +7720,7 @@ SpriteRenderer:
   m_Size: {x: 0.54, y: 0.9}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &1316667362
@@ -8335,7 +8340,7 @@ SpriteRenderer:
   m_Size: {x: 0.79333335, y: 0.80333334}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &1402063265
@@ -8738,7 +8743,7 @@ SpriteRenderer:
   m_Size: {x: 0.5733333, y: 0.52666664}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &1510281967
@@ -9403,7 +9408,7 @@ SpriteRenderer:
   m_Size: {x: 0.37, y: 0.28333333}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &1696468709
@@ -9521,7 +9526,7 @@ SpriteRenderer:
   m_Size: {x: 0.31666666, y: 0.7133333}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &1698481274
@@ -9638,7 +9643,7 @@ SpriteRenderer:
   m_Size: {x: 0.5733333, y: 0.52666664}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &1699096838
@@ -9994,7 +9999,7 @@ SpriteRenderer:
   m_Size: {x: 0.75666666, y: 0.53333336}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &1752013956
@@ -10109,7 +10114,7 @@ SpriteRenderer:
   m_Size: {x: 0.63666666, y: 0.25333333}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &1789180031
@@ -87563,7 +87568,7 @@ SpriteRenderer:
   m_Size: {x: 0.54, y: 0.9}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &1853616349
@@ -88007,7 +88012,7 @@ SpriteRenderer:
   m_Size: {x: 0.61333334, y: 0.49333334}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &1932905327
@@ -88156,7 +88161,7 @@ SpriteRenderer:
   m_Size: {x: 0.75666666, y: 0.53333336}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &2006669763
@@ -88271,7 +88276,7 @@ SpriteRenderer:
   m_Size: {x: 0.63666666, y: 0.25333333}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &2019705320
@@ -88486,7 +88491,7 @@ SpriteRenderer:
   m_Size: {x: 0.56, y: 0.54}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &2072706674
@@ -89030,7 +89035,7 @@ SpriteRenderer:
   m_Size: {x: 0.56, y: 0.54}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1 &2139704192
@@ -89344,7 +89349,7 @@ PrefabInstance:
     - target: {fileID: 892572774596704284, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
       propertyPath: animator
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 740149588}
     - target: {fileID: 897897600105470743, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -89511,6 +89516,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7759026734693694155, guid: ee674fe672039a84597834c60783fa93, type: 3}
+      propertyPath: dialogueGraph
+      value: 
+      objectReference: {fileID: 11400000, guid: 818911857ad09994a82028f28c28186b, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
