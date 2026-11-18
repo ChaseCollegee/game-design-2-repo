@@ -34,6 +34,7 @@ public class TimeManager : MonoBehaviour
     private void Update()
     {
         if (!paused) {
+            if (curTime > dayDuration) curTime = 0f;
             curTime += Time.deltaTime;
             //Right now this can be > 1
             dayProgress = curTime / dayDuration;
