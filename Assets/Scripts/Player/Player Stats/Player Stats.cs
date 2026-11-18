@@ -2,12 +2,23 @@ using UnityEngine;
 
 public class PlayerStats : MonoBehaviour, IDamageable
 {
+    public static PlayerStats instance { get; private set; }
     public PlayerStatsSO playerStatsSO;
     public int currentHearts;
     public float elapsedInvincibleTime = 0f;
 
     void Awake()
     {
+        //singleton and dontdestroy
+        if (instance != null && instance != this)
+        {
+            Destroy(gameObject);
+            Debug.Log("Duplicate PlayerStats destroyed");
+            return;
+        }
+        instance = this;
+        DontDestroyOnLoad(gameObject);
+
         if (playerStatsSO == null) return;
         currentHearts = playerStatsSO.hearts;
     }

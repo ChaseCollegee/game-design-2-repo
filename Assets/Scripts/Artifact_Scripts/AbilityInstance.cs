@@ -3,11 +3,13 @@ using UnityEngine;
 [System.Serializable]
 public class AbilityInstance
 {
+    public string abilityName;
     public AbilityDefinition definition { get; }
     public float _readyTime;
     public AbilityInstance(AbilityDefinition definition)
     {
         this.definition = definition;
+        abilityName = definition.name;
     }
 
     public bool IsReady => Time.time >= _readyTime;

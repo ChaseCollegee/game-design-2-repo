@@ -4,6 +4,10 @@ using System.Collections.Generic;
 
 public class AbilityManager : MonoBehaviour
 {
+    [Header("Caster fields")]
+    public GameObject caster;
+
+    [Header("Misc")]
     public ArtifactDatabase database;
     [SerializeField] int slotCount = 10;
     AbilityInstance[] _slots;
@@ -19,6 +23,7 @@ public class AbilityManager : MonoBehaviour
     void Awake()
     {
         _slots = new AbilityInstance[slotCount];
+        caster = GameObject.FindWithTag("Player");
     }
 
     void Start()
@@ -32,50 +37,71 @@ public class AbilityManager : MonoBehaviour
     // add an ability to the hotbar (_slots)
     public bool TryAdd(AbilityDefinition def)
     {
-        int emptySlot = -1;
-        
-        // find an empty slot
-        for (int i = 0; i < slotCount; i++)
+        foreach (AbilitySlot slot in abilitySlots)
         {
-            if (_slots[i] == null)
+            if (slot.abilityDefinition == def)
             {
-                emptySlot = i;
-                break;
+                slot.gameObject.SetActive(true);
+                slot.Unlocked();
+                return true;
             }
         }
+        return false;
+        // int emptySlot = -1;
+        
+        // // find an empty slot
+        // for (int i = 0; i < slotCount; i++)
+        // {
+        //     if (_slots[i] == null)
+        //     {
+        //         emptySlot = i;
+        //         break;
+        //     }
+        // }
 
-        // if there's no empty slots, return
-        if (emptySlot < 0) return false;
+        // // if there's no empty slots, return
+        // if (emptySlot < 0) return false;
 
-        _slots[emptySlot] = new AbilityInstance(def);
-        OnAbilityChanged?.Invoke(emptySlot, _slots[emptySlot]);
-        return true;
+        // _slots[emptySlot] = new AbilityInstance(def);
+        // OnAbilityChanged?.Invoke(emptySlot, _slots[emptySlot]);
+        // return true;
     }
 
     public void UseSlot(Vector2 aimDirection)
     {
-        if (abilityInQueue == null) return;
-        abilityInQueue.TryUse(new AbilityContext { Caster = gameObject, Runner = this, AimDirection = aimDirection});
+        if (abilityInQueue == null || abilityInQueue.definition == null)
+        {
+            return;
+        }
+        abilityInQueue.TryUse(new AbilityContext { Caster = caster, Runner = this, AimDirection = aimDirection});
     }
 
-    public void AddAbilityToQueue(AbilitySlot def)
+    public void AddAbilityToQueue(AbilitySlot slot)
     {
-        foreach (AbilitySlot slot in abilitySlots)
+        if (slot == null || slot.abilityDefinition == null)
         {
-            if (abilitySlots != null)
-            {
-                slot.AbilitySelected(false);
-            }
+            Debug.LogWarning("AddAbilityToQueue: slot or its abilityDefinition is null", this);
+            return;
         }
 
-        if (abilityInQueue.definition == def)
+        // Check this BEFORE changing anything, and safely handle "nothing queued"
+        bool pressedSameAbility = abilityInQueue != null &&
+                                abilityInQueue.definition == slot.abilityDefinition;
+
+        // Clear every slot's highlight
+        foreach (AbilitySlot s in abilitySlots)
+        {
+            if (s != null) s.AbilitySelected(false); // was checking the list, not the slot
+        }
+
+        // Locked, or pressed the same key again -> deselect
+        if (!slot.unlocked || pressedSameAbility)
         {
             abilityInQueue = null;
+            return;
         }
-        abilityInQueue = new AbilityInstance(def.abilityDefinition);
-        def.AbilitySelected(true);
+
+        abilityInQueue = new AbilityInstance(slot.abilityDefinition);
+        slot.AbilitySelected(true);
     }
-
-    public AbilityInstance GetSlot(int i) => _slots[i];
-
 }

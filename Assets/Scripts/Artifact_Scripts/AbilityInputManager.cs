@@ -7,6 +7,7 @@ using System;
 /// </summary>
 public class AbilityInputManager : MonoBehaviour
 {
+    static AbilityInputManager instance;
     [SerializeField] AbilityManager abilityManager;
     [SerializeField] InputActionReference[] slotActions;
     [SerializeField] int slotCount = 10;
@@ -16,7 +17,14 @@ public class AbilityInputManager : MonoBehaviour
 
     void Awake()
     {
-        // slotActions = new InputActionReference[slotCount];
+        //singleton
+        if (instance != null && instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+        DontDestroyOnLoad(gameObject);
+        instance = this;
     }
 
     void OnEnable()
@@ -39,7 +47,7 @@ public class AbilityInputManager : MonoBehaviour
     // left click
     void OnAbilityPressed(InputAction.CallbackContext ctx)
     {
-        Vector2 facing = new Vector2(Mathf.Sign(transform.localScale.x), 0f);
+        Vector2 facing = new Vector2(Mathf.Sign(abilityManager.caster.transform.localScale.x), 0f);
         abilityManager.UseSlot(facing);
     }
 }

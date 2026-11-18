@@ -57,7 +57,7 @@
                     "priority": 0
                 },
                 {
-                    "name": "Use Artifact 1",
+                    "name": "Queue Artifact 1",
                     "type": "Button",
                     "id": "7438be46-26ef-434b-8813-f7a6114fb529",
                     "expectedControlType": "",
@@ -67,7 +67,7 @@
                     "priority": 0
                 },
                 {
-                    "name": "Use Artifact 2",
+                    "name": "Queue Artifact 2",
                     "type": "Button",
                     "id": "da1c23b9-45f1-4df5-bb8d-ae5cc131bf1f",
                     "expectedControlType": "",
@@ -77,7 +77,7 @@
                     "priority": 0
                 },
                 {
-                    "name": "Use Artifact 3",
+                    "name": "Queue Artifact 3",
                     "type": "Button",
                     "id": "1c10be82-cfcb-4cd1-bdc3-d233b3c50c0c",
                     "expectedControlType": "",
@@ -87,9 +87,19 @@
                     "priority": 0
                 },
                 {
-                    "name": "Use Artifact 4",
+                    "name": "Queue Artifact 4",
                     "type": "Button",
                     "id": "d3450fbf-88fd-46aa-8f3e-9e01696fdd6d",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "Use Queued Ability",
+                    "type": "Button",
+                    "id": "16d429e9-72fe-43b6-9b61-8c02e6ca60f5",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -248,7 +258,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Use Artifact 1",
+                    "action": "Queue Artifact 1",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -259,7 +269,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Use Artifact 1",
+                    "action": "Queue Artifact 1",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -270,7 +280,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Use Artifact 2",
+                    "action": "Queue Artifact 2",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -281,7 +291,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Use Artifact 2",
+                    "action": "Queue Artifact 2",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -292,7 +302,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Use Artifact 3",
+                    "action": "Queue Artifact 3",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -303,7 +313,18 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Use Artifact 4",
+                    "action": "Queue Artifact 4",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "1a097b0f-a8a7-46ea-8ef5-00e988d47bad",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Use Queued Ability",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
