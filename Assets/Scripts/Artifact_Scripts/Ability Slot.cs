@@ -8,7 +8,7 @@ public class AbilitySlot : MonoBehaviour
 {
     [Header("Cooldown")]
     public bool onCoolDown;
-    public event Action OnAbilitySlotUsed;
+    public event Action<float> OnAbilitySlotUsed;
 
     [Header("State")]
     public InputActionReference slotAction;
@@ -19,7 +19,6 @@ public class AbilitySlot : MonoBehaviour
     [Header("UI Elements")]
     public GameObject self;
     public GameObject selectedBorder;
-    public ArtifactUICooldown artifactUICooldown;
 
     void Awake()
     {
@@ -77,7 +76,7 @@ public class AbilitySlot : MonoBehaviour
 
     public void AbilityUsed()
     {
-        OnAbilitySlotUsed?.Invoke();
+        OnAbilitySlotUsed?.Invoke(abilityDefinition.cooldown);
         onCoolDown = true;
     }
 }

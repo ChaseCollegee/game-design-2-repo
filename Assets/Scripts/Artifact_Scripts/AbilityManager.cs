@@ -55,7 +55,19 @@ public class AbilityManager : MonoBehaviour
         {
             return;
         }
-        abilityInQueue.TryUse(new AbilityContext { Caster = caster, Runner = this, AimDirection = aimDirection});
+        if (abilityInQueue.TryUse(new AbilityContext { Caster = caster, Runner = this, AimDirection = aimDirection }))
+        {
+            foreach (AbilitySlot slot in abilitySlots)
+            {
+                if (abilityInQueue.definition == slot.abilityDefinition)
+                {
+                    slot.AbilityUsed();
+                    return;
+                }
+            }            
+        }
+        
+
     }
 
     public void AddAbilityToQueue(AbilitySlot slot)

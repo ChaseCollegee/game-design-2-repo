@@ -3058,6 +3058,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 650a67f91941b0c48b22ef3a9fb11e91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AbilitySlot
+  onCoolDown: 0
   slotAction: {fileID: 4790848927472744035, guid: 7535b4f5e777bbb4aba06e350ee6bd93, type: 3}
   abilityManager: {fileID: 388470914}
   abilityDefinition: {fileID: 11400000, guid: 4067a1120feccc046b448fd04cf3e736, type: 2}
@@ -4536,11 +4537,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 731706160}
   m_CullTransparentMesh: 1
---- !u!95 &740149588 stripped
-Animator:
-  m_CorrespondingSourceObject: {fileID: 7284872079834269022, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
-  m_PrefabInstance: {fileID: 3733969884731949997}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &760134139 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8556558822280670698, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
@@ -7219,6 +7215,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 650a67f91941b0c48b22ef3a9fb11e91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AbilitySlot
+  onCoolDown: 0
   slotAction: {fileID: 8085251776054352152, guid: 7535b4f5e777bbb4aba06e350ee6bd93, type: 3}
   abilityManager: {fileID: 388470914}
   abilityDefinition: {fileID: 11400000, guid: f9ee0e6941835044bb2ae5075ac9c4ef, type: 2}
@@ -7550,6 +7547,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 650a67f91941b0c48b22ef3a9fb11e91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AbilitySlot
+  onCoolDown: 0
   slotAction: {fileID: -2090780133900042450, guid: 7535b4f5e777bbb4aba06e350ee6bd93, type: 3}
   abilityManager: {fileID: 388470914}
   abilityDefinition: {fileID: 11400000, guid: f1890073028f43e44803e573785d25fa, type: 2}
@@ -8102,6 +8100,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 650a67f91941b0c48b22ef3a9fb11e91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AbilitySlot
+  onCoolDown: 0
   slotAction: {fileID: -4968548259022920718, guid: 7535b4f5e777bbb4aba06e350ee6bd93, type: 3}
   abilityManager: {fileID: 388470914}
   abilityDefinition: {fileID: 0}
@@ -9004,6 +9003,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 650a67f91941b0c48b22ef3a9fb11e91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AbilitySlot
+  onCoolDown: 0
   slotAction: {fileID: 0}
   abilityManager: {fileID: 388470914}
   abilityDefinition: {fileID: 0}
@@ -89428,22 +89428,6 @@ PrefabInstance:
       propertyPath: itemNotification
       value: 
       objectReference: {fileID: 613750356}
-    - target: {fileID: 723428831089147990, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
-      propertyPath: m_LocalScale.x
-      value: -1
-      objectReference: {fileID: 0}
-    - target: {fileID: 723428831089147990, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 892572774596704284, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
-      propertyPath: animator
-      value: 
-      objectReference: {fileID: 740149588}
-    - target: {fileID: 897897600105470743, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 1184505781808948531, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
       propertyPath: m_LocalPosition.x
       value: 70.75
@@ -89484,33 +89468,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2097968206041181411, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
-      propertyPath: m_SortingOrder
-      value: -12
-      objectReference: {fileID: 0}
     - target: {fileID: 3784693513070911107, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
       propertyPath: m_Name
       value: Temp Player
-      objectReference: {fileID: 0}
-    - target: {fileID: 4521063985281069168, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.113
-      objectReference: {fileID: 0}
-    - target: {fileID: 5290417101258068181, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.2762994
-      objectReference: {fileID: 0}
-    - target: {fileID: 5899426215138777625, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
-      propertyPath: m_SortingOrder
-      value: -13
-      objectReference: {fileID: 0}
-    - target: {fileID: 8968650782488518180, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
-      propertyPath: m_Offset.x
-      value: 0.12
-      objectReference: {fileID: 0}
-    - target: {fileID: 9148540124067550853, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
-      propertyPath: m_SortingOrder
-      value: -11
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
