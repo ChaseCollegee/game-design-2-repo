@@ -34,7 +34,6 @@ public class InteractionListSO : ScriptableObject
 
     #region interaction data storage
     [Header("Interaction Data (general data that exists that player may or may not have)")]
-    public List<InteractionData> interactionDataList = new List<InteractionData>();
     [SerializeField] private Dictionary<string, InteractionData> interactionDataDict = new Dictionary<string, InteractionData>();
     [SerializeField] private HashSet<InteractionData> interactionDataSet = new HashSet<InteractionData>();
 
@@ -44,21 +43,8 @@ public class InteractionListSO : ScriptableObject
     {
         if (interactionData == null) return;
         if (interactionDataDict.ContainsKey(interactionData.interactionID)) return;
-        if (interactionDataList.Contains(interactionData)) return; // ENSURES WE DONT ADD DUPLICATES TO THE LIST
-        interactionDataList.Add(interactionData);
         interactionDataDict.TryAdd(interactionData.interactionID, interactionData);
         interactionDataSet.Add(interactionData);
-    }
-
-    public void InitializeInteractionDataDict()
-    {
-        interactionDataDict.Clear();
-        foreach(InteractionData interaction in interactionDataList)
-        {
-            interactionDataDict.TryAdd(interaction.interactionID, interaction);
-            interactionDataSet.Add(interaction);
-        }
-        //Debug.Log($"Interaction list count: {interactionDataDict.Count}");
     }
     #endregion
 

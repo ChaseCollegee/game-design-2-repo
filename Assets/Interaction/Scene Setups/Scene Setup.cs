@@ -38,48 +38,46 @@ public class SceneSetup : MonoBehaviour
         SetupScene();
     }
 
-public void SetupScene()
-{
-    amountOfTimesSetupSceneCalled++;
-
-    if (interactionListSO == null)
+    public void SetupScene()
     {
-        testText.text = $"interactionListSO is null! ({amountOfTimesSetupSceneCalled})";
-        return;
+        amountOfTimesSetupSceneCalled++;
+
+        if (interactionListSO == null)
+        {
+            testText.text = $"interactionListSO is null! ({amountOfTimesSetupSceneCalled})";
+            return;
+        }
+
+        DialogueActor kokobo = FindNPC("Kokobo");
+        if (kokobo == null)
+        {
+            testText.text = $"Kokobo not found — dialogueActors count: {dialogueActors?.Count ?? -1} ({amountOfTimesSetupSceneCalled})";
+            return;
+        }
+        
+        if (interactionListSO.HasInteraction("Game Started"))
+        {
+            kokobo.ChangeDialogue("Open Shop Dialogue");
+            testText.text = $"Changed to Open Shop Dialogue ({amountOfTimesSetupSceneCalled})";
+        }
+
+        // Beat Game checked FIRST so it wins — see note below
+        if (interactionListSO.HasInteraction("Beat Game"))
+        {
+            kokobo.ChangeDialogue("Game Beaten Dialogue");
+            testText.text = $"Changed to Game Beaten Dialogue ({amountOfTimesSetupSceneCalled})";
+        }
     }
 
-    DialogueActor kokobo = FindNPC("Kokobo");
-    if (kokobo == null)
+    DialogueActor FindNPC(string actorName)
     {
-        testText.text = $"Kokobo not found — dialogueActors count: {dialogueActors?.Count ?? -1} ({amountOfTimesSetupSceneCalled})";
-        return;
-    }
-    
-    if (interactionListSO.HasInteraction("Game Started"))
-    {
-        kokobo.ChangeDialogue("Open Shop Dialogue");
-        testText.text = $"Changed to Open Shop Dialogue ({amountOfTimesSetupSceneCalled})";
-    }
+        if (dialogueActors == null) return null;
 
-    // Beat Game checked FIRST so it wins — see note below
-    if (interactionListSO.HasInteraction("Beat Game"))
-    {
-        kokobo.ChangeDialogue("Game Beaten Dialogue");
-        testText.text = $"Changed to Game Beaten Dialogue ({amountOfTimesSetupSceneCalled})";
+        foreach (DialogueActor actor in dialogueActors)
+        {
+            if (actor == null || actor.actor == null) continue;   // survives null entries
+            if (actor.actor.actorName == actorName) return actor;
+        }
+        return null;
     }
-    
-
-}
-
-DialogueActor FindNPC(string actorName)
-{
-    if (dialogueActors == null) return null;
-
-    foreach (DialogueActor actor in dialogueActors)
-    {
-        if (actor == null || actor.actor == null) continue;   // survives null entries
-        if (actor.actor.actorName == actorName) return actor;
-    }
-    return null;
-}
 }
