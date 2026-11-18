@@ -8,10 +8,15 @@ using UnityEngine;
 ///   1   = layer moves exactly with the camera (looks infinitely far away, e.g. sky)
 ///   0.1 - 0.3 = near background, 0.5 - 0.8 = mid/far background
 ///
+/// The layer's position is calculated from the camera's ABSOLUTE position every frame,
+/// so it looks correct no matter where the player spawns or how the camera got there.
+/// Place each layer in the editor where it should appear when the camera is centred on it.
+///
 /// If infiniteX is on, two copies of the sprite are spawned to the left and right,
-/// and the layer leapfrogs forward/backward so it never runs out.
+/// and the layer snaps by whole sprite widths so it never runs out.
 /// </summary>
 [DisallowMultipleComponent]
+[DefaultExecutionOrder(1000)] // LateUpdate after most camera/follow scripts to avoid jitter
 public class ParallaxLayer : MonoBehaviour
 {
     [Header("References")]
@@ -30,9 +35,14 @@ public class ParallaxLayer : MonoBehaviour
              "Turn off if you already placed copies or use a Tiled SpriteRenderer.")]
     [SerializeField] private bool autoSpawnNeighbors = true;
 
-    private Vector3 startPosition;
-    private Vector3 cameraStartPosition;
+    // Where the layer was placed in the editor. Never changes at runtime.
+    private Vector3 homePosition;
     private float spriteWidth;
+
+    private void Awake()
+    {
+        homePosition = transform.position;
+    }
 
     private void Start()
     {
@@ -45,9 +55,6 @@ public class ParallaxLayer : MonoBehaviour
             enabled = false;
             return;
         }
-
-        startPosition = transform.position;
-        cameraStartPosition = cameraTransform.position;
 
         SpriteRenderer sr = GetComponent<SpriteRenderer>();
         if (sr != null && sr.sprite != null)
@@ -64,32 +71,32 @@ public class ParallaxLayer : MonoBehaviour
             Debug.LogWarning($"{name}: infiniteX needs a SpriteRenderer with a sprite to measure width. Looping disabled.", this);
             infiniteX = false;
         }
+
+        UpdatePosition(); // snap immediately so the very first frame is already correct
     }
 
-    // LateUpdate so we move AFTER the camera has moved this frame (no jitter).
     private void LateUpdate()
     {
-        Vector3 camDelta = cameraTransform.position - cameraStartPosition;
+        UpdatePosition();
+    }
 
-        // How far this layer should move along with the camera.
-        float moveX = camDelta.x * parallaxX;
-        float moveY = camDelta.y * parallaxY;
+    private void UpdatePosition()
+    {
+        Vector3 cam = cameraTransform.position;
 
-        transform.position = new Vector3(
-            startPosition.x + moveX,
-            startPosition.y + moveY,
-            startPosition.z);
+        // When the camera is centred on the home position, the layer sits exactly at home.
+        // As the camera moves away, the layer follows by the parallax fraction.
+        float x = homePosition.x + (cam.x - homePosition.x) * parallaxX;
+        float y = homePosition.y + (cam.y - homePosition.y) * parallaxY;
 
         if (infiniteX && spriteWidth > 0f)
         {
-            // Camera's position relative to this layer's "home" position.
-            float camRelative = cameraTransform.position.x - transform.position.x;
-
-            if (camRelative > spriteWidth)
-                startPosition.x += spriteWidth;
-            else if (camRelative < -spriteWidth)
-                startPosition.x -= spriteWidth;
+            // Jump by whole sprite widths so the middle copy is always the one nearest the camera.
+            // Works in one step even if the camera teleported many widths away.
+            x += Mathf.Round((cam.x - x) / spriteWidth) * spriteWidth;
         }
+
+        transform.position = new Vector3(x, y, homePosition.z);
     }
 
     private void SpawnNeighbor(SpriteRenderer source, int direction)

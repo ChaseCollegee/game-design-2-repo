@@ -1,17 +1,23 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
+/// <summary>
+/// Trigger zone (door, teleporter, room edge) that sends the player to a destination.
+/// </summary>
+[RequireComponent(typeof(Collider2D))]
 public class SceneTransitioner : MonoBehaviour
 {
-    public SpawnPointID spawnPointToSpawnIn;
-    public TeleporterID teleporterID;
+    [SerializeField] private SceneTransitionSetting destination;
+    [SerializeField] private string playerTag = "Player";
 
-    void OnTriggerEnter2D(Collider2D collider)
+    // Runs when the component is first added: makes the collider a trigger automatically.
+    void Reset()
     {
-        if (collider.gameObject.tag == "Player")
-        {
-            UnityEngine.SceneManagement.SceneManager.LoadSceneAsync(teleporterID.desiredScene, LoadSceneMode.Single);
+        GetComponent<Collider2D>().isTrigger = true;
+    }
 
-        }
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        if (destination == null || !other.CompareTag(playerTag)) return;
+        destination.Go();
     }
 }
