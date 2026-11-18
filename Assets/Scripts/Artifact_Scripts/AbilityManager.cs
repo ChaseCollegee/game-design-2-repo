@@ -4,9 +4,14 @@ using System.Collections.Generic;
 
 public class AbilityManager : MonoBehaviour
 {
+    public ArtifactDatabase database;
     [SerializeField] int slotCount = 10;
     AbilityInstance[] _slots;
     [SerializeField] AbilityDefinition[] startingAbilities;
+    public AbilityInstance abilityInQueue;
+
+    [Header("UI Elements")]
+    public List<AbilitySlot> abilitySlots;
 
     // an event that'll be used to update the ability UI (if we make one)
     public event Action<int, AbilityInstance> OnAbilityChanged;
@@ -24,7 +29,7 @@ public class AbilityManager : MonoBehaviour
         }
     }
 
-    // add an ability to the hotbat (_slots)
+    // add an ability to the hotbar (_slots)
     public bool TryAdd(AbilityDefinition def)
     {
         int emptySlot = -1;
@@ -47,23 +52,28 @@ public class AbilityManager : MonoBehaviour
         return true;
     }
 
-    public void UseSlot(int index, Vector2 aimDirection)
+    public void UseSlot(Vector2 aimDirection)
     {
-        // Debug.Log("UseSlot called! Index: " + index);
-        // Debug.Log("Requested Index: " + index);
-        // Debug.Log("Total Slots: " + _slots.Length);
-        if (index < 0 || index >= slotCount || _slots[index] == null) 
+        if (abilityInQueue == null) return;
+        abilityInQueue.TryUse(new AbilityContext { Caster = gameObject, Runner = this, AimDirection = aimDirection});
+    }
+
+    public void AddAbilityToQueue(AbilitySlot def)
+    {
+        foreach (AbilitySlot slot in abilitySlots)
         {
-            Debug.Log("Invalid slot index!");
-            return;
+            if (abilitySlots != null)
+            {
+                slot.AbilitySelected(false);
+            }
         }
-        if (_slots[index] == null)
+
+        if (abilityInQueue.definition == def)
         {
-            // Debug.Log("Ability slot is EMPTY!");
-            return;
+            abilityInQueue = null;
         }
-        // Debug.Log("Activating: " + _slots[index].definition.name);
-        _slots[index].TryUse(new AbilityContext { Caster = gameObject, Runner = this, AimDirection = aimDirection});
+        abilityInQueue = new AbilityInstance(def.abilityDefinition);
+        def.AbilitySelected(true);
     }
 
     public AbilityInstance GetSlot(int i) => _slots[i];

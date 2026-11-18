@@ -36,14 +36,10 @@ public class AbilityInputManager : MonoBehaviour
         }
     }
 
+    // left click
     void OnAbilityPressed(InputAction.CallbackContext ctx)
     {
-        // Debug.Log("KEY 1 INPUT DETECTED!");
-        int slotIndex = Array.FindIndex(slotActions, s => s.action.id == ctx.action.id);
-        if (slotIndex >= 0)
-        {
-            Vector2 facing = new Vector2(Mathf.Sign(transform.localScale.x), 0f);
-            abilityManager.UseSlot(slotIndex, facing);
-        }
+        Vector2 facing = new Vector2(Mathf.Sign(transform.localScale.x), 0f);
+        abilityManager.UseSlot(facing);
     }
 }
