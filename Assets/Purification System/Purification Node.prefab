@@ -105,3 +105,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0fef9e9ad31f95a499d26ad0c1312017, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  interactionListSO: {fileID: 11400000, guid: 90b7a8d534c2c8e4a98b8ff7e750a149, type: 2}
+  requiredInteractions: []
+  mustNotHaveInteractions: []
+  purificationScript: {fileID: 0}
+  purificationAdded: 0
+  interationData: {fileID: 0}
