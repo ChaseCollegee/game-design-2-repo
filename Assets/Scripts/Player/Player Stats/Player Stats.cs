@@ -44,6 +44,12 @@ public class PlayerStats : MonoBehaviour, IDamageable
     {
         if (Time.time < elapsedInvincibleTime || currentHearts <= 0) return;
         currentHearts -= dmg;
+        if (currentHearts > 10)
+        {
+            currentHearts = 10;
+            playerStatsSO.PlayerHealthChange(currentHearts);
+            return;
+        }
         elapsedInvincibleTime = Time.time + playerStatsSO.invincibilityTime;
         playerStatsSO.PlayerHealthChange(dmg);
 
