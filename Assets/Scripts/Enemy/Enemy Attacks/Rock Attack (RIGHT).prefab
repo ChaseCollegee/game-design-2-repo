@@ -371,7 +371,7 @@ GameObject:
   - component: {fileID: 7424101912645432218}
   - component: {fileID: 5102182031447635254}
   m_Layer: 10
-  m_Name: Rock Attack
+  m_Name: Rock Attack (RIGHT)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
