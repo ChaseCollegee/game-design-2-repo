@@ -1,7 +1,10 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 public class PlayerStats : MonoBehaviour, IDamageable
 {
+    public UnityEvent OnPlayerDead;
+
     public static PlayerStats instance { get; private set; }
     public PlayerStatsSO playerStatsSO;
     public int currentHearts;
@@ -40,9 +43,10 @@ public class PlayerStats : MonoBehaviour, IDamageable
         elapsedInvincibleTime = Time.time + playerStatsSO.invincibilityTime;
         playerStatsSO.PlayerTakeDamage();
 
-        if (currentHearts <= 0)
+        if (PlayerDead())
         {
-            playerStatsSO.PlayerDead();
+            OnPlayerDead.Invoke();
+            // playerStatsSO.PlayerDead();
         }
     }
 

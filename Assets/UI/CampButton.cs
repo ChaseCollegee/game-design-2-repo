@@ -2,20 +2,19 @@ using UnityEngine;
 
 public class CampButton : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    public SceneTransitionSetting destination;
 
     public void PressCampButton()
     {
+        Rigidbody2D player = FindAnyObjectByType<Rigidbody2D>();
 
+        // makes sure the player doesn't free fall and possibly clip
+        if (player != null && player.CompareTag("Player"))
+        {
+            player.linearVelocity = Vector2.zero;
+        }
+
+
+        destination.Go();
     }
 }
