@@ -82,11 +82,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3390847874048212357, guid: 7fbb279f9b49b2c4e91509e05daa2040, type: 3}
       propertyPath: InitialModule.startSize.scalar
-      value: 0.1
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 3390847874048212357, guid: 7fbb279f9b49b2c4e91509e05daa2040, type: 3}
       propertyPath: InitialModule.startSpeed.scalar
-      value: 1
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 3390847874048212357, guid: 7fbb279f9b49b2c4e91509e05daa2040, type: 3}
       propertyPath: EmissionModule.m_Bursts.Array.size
