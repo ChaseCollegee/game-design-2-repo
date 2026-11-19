@@ -30,24 +30,28 @@ public class PlayerStats : MonoBehaviour, IDamageable
     {
         playerStatsSO.OnPlayerDead += PlayerDead;
         playerStatsSO.OnGetHearts += GetHearts;
+        playerStatsSO.OnInflictDamage += TakeDamage;
     }
 
     void OnDisable()
     {
         playerStatsSO.OnPlayerDead -= PlayerDead;
         playerStatsSO.OnGetHearts -= GetHearts;
+        playerStatsSO.OnInflictDamage -= TakeDamage;
     }
 
     public void TakeDamage(int dmg)
-    {   
+    {
         if (Time.time < elapsedInvincibleTime || currentHearts <= 0) return;
         currentHearts -= dmg;
         elapsedInvincibleTime = Time.time + playerStatsSO.invincibilityTime;
-        playerStatsSO.PlayerTakeDamage(dmg);
+        playerStatsSO.PlayerHealthChange(dmg);
 
         if (PlayerDead())
         {
             OnPlayerDead.Invoke();
+            currentHearts = 10;
+            playerStatsSO.PlayerHealthChange(currentHearts);
             // playerStatsSO.PlayerDead();
         }
     }

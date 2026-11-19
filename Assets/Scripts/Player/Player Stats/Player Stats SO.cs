@@ -7,8 +7,9 @@ using UnityEngine;
 public class PlayerStatsSO : ScriptableObject
 {
     public Func<bool> OnPlayerDead;
-    public event Action<int> OnPlayerTakeDamage;
+    public event Action<int> OnPlayerHealthChange;
     public Func<int> OnGetHearts;
+    public event Action<int> OnInflictDamage;
 
     public int hearts = 10;
     public float invincibilityTime = 1f;
@@ -18,13 +19,18 @@ public class PlayerStatsSO : ScriptableObject
         return OnPlayerDead.Invoke();
     }
 
-    public void PlayerTakeDamage(int dmg)
+    public void PlayerHealthChange(int dmg)
     {
-        OnPlayerTakeDamage?.Invoke(dmg);
+        OnPlayerHealthChange?.Invoke(dmg);
     }
 
     public int GetHearts()
     {
         return OnGetHearts.Invoke();
+    }
+
+    public void InflictDamage(int dmg)
+    {
+        OnInflictDamage?.Invoke(dmg);
     }
 }

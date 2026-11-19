@@ -10,12 +10,12 @@ public class UpdateHealthBar : MonoBehaviour
 
     void OnEnable()
     {
-        playerStats.OnPlayerTakeDamage += UpdateHealthBarUI;
+        playerStats.OnPlayerHealthChange += UpdateHealthBarUI;
     }
 
     void OnDisable()
     {
-        playerStats.OnPlayerTakeDamage -= UpdateHealthBarUI;
+        playerStats.OnPlayerHealthChange -= UpdateHealthBarUI;
     }
 
     public void UpdateHealthBarUI(int health)

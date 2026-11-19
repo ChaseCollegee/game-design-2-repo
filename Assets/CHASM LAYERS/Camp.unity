@@ -87133,6 +87133,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player and UI
       objectReference: {fileID: 0}
+    - target: {fileID: 2520892072824945888, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+      propertyPath: itemNotification
+      value: 
+      objectReference: {fileID: 4632317553778065517}
     - target: {fileID: 2592167862194292184, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -87245,6 +87249,11 @@ PrefabInstance:
       addedObject: {fileID: 1696361076}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+--- !u!1 &4632317553778065517 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1714248118847255376, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+  m_PrefabInstance: {fileID: 4632317553778065516}
+  m_PrefabAsset: {fileID: 0}
 --- !u!212 &5490165732561052712
 SpriteRenderer:
   serializedVersion: 3

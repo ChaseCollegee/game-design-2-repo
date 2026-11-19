@@ -32,7 +32,6 @@ Transform:
   m_Children:
   - {fileID: 4911073243783030537}
   - {fileID: 4544393028942461229}
-  - {fileID: 4077563474481285172}
   - {fileID: 2159029488444573392}
   - {fileID: 7693243455501901940}
   - {fileID: 7578263905521128163}
@@ -279,7 +278,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 4238129049055494204}
+    m_TransformParent: {fileID: 4908893037309627740}
     m_Modifications:
     - target: {fileID: 38918429174375085, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
       propertyPath: m_text
@@ -442,6 +441,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
+--- !u!1 &1714248118847255376 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6292215093232192526, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
+  m_PrefabInstance: {fileID: 4654553635209969502}
+  m_PrefabAsset: {fileID: 0}
 --- !u!224 &4077563474481285172 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 8650889036352845674, guid: 56793a009c9bfb440a35e7d4eb87bd7f, type: 3}
@@ -499,6 +503,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Temp Player
       objectReference: {fileID: 0}
+    - target: {fileID: 8544402123074360463, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
+      propertyPath: itemNotification
+      value: 
+      objectReference: {fileID: 1714248118847255376}
     - target: {fileID: 8917442854492633180, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
       propertyPath: OnPlayerDead.m_PersistentCalls.m_Calls.Array.size
       value: 1
@@ -529,7 +537,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 1184505781808948531, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4077563474481285172}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 065aa4d005ed84c4fb5f6f06f1c996fb, type: 3}
 --- !u!4 &4908893037309627740 stripped
