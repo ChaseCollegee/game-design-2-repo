@@ -17,3 +17,4 @@ MonoBehaviour:
   actorName: Eerie Woman
   actorSprites:
   - {fileID: -3736350203952001020, guid: 8e5bac5cfc9c3914f96440f589465dcf, type: 3}
+  - {fileID: -3736350203952001020, guid: 6ec2a6fa9d6467e4d996f6bd96a34cce, type: 3}

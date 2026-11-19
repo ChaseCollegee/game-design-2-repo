@@ -264,30 +264,8 @@
                 },
                 {
                     "name": "",
-                    "id": "9eda78cf-10b7-4524-8cc5-e7241eef7aad",
-                    "path": "<Keyboard>/q",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Queue Artifact 1",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "09fe9e13-c399-49fb-b80f-847cca04a88a",
                     "path": "<Keyboard>/2",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Queue Artifact 2",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "2d437694-794e-4736-9c65-34a85f233653",
-                    "path": "<Keyboard>/w",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -308,30 +286,8 @@
                 },
                 {
                     "name": "",
-                    "id": "78ea3f7b-4895-4b6d-8325-e7cf63190127",
-                    "path": "<Keyboard>/e",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Queue Artifact 3",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "32f67e11-0625-45be-8b91-bc04e2ada976",
                     "path": "<Keyboard>/4",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Queue Artifact 4",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "9b08e3bb-b9f8-498d-a6cd-f707a6bafd2e",
-                    "path": "<Keyboard>/r",
                     "interactions": "",
                     "processors": "",
                     "groups": "",

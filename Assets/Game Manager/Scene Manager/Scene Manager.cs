@@ -5,7 +5,7 @@ using System.Collections.Generic;
 public abstract class SceneManager : MonoBehaviour
 {
     public DialogueGraphList dialogueList;
-    public NPCDatabase npcDatabase;
+    public ActorList actorList;
     public InteractionListSO interactionList;
     public List<GameObject> Objects = new List<GameObject>();
     public List<GameObject> NPCSpawnLocations = new List<GameObject>();
@@ -100,12 +100,12 @@ public abstract class SceneManager : MonoBehaviour
 
         if (spawnLocationIndex == -1)
         {
-            GameObject noSpawnNPC = Instantiate(npcDatabase.GetNPC(npcName).npcPrefab, new Vector3(0, 100, 0), Quaternion.identity);
+            GameObject noSpawnNPC = Instantiate(actorList.GetActor(npcName).dialogueActor.gameObject, new Vector3(0, 100, 0), Quaternion.identity);
             SpawnedNPCReferences.Add(noSpawnNPC);
             return;
         }
 
-        GameObject npc = Instantiate(npcDatabase.GetNPC(npcName).npcPrefab, NPCSpawnLocations[spawnLocationIndex].transform.position, Quaternion.identity);
+        GameObject npc = Instantiate(actorList.GetActor(npcName).dialogueActor.gameObject, NPCSpawnLocations[spawnLocationIndex].transform.position, Quaternion.identity);
         DialogueActor npcDialogueActor = npc.GetComponentInChildren<DialogueActor>();
         
         npc.name = npcName;
@@ -203,8 +203,13 @@ public abstract class SceneManager : MonoBehaviour
 
     public void RemoveNPC(int index)
     {
+        if (index < 0 || index >= SpawnedNPCReferences.Count) return;
+
+        GameObject npc = SpawnedNPCReferences[index];
         SpawnedNPCReferences.RemoveAt(index);
-        Destroy(SpawnedNPCReferences[index]);
+
+        if (npc != null)
+            Destroy(npc);
     }
     
     public void RemoveAllNPCs()
