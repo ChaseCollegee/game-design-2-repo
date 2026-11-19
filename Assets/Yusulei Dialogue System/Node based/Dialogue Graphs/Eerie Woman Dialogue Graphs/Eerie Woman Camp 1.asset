@@ -152,7 +152,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   guid: 8ea76d129ca4d9b488b0a98177c8473d
   editorPosition: {x: 2900, y: 198}
-  dialogue: I will rest here a little longer... I require all the strength I need before diving deeper.
+  dialogue: I will rest here... I require all the strength I need before diving deeper.
   dialogueOptions: []
   actor: {fileID: 11400000, guid: ed6315b8d3cec774ba459df59f11e7ca, type: 2}
   actorPortraitIndex: 0
@@ -259,7 +259,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   guid: 5274010d157f03a49b1d8b27823d48e0
   editorPosition: {x: 369, y: 198}
-  dialogue: Somehow, the eerie woman found your camp. She doesn't even bother looking up at you.
+  dialogue: Somehow, the eerie woman found your camp.
   dialogueOptions: []
   actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
   actorPortraitIndex: 0
