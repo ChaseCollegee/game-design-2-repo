@@ -8,12 +8,10 @@ public class LayerOneSceneManager : SceneManager
 {
     public override void SetupScene()
     {
-        // if the person has the "Met Suspicious Figure" interaction flag,
-        // remove the suspicious person.
-
-        if (HasInteraction("Met Suspicious Figure"))
+        if (HasInteraction("Saved Eerie Woman"))
         {
-            RemoveNPC("Prototype NPC", true);
+            SpawnOrSetNPC("Eerie Woman", 0, "Eerie Woman Camp 1");
+            SetNPCFacingDirection("Eerie Woman", false); // her sprite naturally faces left, so making it false turns her right
         }
     }
 }

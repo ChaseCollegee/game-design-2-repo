@@ -4125,6 +4125,38 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 90aa5b55d2473e146ada1466ab51cea7, type: 3}
+--- !u!1 &833015523
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 833015524}
+  m_Layer: 0
+  m_Name: NPC Parking Spots
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &833015524
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 833015523}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2065735837}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &855112207
 GameObject:
   m_ObjectHideFlags: 0
@@ -6618,37 +6650,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 434799132}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1328323727
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1328323728}
-  m_Layer: 0
-  m_Name: Prototype Scene Manager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1328323728
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1328323727}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 127.65291, y: 9.1367, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1381778259
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6964,6 +6965,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0eb947d906b3c2848bf06a620ade9019, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueActor
+  npDatabase: {fileID: 0}
   actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
   dialogueGraphList: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
   useDialogueGraph: 1
@@ -8432,10 +8434,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LayerOneSceneManager
   dialogueList: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
-  npcDatabase: {fileID: 11400000, guid: 673d18dbeda37fb47809b3c743f8a7b5, type: 2}
+  actorList: {fileID: 11400000, guid: f9c281fc71b00e944ab972e8249e9a30, type: 2}
   interactionList: {fileID: 11400000, guid: 90b7a8d534c2c8e4a98b8ff7e750a149, type: 2}
   Objects: []
-  NPCSpawnLocations: []
+  NPCSpawnLocations:
+  - {fileID: 2065735836}
   SpawnedNPCReferences:
   - {fileID: 273385331}
 --- !u!4 &1710539033
@@ -87539,7 +87542,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 6, y: 5}
+  m_Size: {x: 3, y: 5}
   m_EdgeRadius: 0
 --- !u!114 &2057181095
 MonoBehaviour:
@@ -87553,12 +87556,44 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0eb947d906b3c2848bf06a620ade9019, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueActor
+  npDatabase: {fileID: 0}
   actor: {fileID: 11400000, guid: 32907e6c169f3f54fa3cef995ba98bc8, type: 2}
   dialogueGraphList: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
   useDialogueGraph: 1
   conversation: {fileID: 0}
   dialogueGraph: {fileID: 11400000, guid: 13da7811a302d3e4caefeffd7bcc8de8, type: 2}
   dialogueManagerSO: {fileID: 11400000, guid: efd2ce641d7dc55409f417e3dc8007b0, type: 2}
+--- !u!1 &2065735836
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2065735837}
+  m_Layer: 0
+  m_Name: Eerie Woman Spawn Point
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2065735837
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2065735836}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 101, y: 1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 833015524}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2133259507
 GameObject:
   m_ObjectHideFlags: 0
@@ -88357,6 +88392,14 @@ PrefabInstance:
       propertyPath: m_SortingLayerID
       value: -1026088743
       objectReference: {fileID: 0}
+    - target: {fileID: 7238865492312339938, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+      propertyPath: interactions.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7238865492312339938, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+      propertyPath: 'interactions.Array.data[0]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 5bfc8495239af1347a17b12b50a86fd1, type: 2}
     - target: {fileID: 7705377236766463948, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: m_SortingLayer
       value: 6
@@ -88535,6 +88578,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0eb947d906b3c2848bf06a620ade9019, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueActor
+  npDatabase: {fileID: 0}
   actor: {fileID: 11400000, guid: eb25ffb57d0b50f4e81b4dc1b7c022d6, type: 2}
   dialogueGraphList: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
   useDialogueGraph: 1
@@ -88621,7 +88665,6 @@ SceneRoots:
   - {fileID: 1863979096}
   - {fileID: 101997305}
   - {fileID: 2144747114163112982}
-  - {fileID: 1328323728}
   - {fileID: 1710539033}
   - {fileID: 205347288}
   - {fileID: 37249080}
@@ -88629,3 +88672,4 @@ SceneRoots:
   - {fileID: 512925460}
   - {fileID: 4632317553778065516}
   - {fileID: 2057181093}
+  - {fileID: 833015524}

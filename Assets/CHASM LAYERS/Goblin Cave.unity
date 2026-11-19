@@ -269,12 +269,20 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: c346167836d391c41bddac6b17e6d82e, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 2504166455690647947, guid: ee674fe672039a84597834c60783fa93, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 464739880}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ee674fe672039a84597834c60783fa93, type: 3}
 --- !u!1 &391019359 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1461563973192533503, guid: ee674fe672039a84597834c60783fa93, type: 3}
+  m_PrefabInstance: {fileID: 391019358}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &391019360 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2504166455690647947, guid: ee674fe672039a84597834c60783fa93, type: 3}
   m_PrefabInstance: {fileID: 391019358}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &464739878
@@ -362,12 +370,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 464739878}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.7071068, w: 0.7071068}
-  m_LocalPosition: {x: 240.956, y: -0.202, z: 0}
-  m_LocalScale: {x: 0.1, y: 0.1, z: 1}
+  m_LocalRotation: {x: -0, y: -0, z: 0.7071068, w: 0.7071068}
+  m_LocalPosition: {x: 0.35499573, y: 2.8182652, z: 0}
+  m_LocalScale: {x: 0.10000001, y: 0.10000001, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 391019360}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
 --- !u!1 &470904993
 GameObject:
@@ -385354,7 +385362,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GoblinCaveSceneManager
   dialogueList: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
-  npcDatabase: {fileID: 11400000, guid: 673d18dbeda37fb47809b3c743f8a7b5, type: 2}
+  actorList: {fileID: 11400000, guid: f9c281fc71b00e944ab972e8249e9a30, type: 2}
   interactionList: {fileID: 11400000, guid: 90b7a8d534c2c8e4a98b8ff7e750a149, type: 2}
   Objects: []
   NPCSpawnLocations: []
@@ -385953,7 +385961,6 @@ SceneRoots:
   - {fileID: 744915360}
   - {fileID: 1865999174}
   - {fileID: 391019358}
-  - {fileID: 464739880}
   - {fileID: 533433039}
   - {fileID: 1538648405}
   - {fileID: 864550615}

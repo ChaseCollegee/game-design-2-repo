@@ -13,7 +13,7 @@ public class Actor : ScriptableObject
     void OnValidate()
     {
         actorName = name;
-        actorList.AddActor(this);
+        if (actorList != null) actorList.AddActor(this);
     }
 
     public DialogueActor GetDialogueActor()

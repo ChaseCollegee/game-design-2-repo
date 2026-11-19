@@ -24,19 +24,7 @@ MonoBehaviour:
   - optionText: Help the eerie woman
     onExecute:
       m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 11400000, guid: 90b7a8d534c2c8e4a98b8ff7e750a149, type: 2}
-          m_TargetAssemblyTypeName: InteractionListSO, Assembly-CSharp
-          m_MethodName: AddToInteractionDataList
-          m_Mode: 2
-          m_Arguments:
-            m_ObjectArgument: {fileID: 11400000, guid: 5bfc8495239af1347a17b12b50a86fd1, type: 2}
-            m_ObjectArgumentAssemblyTypeName: InteractionData, Assembly-CSharp
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
+        m_Calls: []
     nextNode: {fileID: -7230178547730124295}
   actor: {fileID: 11400000, guid: ed6315b8d3cec774ba459df59f11e7ca, type: 2}
   actorPortraitIndex: 1
@@ -228,5 +216,17 @@ MonoBehaviour:
   audioClip: {fileID: 0}
   onExecute:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 11400000, guid: 90b7a8d534c2c8e4a98b8ff7e750a149, type: 2}
+        m_TargetAssemblyTypeName: InteractionListSO, Assembly-CSharp
+        m_MethodName: AddToInteractionDataList
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 11400000, guid: 5bfc8495239af1347a17b12b50a86fd1, type: 2}
+          m_ObjectArgumentAssemblyTypeName: InteractionData, Assembly-CSharp
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   nextNode: {fileID: 0}
