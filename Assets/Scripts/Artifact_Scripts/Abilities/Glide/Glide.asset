@@ -20,3 +20,6 @@ MonoBehaviour:
   glideBrake: 30
   glideDuration: 3
   leaveGroundTimeout: 0.25
+  jumpDustPrefab: {fileID: 1578833650055298018, guid: 7fbb279f9b49b2c4e91509e05daa2040, type: 3}
+  glideWindPrefab: {fileID: 386598995379769809, guid: 8727b9e38380f7444912555792505954, type: 3}
+  particleOffset: {x: 0, y: -0.5}
