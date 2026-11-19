@@ -7,6 +7,7 @@ using UnityEngine.InputSystem;
 [RequireComponent(typeof(AudioSource))]
 public class DialogueManager : MonoBehaviour
 {
+    public static DialogueManager instance;
     [Header("input")]
     public InputActionReference inputNextDialogue; // the input action that Next() should subscribe to
                                                    // lets us press 'E' to trigger next dialogue
@@ -37,6 +38,17 @@ public class DialogueManager : MonoBehaviour
 
     void Awake()
     {
+        //singleton and dontdestroyonload
+        if (instance == null)
+        {
+            instance = this;
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
+        DontDestroyOnLoad(gameObject);
+
         audioSource = GetComponent<AudioSource>();
     }
     
