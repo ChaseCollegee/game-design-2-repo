@@ -15,5 +15,5 @@ MonoBehaviour:
   id: Dash
   icon: {fileID: 0}
   cooldown: 1
-  force: 50
+  force: 65
   oneDirectionTest: {x: 1, y: 0, z: 0}
