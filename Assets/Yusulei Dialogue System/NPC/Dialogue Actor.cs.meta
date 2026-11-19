@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 0eb947d906b3c2848bf06a620ade9019
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - actor: {instanceID: 0}
+  - dialogueGraphList: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
+  - conversation: {instanceID: 0}
+  - dialogueGraph: {instanceID: 0}
+  - dialogueManagerSO: {fileID: 11400000, guid: efd2ce641d7dc55409f417e3dc8007b0, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

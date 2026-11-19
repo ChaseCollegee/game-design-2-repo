@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae23f054d753bc34c887c3ff232b1ef2, type: 3}
+  m_Name: Goblin
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyStats
+  whistleDetectionRange: 6
+  sneakDetectionRange: 0
+  patrolSpeed: 2
+  patrolWaitTime: 1
+  chaseSpeed: 4
+  detectionRange: 10
+  loseRange: 8
+  returnSpeed: 3
+  canJump: 1
+  jumpForce: 5
+  jumpCooldown: 1
+  facesLeft: 1
+  flipSprite: 1
+  loseInterestTime: 3
+  stopAtLedges: 0
