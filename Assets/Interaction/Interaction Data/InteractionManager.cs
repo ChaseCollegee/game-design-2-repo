@@ -24,6 +24,7 @@ public class InteractionManager : MonoBehaviour
         {
             Destroy(gameObject);
         }
+        DontDestroyOnLoad(gameObject);
     }
 
     void OnEnable()

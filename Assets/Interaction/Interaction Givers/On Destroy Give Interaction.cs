@@ -15,5 +15,6 @@ public class OnDestroyGiveInteraction : MonoBehaviour
     void GiveInteractions()
     {
         interactionList.AddInteractionsToList(interactionsToGive);
+        Debug.Log("Gave interaction " + interactionsToGive[0].interactionID);
     }
 }

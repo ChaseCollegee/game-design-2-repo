@@ -1,9 +1,16 @@
+using System;
 using TMPro;
+using Unity.Hierarchy.Editor;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class AbilitySlot : MonoBehaviour
 {
+    [Header("Cooldown")]
+    public bool onCoolDown;
+    public event Action<float> OnAbilitySlotUsed;
+
+    [Header("State")]
     public InputActionReference slotAction;
     public AbilityManager abilityManager;
     public AbilityDefinition abilityDefinition;
@@ -65,5 +72,11 @@ public class AbilitySlot : MonoBehaviour
     {
         unlocked = true;
         self.SetActive(true);
+    }
+
+    public void AbilityUsed()
+    {
+        OnAbilitySlotUsed?.Invoke(abilityDefinition.cooldown);
+        onCoolDown = true;
     }
 }
