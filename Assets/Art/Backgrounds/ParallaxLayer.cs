@@ -82,6 +82,10 @@ public class ParallaxLayer : MonoBehaviour
 
     private void UpdatePosition()
     {
+        if (cameraTransform == null)
+        {
+            cameraTransform = Camera.main.transform;
+        }
         Vector3 cam = cameraTransform.position;
 
         // When the camera is centred on the home position, the layer sits exactly at home.

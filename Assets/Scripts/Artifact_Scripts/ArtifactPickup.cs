@@ -17,8 +17,8 @@ public class ArtifactPickup : MonoBehaviour
             AbilityManager abilityManager = FindAnyObjectByType<AbilityManager>();
             abilityManager.TryAdd(_artifact);
             //destory root object
-            Destroy(gameObject.transform.root.gameObject);     
-            OnPickup.Invoke();       
+            OnPickup.Invoke();    
+            Destroy(gameObject.transform.parent.gameObject);        
         }
     }
 }

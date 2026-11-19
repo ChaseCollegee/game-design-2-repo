@@ -14,4 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TeleportArtifact
   id: Teleport
   icon: {fileID: 0}
-  cooldown: 3
+  cooldown: 180
+  destination: {fileID: 11400000, guid: bbb600bb9fd32ac4598c34db177df919, type: 2}

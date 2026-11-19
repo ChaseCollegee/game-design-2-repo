@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6022434977313783409}
   - component: {fileID: 6632637266540455416}
   - component: {fileID: 2887743689483513744}
+  - component: {fileID: 1312736468037197607}
   m_Layer: 8
   m_Name: Artifact Drop Template
   m_TagString: Untagged
@@ -168,6 +169,20 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1312736468037197607
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7217803521891419490}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9dadfe06d5da8a45acbd06abba41b06, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DisableIfHasInteraction
+  interactionData: {fileID: 0}
+  interactionListSO: {fileID: 11400000, guid: 90b7a8d534c2c8e4a98b8ff7e750a149, type: 2}
 --- !u!1 &7845515081676316839
 GameObject:
   m_ObjectHideFlags: 0
@@ -180,6 +195,7 @@ GameObject:
   - component: {fileID: 2794043687603175369}
   - component: {fileID: 9170023345307159343}
   - component: {fileID: 8063564050627389320}
+  - component: {fileID: 8260236782361509558}
   m_Layer: 9
   m_Name: Collider
   m_TagString: Untagged
@@ -260,6 +276,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3772d73fdc2f77044ac93212245037f5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ArtifactPickup
+  OnPickup:
+    m_PersistentCalls:
+      m_Calls: []
   _artifact: {fileID: 11400000, guid: 4067a1120feccc046b448fd04cf3e736, type: 2}
 --- !u!114 &8063564050627389320
 MonoBehaviour:
@@ -273,3 +292,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3884719a5cec74438eeaf069b9cb960, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Detectable
+--- !u!114 &8260236782361509558
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7845515081676316839}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fbeeb34449e58349a5336dd509f1e27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnDestroyGiveInteraction
+  interactionList: {fileID: 11400000, guid: 90b7a8d534c2c8e4a98b8ff7e750a149, type: 2}
+  interactionsToGive: []

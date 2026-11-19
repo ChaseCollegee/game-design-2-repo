@@ -47,24 +47,6 @@ public class AbilityManager : MonoBehaviour
             }
         }
         return false;
-        // int emptySlot = -1;
-        
-        // // find an empty slot
-        // for (int i = 0; i < slotCount; i++)
-        // {
-        //     if (_slots[i] == null)
-        //     {
-        //         emptySlot = i;
-        //         break;
-        //     }
-        // }
-
-        // // if there's no empty slots, return
-        // if (emptySlot < 0) return false;
-
-        // _slots[emptySlot] = new AbilityInstance(def);
-        // OnAbilityChanged?.Invoke(emptySlot, _slots[emptySlot]);
-        // return true;
     }
 
     public void UseSlot(Vector2 aimDirection)
@@ -73,7 +55,19 @@ public class AbilityManager : MonoBehaviour
         {
             return;
         }
-        abilityInQueue.TryUse(new AbilityContext { Caster = caster, Runner = this, AimDirection = aimDirection});
+        if (abilityInQueue.TryUse(new AbilityContext { Caster = caster, Runner = this, AimDirection = aimDirection }))
+        {
+            foreach (AbilitySlot slot in abilitySlots)
+            {
+                if (abilityInQueue.definition == slot.abilityDefinition)
+                {
+                    slot.AbilityUsed();
+                    return;
+                }
+            }            
+        }
+        
+
     }
 
     public void AddAbilityToQueue(AbilitySlot slot)
