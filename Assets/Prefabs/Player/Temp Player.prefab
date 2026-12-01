@@ -63,6 +63,7 @@ GameObject:
   - component: {fileID: 5482927251084366136}
   - component: {fileID: 8396863394356030659}
   - component: {fileID: 4492707370435179502}
+  - component: {fileID: 4610377428871755264}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -119,8 +120,8 @@ Camera:
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
-  orthographic: 0
-  orthographic size: 5
+  orthographic: 1
+  orthographic size: 11.5
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -144,6 +145,20 @@ AudioListener:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1881204350630454767}
   m_Enabled: 1
+--- !u!114 &4610377428871755264
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1881204350630454767}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 297a91b8ce1c429c8f3129a50f917eee, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::CameraLetterbox
+  targetAspect: 1.7777778
+  barColor: {r: 0, g: 0, b: 0, a: 1}
 --- !u!114 &4492707370435179502
 MonoBehaviour:
   m_ObjectHideFlags: 0
