@@ -6,10 +6,7 @@ public class NPCData : ScriptableObject
     public NPCDatabase npcDatabase;
     void OnValidate()
     {
-        if (npcDatabase != null)
-        {
-            npcDatabase.AddNPC(this);
-        }
+
     }
 
     public GameObject npcPrefab;

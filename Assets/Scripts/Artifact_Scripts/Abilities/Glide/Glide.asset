@@ -15,7 +15,7 @@ MonoBehaviour:
   id: Glide
   icon: {fileID: 0}
   cooldown: 15
-  jumpVelocity: 12
+  jumpVelocity: 16
   glideFallSpeed: 1.5
   glideBrake: 30
   glideDuration: 3

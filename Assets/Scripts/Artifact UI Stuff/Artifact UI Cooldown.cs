@@ -38,6 +38,7 @@ public class ArtifactUICooldown : MonoBehaviour
     public void InvokeBeginSlotCooldown(float time)
     {
         StopAllCoroutines();
+        text.text = text.text.Substring(0, 1);
         StartCoroutine(BeginSlotCooldown(time));
     }
 }

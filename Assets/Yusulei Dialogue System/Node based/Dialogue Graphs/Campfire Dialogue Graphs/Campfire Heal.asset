@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-6605570400549285895
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 78e04e61e4412f24f8f51e15156da958
+  editorPosition: {x: 346, y: 210}
+  dialogue: I AM FIRE! LET MY GRACEFUL FLAMES SOOTHE YOUR HURTING SOUL!
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 32907e6c169f3f54fa3cef995ba98bc8, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 11400000, guid: 654e071d369d20c4a81fcd6bfaafc3f2, type: 2}
+        m_TargetAssemblyTypeName: PlayerStatsSO, Assembly-CSharp
+        m_MethodName: InflictDamage
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: -9999
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  nextNode: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdbcfb4090ef21c49abb826b04611106, type: 3}
+  m_Name: Campfire Heal
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueGraph
+  list: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
+  conversationName: Campfire Heal
+  entryNode: {fileID: -6605570400549285895}
+  nodes:
+  - {fileID: -6605570400549285895}

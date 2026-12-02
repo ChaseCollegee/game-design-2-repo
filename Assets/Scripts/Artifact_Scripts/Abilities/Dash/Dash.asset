@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DashArtifact
   id: Dash
   icon: {fileID: 0}
-  cooldown: 1
-  force: 50
-  dustPrefab: {fileID: 5731419667724501317, guid: 6a29bc80832f8734dac25423ef5a2352, type: 3}
-  dashEffectPrefab: {fileID: 929447760333580509, guid: f16fefc08b654974ca74648cbabaa285, type: 3}
+  cooldown: 10
+  force: 65
+  dustPrefab: {fileID: 0}
+  dashEffectPrefab: {fileID: 0}
   afterImageDuration: 0.25
-  afterImageInterval: 0.1
+  afterImageInterval: 0.04
   afterImageFadeTime: 0.3
   afterImageColor: {r: 0.3, g: 0.8, b: 1, a: 0.6}

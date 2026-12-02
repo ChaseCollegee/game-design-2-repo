@@ -1,6 +1,5 @@
 using System;
 using TMPro;
-using Unity.Hierarchy.Editor;
 using UnityEngine;
 using UnityEngine.InputSystem;
 

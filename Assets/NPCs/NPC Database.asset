@@ -12,3 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 24f36b26deb76ab42b4e5fb211db1e2c, type: 3}
   m_Name: NPC Database
   m_EditorClassIdentifier: Assembly-CSharp::NPCDatabase
+  npcList: []
