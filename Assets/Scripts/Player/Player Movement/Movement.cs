@@ -17,6 +17,22 @@ public class Movement : MonoBehaviour
     public float maxFallSpeed = 20f; // maximum fall speed
     public float acceleration = 20f; // how fast the player accelerates to max speed
     public float deceleration = 20f; // how fast the player deccelerates to 0 speed
+
+    [Header("Animation")]
+    [SerializeField] Animator animator;
+    static readonly int SpeedHash      = Animator.StringToHash("Speed");
+    static readonly int JumpHash       = Animator.StringToHash("Jump");
+    static readonly int IsGroundedHash = Animator.StringToHash("IsGrounded");
+
+    void Update()
+    {
+        if (animator == null) return;
+
+        // Always send everything; the Animator's arrows decide which animation wins
+        animator.SetFloat(SpeedHash, Mathf.Abs(rb.linearVelocity.x));
+        animator.SetFloat(JumpHash, rb.linearVelocity.y); // positive = rising, negative = falling
+        animator.SetBool(IsGroundedHash, groundCheck.isGrounded);
+    }
     
     void Start()
     {
@@ -33,9 +49,10 @@ public class Movement : MonoBehaviour
         if (moveInput == Vector2.zero) return;
 
         // if pressing up or down dont do anything
-        if (moveInput.y > 0 || moveInput.y < 0) return;
+        if (moveInput.x != 0f)
+            transform.localScale = new Vector3(Mathf.Sign(moveInput.x), 1f, 1f);
 
-        transform.localScale = new Vector3(moveInput.x, 1f, 1f);
+        //transform.localScale = new Vector3(moveInput.x, 1f, 1f);
     }
 
     public void OnJump(InputAction.CallbackContext context)
@@ -70,7 +87,8 @@ public class Movement : MonoBehaviour
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, -maxFallSpeed);
         }
     
-        Vector2 move = moveInput.normalized;
+        //Vector2 move = moveInput.normalized;
+        Vector2 move = new Vector2(moveInput.x, 0f);
 
         Vector2 moveDirection = transform.forward * move.y + transform.right * move.x;
 

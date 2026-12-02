@@ -44,6 +44,7 @@ public class InteractionNotifier : MonoBehaviour
             currentlyInteractingWithObject = other.gameObject;
             //SpriteRenderer interactSprite = other.GetComponent<SpriteRenderer>();
             //itemNotification.transform.position = other.transform.position;
+            if (itemNotification == null) return;
             itemNotification.SetActive(true);
         }
     }

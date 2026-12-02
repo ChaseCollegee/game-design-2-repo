@@ -16,13 +16,14 @@ MonoBehaviour:
   sneakDetectionRange: 0
   patrolSpeed: 2
   patrolWaitTime: 1
-  chaseSpeed: 4
+  chaseSpeed: 0
   detectionRange: 5
-  loseRange: 8
-  returnSpeed: 3
+  loseRange: 12
+  returnSpeed: 1
   canJump: 1
   jumpForce: 8
   jumpCooldown: 1
+  facesLeft: 1
   flipSprite: 1
   loseInterestTime: 3
   stopAtLedges: 1

@@ -1,7 +1,9 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 public class ArtifactPickup : MonoBehaviour
 {
+    public UnityEvent OnPickup;
     [SerializeField] private AbilityDefinition _artifact;
 
     void OnTriggerEnter2D(Collider2D other) 
@@ -12,10 +14,11 @@ public class ArtifactPickup : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             Debug.Log("Picked up artifact");
-            other.GetComponentInParent<AbilityManager>().TryAdd(_artifact);
+            AbilityManager abilityManager = FindAnyObjectByType<AbilityManager>();
+            abilityManager.TryAdd(_artifact);
             //destory root object
-            Destroy(gameObject.transform.root.gameObject);            
+            OnPickup.Invoke();    
+            Destroy(gameObject.transform.parent.gameObject);        
         }
-
     }
 }

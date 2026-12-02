@@ -12,6 +12,7 @@ using UnityEngine.Events;
 // but it walks DialogueNodes instead of indexing into a Conversation listks.
 public class GraphDialogueManager : MonoBehaviour
 {
+    public static GraphDialogueManager Instance { get; private set; }
     [Header("input")]
     [SerializeField] private InputModeManagerSO inputModes;
     private InputModeManager.Claim _claim;
@@ -43,6 +44,16 @@ public class GraphDialogueManager : MonoBehaviour
     [Header("On enter dialogue")]
     public UnityEvent onEnterDialogue;
     public UnityEvent onExitDialogue;
+
+    void Awake()
+    {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+        Instance = this;
+    }
 
     void OnEnable()
     {

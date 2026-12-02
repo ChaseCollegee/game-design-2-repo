@@ -1,0 +1,270 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8844595988829454072
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 095f344735a1da94a97b17d4f3177dc1
+  editorPosition: {x: 1330, y: 198}
+  dialogue: I know not who feasted upon him and discarded his corpse. Perhaps the goblins are at fault.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: ed6315b8d3cec774ba459df59f11e7ca, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -5816762706267055844}
+--- !u!114 &-5816762706267055844
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 0a78ed4573ce6f54bab47c74d560f7ab
+  editorPosition: {x: 1647, y: 198}
+  dialogue: His voice... I can still hear it... Listen and you will too.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: ed6315b8d3cec774ba459df59f11e7ca, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -2437526730027567201}
+--- !u!114 &-5761189418217422338
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: b3c06235eea02c4499a3514d176ec706
+  editorPosition: {x: 2597, y: 198}
+  dialogue: He lies within the chasm... His voice reaches me and has brought me to the chasm... The deeper I dive, the louder he becomes and the more I wish to see him.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: ed6315b8d3cec774ba459df59f11e7ca, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -2562872217569458883}
+--- !u!114 &-4042867227082968654
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 2a73f6c41cdb9ca44a392a73d4a14a39
+  editorPosition: {x: 1003, y: 198}
+  dialogue: The scent I loved so much... Reduced to that of rotting and decay...
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: ed6315b8d3cec774ba459df59f11e7ca, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -8844595988829454072}
+--- !u!114 &-2985900789416450775
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 0f92f062b3d1719429c541a938a526e4
+  editorPosition: {x: 672, y: 198}
+  dialogue: Dead... He's dead... My husband is dead...
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: ed6315b8d3cec774ba459df59f11e7ca, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -4042867227082968654}
+--- !u!114 &-2792383126246635254
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: e29755ccd73c802478cbec37ccf3e7f9
+  editorPosition: {x: 2275, y: 198}
+  dialogue: Yes... I hear you... My dear husband...
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: ed6315b8d3cec774ba459df59f11e7ca, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -5761189418217422338}
+--- !u!114 &-2562872217569458883
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 8ea76d129ca4d9b488b0a98177c8473d
+  editorPosition: {x: 2900, y: 198}
+  dialogue: I will rest here... I require all the strength I need before diving deeper.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: ed6315b8d3cec774ba459df59f11e7ca, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 11400000, guid: 90b7a8d534c2c8e4a98b8ff7e750a149, type: 2}
+        m_TargetAssemblyTypeName: InteractionListSO, Assembly-CSharp
+        m_MethodName: AddToInteractionDataList
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 11400000, guid: 543d206990a4da746b2fe61e388d08d6, type: 2}
+          m_ObjectArgumentAssemblyTypeName: InteractionData, Assembly-CSharp
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  nextNode: {fileID: 0}
+--- !u!114 &-2437526730027567201
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 181407556f0ff9844b4f474a5468f108
+  editorPosition: {x: 1958, y: 198}
+  dialogue: You listen carefully but only take in the crackling of the fire.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -2792383126246635254}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdbcfb4090ef21c49abb826b04611106, type: 3}
+  m_Name: Eerie Woman Camp 1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueGraph
+  list: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
+  conversationName: Eerie Woman Camp 1
+  entryNode: {fileID: 1899687784646811074}
+  nodes:
+  - {fileID: 1899687784646811074}
+  - {fileID: 5856064213128614427}
+  - {fileID: -2985900789416450775}
+  - {fileID: -4042867227082968654}
+  - {fileID: -8844595988829454072}
+  - {fileID: -5816762706267055844}
+  - {fileID: -2437526730027567201}
+  - {fileID: -2792383126246635254}
+  - {fileID: -5761189418217422338}
+  - {fileID: -2562872217569458883}
+--- !u!114 &1899687784646811074
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 66db02ed89c6a43438d617e2236f9295
+  editorPosition: {x: 58, y: 198}
+  dialogue: Haaaah...
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: ed6315b8d3cec774ba459df59f11e7ca, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 5856064213128614427}
+--- !u!114 &5856064213128614427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 5274010d157f03a49b1d8b27823d48e0
+  editorPosition: {x: 369, y: 198}
+  dialogue: Somehow, the eerie woman found your camp.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -2985900789416450775}

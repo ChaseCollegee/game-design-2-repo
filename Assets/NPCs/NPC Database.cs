@@ -4,18 +4,20 @@ using System.Collections.Generic;
 [CreateAssetMenu(fileName = "New NPC Database", menuName = "NPC Database")]
 public class NPCDatabase : ScriptableObject
 {
-    public Dictionary<string, NPCData> npcDictionary = new Dictionary<string, NPCData>();
+    public List<Actor> npcList = new List<Actor>();
+    public Dictionary<string, Actor> npcDictionary = new Dictionary<string, Actor>();
 
     // adds an npc to the dictionary if it doesn't already exist
-    public void AddNPC(NPCData npcData)
+    public void AddNPC(Actor Actor)
     {
-        if (!npcDictionary.ContainsKey(npcData.npcName))
+        if (!npcDictionary.ContainsKey(Actor.actorName))
         {
-            npcDictionary.Add(npcData.npcName, npcData);
+            npcDictionary.Add(Actor.actorName, Actor);
+            npcList.Add(Actor);
         }
     }
 
-    public NPCData GetNPC(string npcName)
+    public Actor GetNPC(string npcName)
     {
         if (npcDictionary.ContainsKey(npcName))
         {

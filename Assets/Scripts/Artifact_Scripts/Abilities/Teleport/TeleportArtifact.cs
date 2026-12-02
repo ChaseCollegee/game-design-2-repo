@@ -5,9 +5,9 @@ using UnityEngine;
 [CreateAssetMenu(menuName = "Abilities/Teleport")]
 public class TeleportArtifact : AbilityDefinition
 {
-    public SceneTransitionSetting sceneTransition;
+    public SceneTransitionSetting destination;
     public override void Activate(AbilityContext ctx)
     {
-        sceneTransition.Go();
+        destination.Go();
     }
 }
