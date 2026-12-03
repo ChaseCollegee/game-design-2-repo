@@ -55,6 +55,13 @@ public class AbilityManager : MonoBehaviour
         {
             return;
         }
+
+        if (AbilityOnCooldown(abilityInQueue.definition))
+        {
+            Debug.Log("Ability is on cooldown");
+            return;
+        }
+
         if (abilityInQueue.TryUse(new AbilityContext { Caster = caster, Runner = this, AimDirection = aimDirection }))
         {
             foreach (AbilitySlot slot in abilitySlots)
@@ -97,5 +104,17 @@ public class AbilityManager : MonoBehaviour
 
         abilityInQueue = new AbilityInstance(slot.abilityDefinition);
         slot.AbilitySelected(true);
+    }
+
+    bool AbilityOnCooldown(AbilityDefinition def)
+    {
+        foreach (AbilitySlot slot in abilitySlots)
+        {
+            if (slot.abilityDefinition == def)
+            {
+                return slot.onCoolDown;
+            }
+        }
+        return false;
     }
 }

@@ -8,6 +8,7 @@ public class AbilitySlot : MonoBehaviour
     [Header("Cooldown")]
     public bool onCoolDown;
     public event Action<float> OnAbilitySlotUsed;
+    public float readyTime;
 
     [Header("State")]
     public InputActionReference slotAction;
@@ -32,12 +33,25 @@ public class AbilitySlot : MonoBehaviour
     {
         if (slotAction == null) return;
         slotAction.action.performed += AddAbilityToQueue;
+        abilityDefinition.OnAbilityUsed += AbilityUsed;
     }
 
     void OnDisable()
     {
         if (slotAction == null) return;
         slotAction.action.performed -= AddAbilityToQueue;
+        abilityDefinition.OnAbilityUsed -= AbilityUsed;
+    }
+
+    void Update()
+    {
+        if (onCoolDown)
+        {
+            if (Time.time >= readyTime)
+            {
+                onCoolDown = false;
+            }
+        }
     }
 
     public void AddAbilityToQueue()
@@ -77,5 +91,11 @@ public class AbilitySlot : MonoBehaviour
     {
         OnAbilitySlotUsed?.Invoke(abilityDefinition.cooldown);
         onCoolDown = true;
+        readyTime = Time.time + abilityDefinition.cooldown;
+    }
+
+    public void CooldownComplete()
+    {
+        onCoolDown = false;
     }
 }

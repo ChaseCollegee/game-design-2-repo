@@ -1,4 +1,5 @@
 using UnityEngine;
+using System;
 
 // Base class for all abilities
 public abstract class AbilityDefinition : ScriptableObject
@@ -6,6 +7,7 @@ public abstract class AbilityDefinition : ScriptableObject
     public string id;
     public Sprite icon;
     public float cooldown = 1f;
+    public event Action OnAbilityUsed;
 
     void OnValidate()
     {
