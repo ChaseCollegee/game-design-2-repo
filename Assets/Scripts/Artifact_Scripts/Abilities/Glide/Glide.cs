@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using System.Collections;
 
@@ -11,7 +10,6 @@ public class Glide : AbilityDefinition
     [Header("Glide")]
     [SerializeField, Min(0f)] private float glideFallSpeed = 1.5f;
     [SerializeField, Min(0f)] private float glideBrake = 30f;
-    [SerializeField, Min(0f)] private float glideDuration = 3f;
     [SerializeField, Min(0f)] private float leaveGroundTimeout = 0.25f;
 
     [Header("Particle Effects")]
@@ -41,6 +39,7 @@ public class Glide : AbilityDefinition
             Debug.LogWarning(
                 $"{name}: Rigidbody2D or GroundCheck missing."
             );
+
             return;
         }
 
@@ -55,13 +54,13 @@ public class Glide : AbilityDefinition
     {
         Transform player = rb.transform;
 
-        // Launch upward
+        // Launch upward while preserving horizontal velocity.
         rb.linearVelocity = new Vector2(
             rb.linearVelocity.x,
             jumpVelocity
         );
 
-        // Spawn a one-time dust burst
+        // Spawn a one-time jump dust burst.
         if (jumpDustPrefab != null)
         {
             Vector3 dustPosition =
@@ -74,7 +73,7 @@ public class Glide : AbilityDefinition
             );
         }
 
-        // Create wind that follows the player
+        // Create wind particles that follow the player.
         GameObject wind = null;
 
         if (glideWindPrefab != null)
@@ -106,8 +105,15 @@ public class Glide : AbilityDefinition
                 if (rb == null || ground == null)
                     yield break;
 
-                elapsed += Time.fixedDeltaTime;
+                // Stop gliding when left mouse button is released.
+                if (!Input.GetMouseButton(0))
+                    break;
 
+                float dt = Time.fixedDeltaTime;
+
+                elapsed += dt;
+
+                // Track whether the player has left the ground.
                 if (!ground.isGrounded)
                 {
                     hasLeftGround = true;
@@ -119,25 +125,40 @@ public class Glide : AbilityDefinition
                     break;
                 }
 
-                // Glide continues until landing,
-                // even if glideDuration has passed.
                 Vector2 v = rb.linearVelocity;
 
-                if (v.y < -glideFallSpeed)
+                // Calculate downward gravity acceleration.
+                float gravityAcceleration = Mathf.Max(
+                    0f,
+                    -Physics2D.gravity.y * rb.gravityScale
+                );
+
+                float gravityStep =
+                    gravityAcceleration * dt;
+
+                // Predict velocity after the next gravity step.
+                float predictedY = v.y - gravityStep;
+
+                // Smoothly transition into glide speed.
+                if (predictedY < -glideFallSpeed)
                 {
-                    v.y = Mathf.MoveTowards(
-                        v.y,
+                    float correctedY = Mathf.MoveTowards(
+                        predictedY,
                         -glideFallSpeed,
-                        glideBrake * Time.fixedDeltaTime
+                        glideBrake * dt
                     );
 
+                    // Compensate for gravity.
+                    v.y = correctedY + gravityStep;
+
+                    // Preserve horizontal velocity.
                     rb.linearVelocity = v;
                 }
             }
         }
         finally
         {
-            // Stop emitting wind when glide ends
+            // Stop wind emission when gliding ends.
             if (wind != null)
             {
                 ParticleSystem[] systems =
@@ -151,7 +172,7 @@ public class Glide : AbilityDefinition
                     );
                 }
 
-                // Allow existing particles to fade
+                // Allow existing particles to fade naturally.
                 Destroy(wind, 2f);
             }
         }
