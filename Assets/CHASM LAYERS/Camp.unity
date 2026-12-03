@@ -116030,6 +116030,10 @@ PrefabInstance:
       propertyPath: m_SortingLayerID
       value: -1026088743
       objectReference: {fileID: 0}
+    - target: {fileID: 1600168194600618624, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+      propertyPath: whistleAction
+      value: 
+      objectReference: {fileID: 3902126597250713274, guid: 7535b4f5e777bbb4aba06e350ee6bd93, type: 3}
     - target: {fileID: 1799514806471660897, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: m_SortingLayer
       value: 6

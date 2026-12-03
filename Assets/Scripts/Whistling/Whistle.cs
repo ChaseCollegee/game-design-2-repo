@@ -13,6 +13,10 @@ public interface IDetectable
 
 public class Whistle : MonoBehaviour
 {
+    [Header("Keybind")]
+    [SerializeField] InputActionReference whistleAction;
+
+    [Header("Whistle Settings")]
     [SerializeField] float radius = 40f;
     [SerializeField] float cooldown = 2f;
     [SerializeField] LayerMask detectableMask;
@@ -43,6 +47,16 @@ public class Whistle : MonoBehaviour
         filter.useTriggers = true;
     }
 
+    void OnEnable()
+    {
+        whistleAction.action.performed += DoWhistle;
+    }
+
+    void OnDisable()
+    {
+        whistleAction.action.performed -= DoWhistle;
+    }
+
     void Update()
     {
         // if (whistling && Time.time >= nextWhistleTime)
@@ -61,12 +75,6 @@ public class Whistle : MonoBehaviour
             }
             return;
         }
-
-        // test input
-        if (Input.GetKeyDown(KeyCode.H))
-        {
-            DoWhistle();
-        }
     }
 
     // use this method in the Player Input component.
@@ -80,6 +88,7 @@ public class Whistle : MonoBehaviour
 
     void DoWhistle()
     {
+        if (whistling) return;
         hits.Clear();
         detectedObjects.Clear();
 
