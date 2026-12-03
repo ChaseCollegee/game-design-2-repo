@@ -14,5 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TeleportArtifact
   id: Teleport
   icon: {fileID: 0}
-  cooldown: 180
+  cooldown: 1
   destination: {fileID: 11400000, guid: bbb600bb9fd32ac4598c34db177df919, type: 2}
+  vfx:
+    chargePrefab: {fileID: 8129904678423702384, guid: ee4147df27799a846a4e99cbc6e7932b, type: 3}
+    departurePrefab: {fileID: 8084622863759539940, guid: 235d7702fd55db24ba5d7dad75a066cf, type: 3}
+    arrivalPrefab: {fileID: 7418273212944443297, guid: 1cd4d35377728ef49852e57d19928d83, type: 3}
+    particleOffset: {x: 0, y: 2.5, z: 0}
+  channelDuration: 3
+  departureDuration: 0.25
+  arrivalDuration: 0.5
