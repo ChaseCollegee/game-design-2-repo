@@ -15,6 +15,8 @@ GameObject:
   - component: {fileID: 2408376683904234975}
   - component: {fileID: 1439554627079214051}
   - component: {fileID: 2575258560316983988}
+  - component: {fileID: 8683424205735447215}
+  - component: {fileID: 8894015525681266687}
   m_Layer: 10
   m_Name: GOBLIN ENEMY
   m_TagString: Untagged
@@ -209,6 +211,33 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyBrain
   detectable: {fileID: 1439554627079214051}
   movement: {fileID: 1721371122228736025}
+--- !u!114 &8683424205735447215
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2240703925437082581}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 255b17bc3e9b3cc4ea457fef2c2193c4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UniqueID
+  id: 
+--- !u!114 &8894015525681266687
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2240703925437082581}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f02ae40b19d709846bfcdaaec9e9e3d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersistentEnemy
+  allEnemyPositionStates: {fileID: 11400000, guid: a2b4955fba390d34f8d2cd741b99e342, type: 2}
+  uid: {fileID: 8683424205735447215}
 --- !u!1 &9027673297368797388
 GameObject:
   m_ObjectHideFlags: 0
