@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.AI;
 
 public class PersistentEnemy : MonoBehaviour
 {
@@ -7,24 +8,36 @@ public class PersistentEnemy : MonoBehaviour
 
     void Awake()
     {
-        
-        if (allEnemyPositionStates.TryGet(uid.ID, out EnemySnapshot snap))
+        if (!allEnemyPositionStates.TryGet(uid.ID, out EnemySnapshot snap))
         {
-            gameObject.transform.position = snap.position;
-            Debug.Log("Found enemy position for " + uid.ID + " at " + snap.position);
+            Debug.Log("Couldn't find enemy position for " + uid.ID);
+            return;
+        }
+
+        if (TryGetComponent(out NavMeshAgent agent))
+        {
+            agent.Warp(snap.position);
+        }
+        else if (TryGetComponent(out CharacterController cc))
+        {
+            cc.enabled = false;
+            transform.position = snap.position;
+            cc.enabled = true;
         }
         else
         {
-            Debug.Log("Couldn't find enemy position for " + uid.ID);
+            transform.position = snap.position;
         }
 
-        
+        Debug.Log("Restored " + uid.ID + " at " + snap.position);
     }
 
     void OnDestroy()
     {
-        allEnemyPositionStates.Save(uid.ID, new EnemySnapshot{
-            position = gameObject.transform.root.position
+        allEnemyPositionStates.Save(uid.ID, new EnemySnapshot
+        {
+            position = transform.position   // not transform.root!
         });
+        Debug.Log("Saving " + uid.ID + " at " + transform.position);
     }
 }

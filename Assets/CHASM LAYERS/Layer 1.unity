@@ -1368,6 +1368,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+    - target: {fileID: 8683424205735447215, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
+      propertyPath: id
+      value: 15cf086f-7168-4860-aeab-8ba34d5b1f72
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2845,6 +2849,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+    - target: {fileID: 8683424205735447215, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
+      propertyPath: id
+      value: c6b3e518-54a5-4f82-bf2f-d564890950d4
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7244,6 +7252,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+    - target: {fileID: 8683424205735447215, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
+      propertyPath: id
+      value: 39738f29-7feb-4f3d-a3b2-7449ccaee5a0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7521,7 +7533,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2240703925437082581, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
       propertyPath: m_Name
-      value: GOBLIN ENEMY
+      value: GOBLIN ENEMY (10)
       objectReference: {fileID: 0}
     - target: {fileID: 8192998017019677627, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -7567,6 +7579,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+    - target: {fileID: 8683424205735447215, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
+      propertyPath: id
+      value: 5f3196aa-1e9b-4bcc-b1e5-83f967c9be7b
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9927,6 +9943,8 @@ GameObject:
   - component: {fileID: 1186011936}
   - component: {fileID: 1186011935}
   - component: {fileID: 1186011934}
+  - component: {fileID: 1186011938}
+  - component: {fileID: 1186011939}
   m_Layer: 10
   m_Name: Stone Golem Temp (1)
   m_TagString: Untagged
@@ -10048,6 +10066,32 @@ Transform:
   - {fileID: 780075175}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1186011938
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1186011933}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 255b17bc3e9b3cc4ea457fef2c2193c4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UniqueID
+--- !u!114 &1186011939
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1186011933}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f02ae40b19d709846bfcdaaec9e9e3d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersistentEnemy
+  allEnemyPositionStates: {fileID: 11400000, guid: a2b4955fba390d34f8d2cd741b99e342, type: 2}
+  uid: {fileID: 1607439407}
 --- !u!1001 &1215114130
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11818,6 +11862,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+    - target: {fileID: 8683424205735447215, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
+      propertyPath: id
+      value: e1692faa-3da1-4acd-a1b3-c5a499f7f58c
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13169,6 +13217,8 @@ GameObject:
   - component: {fileID: 1607439406}
   - component: {fileID: 1607439405}
   - component: {fileID: 1607439404}
+  - component: {fileID: 1607439407}
+  - component: {fileID: 1607439408}
   m_Layer: 10
   m_Name: Stone Golem Temp
   m_TagString: Untagged
@@ -13290,6 +13340,32 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 5, y: 15}
   m_EdgeRadius: 0
+--- !u!114 &1607439407
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1607439402}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 255b17bc3e9b3cc4ea457fef2c2193c4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UniqueID
+--- !u!114 &1607439408
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1607439402}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f02ae40b19d709846bfcdaaec9e9e3d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersistentEnemy
+  allEnemyPositionStates: {fileID: 11400000, guid: a2b4955fba390d34f8d2cd741b99e342, type: 2}
+  uid: {fileID: 1607439407}
 --- !u!1 &1608033630
 GameObject:
   m_ObjectHideFlags: 0
@@ -13442,6 +13518,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+    - target: {fileID: 8683424205735447215, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
+      propertyPath: id
+      value: a5962abf-5a50-4ad7-bed3-6097e835f13a
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -433820,6 +433900,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+    - target: {fileID: 8683424205735447215, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
+      propertyPath: id
+      value: c27f04f6-1c59-4aea-be02-be3ac696f6ef
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -433885,6 +433969,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+    - target: {fileID: 8683424205735447215, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
+      propertyPath: id
+      value: 867c8d52-80a7-4e2e-a27f-7da71233c61d
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -434256,6 +434344,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+    - target: {fileID: 8683424205735447215, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
+      propertyPath: id
+      value: d473984d-3632-4840-958e-c97a2475c312
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -434720,6 +434812,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+    - target: {fileID: 8683424205735447215, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
+      propertyPath: id
+      value: fe0e27b1-ee14-4a54-8c4f-884211e044d7
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -436167,6 +436263,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+    - target: {fileID: 8683424205735447215, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
+      propertyPath: id
+      value: 50670c81-a761-46f9-a941-7523f3f3d556
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

@@ -4,7 +4,6 @@ using System.Collections.Generic;
 [CreateAssetMenu(fileName = "AllEnemyPositionStates", menuName = "AllEnemyPositionStates", order = 1)]
 public class AllEnemyPositionStates : ScriptableObject
 {
-    public Dictionary<string, EnemySnapshot> enemyPositions;
 
     private readonly Dictionary<string, EnemySnapshot> enemies = new();
 
