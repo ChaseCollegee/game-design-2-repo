@@ -105,6 +105,16 @@
                     "interactions": "",
                     "initialStateCheck": false,
                     "priority": 0
+                },
+                {
+                    "name": "Open Settings",
+                    "type": "Button",
+                    "id": "a912f0b2-da60-480b-a68b-8473a08818be",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
                 }
             ],
             "bindings": [
@@ -303,6 +313,17 @@
                     "processors": "",
                     "groups": "",
                     "action": "Use Queued Ability",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "077b6488-0098-45da-91af-d86bafc87a6a",
+                    "path": "<Keyboard>/escape",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Open Settings",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
