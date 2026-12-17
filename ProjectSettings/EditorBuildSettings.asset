@@ -23,5 +23,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/CHASM LAYERS/Goblin Cave.unity
     guid: 4c52e56d7a60ff74ab8066fe5599e9b7
+  - enabled: 1
+    path: Assets/Tutorial and Intro/Intro.unity
+    guid: 28b3c4c17e052bd4ab359b673867fb6b
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 7535b4f5e777bbb4aba06e350ee6bd93, type: 3}
