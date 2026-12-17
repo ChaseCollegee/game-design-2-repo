@@ -25,7 +25,7 @@ public class AbilityInstance
 
         definition.Activate(ctx);
         Debug.Log("Ability used");
-        _readyTime = Time.time + definition.cooldown;
+        // _readyTime = Time.time + definition.cooldown;
         return true;
     }
 }

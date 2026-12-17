@@ -4,6 +4,7 @@ using UnityEngine.Events;
 public class PlayerStats : MonoBehaviour, IDamageable
 {
     public UnityEvent OnPlayerDead;
+    public UnityEvent OnPlayerTakeDamage;
 
     public static PlayerStats instance { get; private set; }
     public PlayerStatsSO playerStatsSO;
@@ -52,6 +53,7 @@ public class PlayerStats : MonoBehaviour, IDamageable
         }
         elapsedInvincibleTime = Time.time + playerStatsSO.invincibilityTime;
         playerStatsSO.PlayerHealthChange(dmg);
+        OnPlayerTakeDamage.Invoke();
 
         if (PlayerDead())
         {
