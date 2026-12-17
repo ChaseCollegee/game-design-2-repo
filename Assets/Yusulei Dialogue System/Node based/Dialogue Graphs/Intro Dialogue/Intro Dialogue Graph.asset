@@ -1,0 +1,552 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8975637047018326082
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: f15a60ac06c4a7643950e64dee10ae9f
+  editorPosition: {x: 1439, y: 120}
+  dialogue: '"The God of the Depths has granted me my one wish. When my days are gone and I rest eternally, I will do so with a warm smile."'
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -933596817310465556}
+--- !u!114 &-5731734783873657713
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: cbfed2401ea6bad4085b42c9a7475203
+  editorPosition: {x: 3352, y: 129}
+  dialogue: 'It took a year of voyage for the crew to finally arrive at their destination. Past thick fog, you make out unfamiliar lands. '
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 11400000, guid: cfbaf2ece1944d246b07fb65a0db58ff, type: 2}
+        m_TargetAssemblyTypeName: SlideShowManagerEventChannel, Assembly-CSharp
+        m_MethodName: RaiseNextImageEvent
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -1163002681793949464}
+--- !u!114 &-4297411101791880868
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: f77a430c8940b034eb89ced908f29ac2
+  editorPosition: {x: -407.1363, y: 119.99999}
+  dialogue: ...........................
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -2805507565592525024}
+--- !u!114 &-4195744535656882181
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 970861ca840471d4492733608ce7e1be
+  editorPosition: {x: 483, y: 120}
+  dialogue: As you flip through the book in your hand, a name is constantly brought up.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 4964111604344648339}
+--- !u!114 &-3611469135711601080
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 3a5f8161f00b57746bb6f83f1d62a310
+  editorPosition: {x: 3018, y: 129}
+  dialogue: The information is vague, but the pay is large enough to make you wonder how someone could have so much money to give away. You join the several dozen men.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -5731734783873657713}
+--- !u!114 &-3443935808146415505
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: a11739a167accef4f82b4c4e6bf8034b
+  editorPosition: {x: 3976, y: 129}
+  dialogue: 'Upon reaching the shore, you leave the crew you came with and wander the unfamiliar lands. For several days you travel aimlessly until finally... '
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -165443657455752796}
+--- !u!114 &-2805507565592525024
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 10f632ee925b8c74ca17ddfc0c1f6574
+  editorPosition: {x: -76.13631, y: 119.99999}
+  dialogue: You are a thief. A nobleman hired you to break in to another nobleman's house and steal a book.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 5218565074442114542}
+--- !u!114 &-2388240459752098519
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 873a46bf78baf924190d8717aef90652
+  editorPosition: {x: 1117, y: 120}
+  dialogue: '"The God of the Depths is the only man worth worshipping. He has brought our long desired salvation."'
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -8975637047018326082}
+--- !u!114 &-1946690601993088282
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: a6b91a60d45d343448b8ef45b23aa04d
+  editorPosition: {x: 4617, y: 127.47912}
+  dialogue: There's evidence that people have been here before you have. Opened cans of food litter the ground, blade-marked trees, and crude wooden landmarks erected in the ground.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 4508394568918034879}
+--- !u!114 &-1401189730888084150
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: a33c2a24795d6f349a611326ea58254d
+  editorPosition: {x: 2383, y: 120}
+  dialogue: Heavens! Fortune finds you before you could find it. A week after stealing the book and giving it to the nobleman that hired you, a job was listed on the town board.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 11400000, guid: cfbaf2ece1944d246b07fb65a0db58ff, type: 2}
+        m_TargetAssemblyTypeName: SlideShowManagerEventChannel, Assembly-CSharp
+        m_MethodName: RaiseNextImageEvent
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 5520097928282890471}
+--- !u!114 &-1163002681793949464
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: e7034dc99f56fa74fa9fd70eca8f8450
+  editorPosition: {x: 3663, y: 129}
+  dialogue: You recall memories of the book you read. Mentions of the God of the Depths, the civilians who worshipped it, and the chasm. Could this be the place?
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -3443935808146415505}
+--- !u!114 &-933596817310465556
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 9b7379a0099dc7946aa8c810146e07a3
+  editorPosition: {x: 1757.1504, y: 120.00003}
+  dialogue: '"The God of the Depths? It''s a name you''ve never heard of before. Who were those people he served?"'
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 1797456574910633925}
+--- !u!114 &-165443657455752796
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 7eebb3689e9a6b547b7e269149b9a2c1
+  editorPosition: {x: 4287, y: 129}
+  dialogue: 'Below the cliff you stand on spans a chasm. There''s no doubt in your mind. You''ve found it. '
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 11400000, guid: cfbaf2ece1944d246b07fb65a0db58ff, type: 2}
+        m_TargetAssemblyTypeName: SlideShowManagerEventChannel, Assembly-CSharp
+        m_MethodName: RaiseNextImageEvent
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -1946690601993088282}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdbcfb4090ef21c49abb826b04611106, type: 3}
+  m_Name: Intro Dialogue Graph
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueGraph
+  list: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
+  conversationName: Intro Dialogue Graph
+  entryNode: {fileID: -4297411101791880868}
+  nodes:
+  - {fileID: -4297411101791880868}
+  - {fileID: -4195744535656882181}
+  - {fileID: 4964111604344648339}
+  - {fileID: -2388240459752098519}
+  - {fileID: -8975637047018326082}
+  - {fileID: -933596817310465556}
+  - {fileID: 1797456574910633925}
+  - {fileID: -1401189730888084150}
+  - {fileID: -2805507565592525024}
+  - {fileID: 5218565074442114542}
+  - {fileID: 5520097928282890471}
+  - {fileID: -3611469135711601080}
+  - {fileID: -5731734783873657713}
+  - {fileID: -1163002681793949464}
+  - {fileID: -3443935808146415505}
+  - {fileID: -165443657455752796}
+  - {fileID: -1946690601993088282}
+  - {fileID: 4508394568918034879}
+--- !u!114 &1797456574910633925
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 25b27326520677b438afce3431b23bef
+  editorPosition: {x: 2070, y: 120}
+  dialogue: You read on. At the far edge of the world, the ground parted into a gaping chasm. There is no more information regarding this.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -1401189730888084150}
+--- !u!114 &4508394568918034879
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 04af2a3883f62004ea0cefa83ce79942
+  editorPosition: {x: 4935, y: 127.47912}
+  dialogue: You feel an invisible hand pushing against your back. The chasm calls for you. The people before you must have felt the same.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 11400000, guid: cfbaf2ece1944d246b07fb65a0db58ff, type: 2}
+        m_TargetAssemblyTypeName: SlideShowManagerEventChannel, Assembly-CSharp
+        m_MethodName: RaiseCloseSlideshowEvent
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  nextNode: {fileID: 0}
+--- !u!114 &4964111604344648339
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 29e0a8b78b4cec04d8a69feb4be522fe
+  editorPosition: {x: 802, y: 120}
+  dialogue: '"The God of the Depths is a magnanimous being. He once cured my sick child. I begged to repay him in some way, but he dismissed me."'
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -2388240459752098519}
+--- !u!114 &5218565074442114542
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 1d2d03c8e50313045a789ea0609d17a5
+  editorPosition: {x: 204, y: 120}
+  dialogue: You break in without being detected and find the book in the nobleman's office. Your curiosity gets the better of you, and you open it up...
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -4195744535656882181}
+--- !u!114 &5520097928282890471
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: e3583ebf3d24f25498ca5aed02f28176
+  editorPosition: {x: 2708, y: 120}
+  dialogue: '"We seek a group of several dozen capable and bright men to voyage to the far edge of the world."'
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -3611469135711601080}

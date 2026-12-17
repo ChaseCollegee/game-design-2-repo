@@ -73,21 +73,6 @@ public class GraphDialogueManager : MonoBehaviour
 
     void Start()
     {
-        // if (currentGraph != null)
-        // {
-        //     if (currentNode == null)
-        //     {
-        //         // start the whatever dialogue was already in the inspector
-        //         // mainly used for testing. the else is more likely to run
-        //         TriggerDialogue(currentGraph);  
-        //     }
-        //     else
-        //     {
-        //         // if the player was in a dialogue when the scene reloaded, restore it
-        //         DisplayNode(currentGraph.entryNode);
-        //     }
-        // }
-
         // if the player was in a dialogue when the scene reloaded, restore it
         if (currentNode != null)
         {
@@ -159,6 +144,7 @@ public class GraphDialogueManager : MonoBehaviour
 
     public void Next()
     {
+        currentNode.InvokeOnLeaveNode();
         if (currentNode == null || currentNode.nextNode == null)
         {
             // no next node connected = dialogue finished

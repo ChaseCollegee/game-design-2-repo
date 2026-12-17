@@ -24,6 +24,7 @@ public class DialogueNode : ScriptableObject
 
     [Header("Events")]
     public UnityEvent onExecute;
+    public UnityEvent onLeaveNode; // called when the player leaves this node (presses next or chooses an option)
 
     [Header("Flow")]
     // Where the conversation goes when the player presses "next" (and for options with no branch).
@@ -50,6 +51,11 @@ public class DialogueNode : ScriptableObject
     public void InvokeOnExecute()
     {
         onExecute?.Invoke();
+    }
+
+    public void InvokeOnLeaveNode()
+    {
+        onLeaveNode?.Invoke();
     }
 }
 
