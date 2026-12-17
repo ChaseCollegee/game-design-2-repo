@@ -45,7 +45,7 @@ public class EnemyMovement : MonoBehaviour
     /// <summary>What the enemy is doing right now. Handy for hooking up animations.</summary>
     public State CurrentState { get; private set; } = State.Patrol;
 
-    private Rigidbody2D rb;
+    public Rigidbody2D rb;
     private Collider2D col;
     private Vector2 homePosition;
     private int patrolDirection = 1;
@@ -208,7 +208,7 @@ public class EnemyMovement : MonoBehaviour
         lastJumpTime = Time.time;
     }
 
-    private bool IsGrounded()
+    public bool IsGrounded()
     {
         Bounds b = col.bounds;
         Vector2 boxCenter = new Vector2(b.center.x, b.min.y);
