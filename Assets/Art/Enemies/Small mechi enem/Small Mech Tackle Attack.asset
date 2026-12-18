@@ -21,6 +21,6 @@ MonoBehaviour:
   damage: 2
   hitPointIndices: 00000000i
   range: 6.83
-  hitRadius: 2.5
-  cooldown: 4
+  hitRadius: 3
+  cooldown: 3
   maxDuration: 3

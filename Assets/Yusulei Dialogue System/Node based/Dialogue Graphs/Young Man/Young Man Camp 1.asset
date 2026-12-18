@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdbcfb4090ef21c49abb826b04611106, type: 3}
+  m_Name: Young Man Camp 1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueGraph
+  list: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
+  conversationName: 
+  entryNode: {fileID: 1808476962242842867}
+  nodes:
+  - {fileID: 1808476962242842867}
+--- !u!114 &1808476962242842867
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: a5c68703a073d8941ad9b269ad487d24
+  editorPosition: {x: 81, y: 199}
+  dialogue: 
+  dialogueOptions: []
+  actor: {fileID: 0}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 0}

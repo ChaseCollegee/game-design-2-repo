@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class DialogueActor : MonoBehaviour, IInteractable
 {
-    public NPCDatabase npDatabase;
     public Actor actor;
     public DialogueGraphList dialogueGraphList;
     public bool useDialogueGraph = true;

@@ -92,6 +92,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0eb947d906b3c2848bf06a620ade9019, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueActor
+  npDatabase: {fileID: 0}
   actor: {fileID: 11400000, guid: ed6315b8d3cec774ba459df59f11e7ca, type: 2}
   dialogueGraphList: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
   useDialogueGraph: 1
@@ -179,7 +180,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1878056924864146982, guid: d57ffd5c1955de8429e129778120a090, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 36c46d1df53f26942b41c3399e8d4139, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

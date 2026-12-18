@@ -160,7 +160,6 @@ public class EnemyAttack : MonoBehaviour
             {
                 movementBlocker.Unblock(this);
             }
-
         }
 
         // New swing: everyone can be hit once again

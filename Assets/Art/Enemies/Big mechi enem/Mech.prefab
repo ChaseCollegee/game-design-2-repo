@@ -109,10 +109,13 @@ MonoBehaviour:
   attacks:
   - {fileID: 11400000, guid: a2393188fc1b3164d952806b60b9fa9d, type: 2}
   globalCooldown: 0.5
-  hitPoint: {fileID: 4740157663264490656}
+  hitPoints:
+  - {fileID: 4740157663264490656}
   targetLayers:
     serializedVersion: 2
     m_Bits: 64
+  movementBlocker: {fileID: 0}
+  prefabSpawnPoint: {fileID: 0}
 --- !u!114 &7068586047122852648
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -228,6 +231,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 128
   obstacleCheckDistance: 0.3
+  movementBlocker: {fileID: 0}
   rb: {fileID: 1624446094968088514}
 --- !u!1001 &7596670717989478230
 PrefabInstance:

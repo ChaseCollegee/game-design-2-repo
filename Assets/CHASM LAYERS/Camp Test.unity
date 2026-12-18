@@ -4673,37 +4673,6 @@ Transform:
   - {fileID: 1402063266}
   m_Father: {fileID: 434799132}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &949848707
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 949848708}
-  m_Layer: 0
-  m_Name: Hit Point
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &949848708
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 949848707}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: 0.9859159, w: 0.16724214}
-  m_LocalPosition: {x: 5.24, y: -0.14, z: 0}
-  m_LocalScale: {x: 3.333332, y: 3.333332, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1044531753}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &983448860 stripped
 SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 9089599698681336223, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
@@ -5280,15 +5249,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 118009130644408101, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
       propertyPath: m_Name
-      value: Enemy Base Variant
-      objectReference: {fileID: 0}
-    - target: {fileID: 2709538173521483937, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.3
-      objectReference: {fileID: 0}
-    - target: {fileID: 2709538173521483937, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.3
+      value: Treant
       objectReference: {fileID: 0}
     - target: {fileID: 2709538173521483937, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5330,55 +5291,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 5054067406092031616, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
-      propertyPath: stopDistance
-      value: 4.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 5464484233116209370, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
-      propertyPath: m_Size.x
-      value: 9.456024
-      objectReference: {fileID: 0}
-    - target: {fileID: 5464484233116209370, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
-      propertyPath: m_Size.y
-      value: 23.88148
-      objectReference: {fileID: 0}
-    - target: {fileID: 5464484233116209370, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
-      propertyPath: m_Offset.x
-      value: 2.2475433
-      objectReference: {fileID: 0}
-    - target: {fileID: 5464484233116209370, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
-      propertyPath: m_Offset.y
-      value: 15.232149
-      objectReference: {fileID: 0}
-    - target: {fileID: 7519333636408081401, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
-      propertyPath: attacks.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7519333636408081401, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
-      propertyPath: hitPoints.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7519333636408081401, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
-      propertyPath: 'attacks.Array.data[0]'
-      value: 
-      objectReference: {fileID: 11400000, guid: 6b2aa77aaf6880642b44d3d602625df4, type: 2}
-    - target: {fileID: 7519333636408081401, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
-      propertyPath: 'hitPoints.Array.data[0]'
-      value: 
-      objectReference: {fileID: 949848708}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 7642153141779261425, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 949848708}
+    m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
---- !u!4 &1044531753 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 7642153141779261425, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
-  m_PrefabInstance: {fileID: 1044531752}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1052083273
 GameObject:
   m_ObjectHideFlags: 0
@@ -7718,7 +7635,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0eb947d906b3c2848bf06a620ade9019, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueActor
-  npDatabase: {fileID: 0}
   actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
   dialogueGraphList: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
   useDialogueGraph: 1

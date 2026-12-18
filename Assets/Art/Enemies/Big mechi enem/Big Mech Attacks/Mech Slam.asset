@@ -13,8 +13,14 @@ MonoBehaviour:
   m_Name: Mech Slam
   m_EditorClassIdentifier: Assembly-CSharp::AttackData
   animationIndex: 1
+  stopsMovement: 0
+  spawnPrefab: {fileID: 0}
+  spawnOffset: {x: 0, y: 0, z: 0}
+  parentToSpawnPoint: 0
+  spawnHitPointIndex: 0
   damage: 3
+  hitPointIndices: 
   range: 4
-  hitRadius: 3
-  cooldown: 5
+  hitRadius: 3.5
+  cooldown: 3
   maxDuration: 4

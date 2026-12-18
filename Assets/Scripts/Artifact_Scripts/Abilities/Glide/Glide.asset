@@ -14,11 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Glide
   id: Glide
   icon: {fileID: 0}
-  cooldown: 15
-  jumpVelocity: 16
+  cooldown: 6
+  jumpVelocity: 20
   glideFallSpeed: 1.5
   glideBrake: 30
-  glideDuration: 3
   leaveGroundTimeout: 0.25
   jumpDustPrefab: {fileID: 1578833650055298018, guid: 7fbb279f9b49b2c4e91509e05daa2040, type: 3}
   glideWindPrefab: {fileID: 386598995379769809, guid: 8727b9e38380f7444912555792505954, type: 3}

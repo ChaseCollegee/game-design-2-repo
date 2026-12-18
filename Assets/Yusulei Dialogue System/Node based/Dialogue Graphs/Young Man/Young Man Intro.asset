@@ -1,0 +1,337 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8568140077620847469
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 427f7e29847496d468a426e24a7315bb
+  editorPosition: {x: 2675.1506, y: 171.00003}
+  dialogue: But I am in no condition to choose for myself... I will find this camp of yours and wait for my father.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: fc7fc7c99bb54dc4f9a3c84ac2767bcf, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 11400000, guid: 90b7a8d534c2c8e4a98b8ff7e750a149, type: 2}
+        m_TargetAssemblyTypeName: InteractionListSO, Assembly-CSharp
+        m_MethodName: AddToInteractionDataList
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 11400000, guid: 5d5e6385f21bdc3438a26f76335a89a6, type: 2}
+          m_ObjectArgumentAssemblyTypeName: InteractionData, Assembly-CSharp
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  nextNode: {fileID: 0}
+--- !u!114 &-5213532872921138363
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 950ca75993be02745b2e2a806cd64f27
+  editorPosition: {x: 1714, y: 171}
+  dialogue: .............
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: fc7fc7c99bb54dc4f9a3c84ac2767bcf, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 7589498014889374887}
+--- !u!114 &-4307071525954195981
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 60ffcfc900a2bdb4297b9dd0788f6bb0
+  editorPosition: {x: 1714, y: 468}
+  dialogue: Leave me be. My father will return, and we will head back home. Perhaps I'll give life another shot.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: fc7fc7c99bb54dc4f9a3c84ac2767bcf, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -1095543461011003425}
+--- !u!114 &-1095543461011003425
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: b56a47e2925047044919ae654843c018
+  editorPosition: {x: 2053, y: 468}
+  dialogue: The chasm has truly humbled me...
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: fc7fc7c99bb54dc4f9a3c84ac2767bcf, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 0}
+--- !u!114 &-1088491459839455297
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 3223c5f7a718572499f52e2d7279ea1c
+  editorPosition: {x: 1059, y: 199}
+  dialogue: I'm so tired... I just want to leave this place...
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: fc7fc7c99bb54dc4f9a3c84ac2767bcf, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -83838654854192656}
+--- !u!114 &-844390195632682362
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 0df1a0916e01c9b42be39946f3dc7965
+  editorPosition: {x: 404, y: 199}
+  dialogue: My father... Have you seen him?
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: fc7fc7c99bb54dc4f9a3c84ac2767bcf, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 2139324233034011180}
+--- !u!114 &-83838654854192656
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: b74acbd571e541b40bf3a19591ab9e4a
+  editorPosition: {x: 1392, y: 199}
+  dialogue: You wait a moment before answering.
+  dialogueOptions:
+  - optionText: Tell him where your camp is
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
+    nextNode: {fileID: -5213532872921138363}
+  - optionText: Leave him
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
+    nextNode: {fileID: -4307071525954195981}
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdbcfb4090ef21c49abb826b04611106, type: 3}
+  m_Name: Young Man Intro
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueGraph
+  list: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
+  conversationName: Young Man Intro
+  entryNode: {fileID: 1808476962242842867}
+  nodes:
+  - {fileID: 1808476962242842867}
+  - {fileID: -844390195632682362}
+  - {fileID: 2139324233034011180}
+  - {fileID: -1088491459839455297}
+  - {fileID: -83838654854192656}
+  - {fileID: -5213532872921138363}
+  - {fileID: 7589498014889374887}
+  - {fileID: 8422295942705518734}
+  - {fileID: -8568140077620847469}
+  - {fileID: -4307071525954195981}
+  - {fileID: -1095543461011003425}
+--- !u!114 &1808476962242842867
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: a5c68703a073d8941ad9b269ad487d24
+  editorPosition: {x: 81, y: 199}
+  dialogue: ..................
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: fc7fc7c99bb54dc4f9a3c84ac2767bcf, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -844390195632682362}
+--- !u!114 &2139324233034011180
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 3552a646a0bfdc74cb067af2c51b71fc
+  editorPosition: {x: 735.19257, y: 199}
+  dialogue: The young man looks into your eyes. When was te last time he'd gotten proper sleep>
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -1088491459839455297}
+--- !u!114 &7589498014889374887
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 9e0c75270924ba840a7575268ef70be1
+  editorPosition: {x: 2028.0004, y: 171.00003}
+  dialogue: Any moving thing in the chasm will try and kill you, and yet you choose to help me?
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: fc7fc7c99bb54dc4f9a3c84ac2767bcf, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 8422295942705518734}
+--- !u!114 &8422295942705518734
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 72c75daf0ee172c4699062dd393c861d
+  editorPosition: {x: 2353.35, y: 171.00003}
+  dialogue: My father would have killed you in an instant. If I wasn't so weak, I would have done the same.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: fc7fc7c99bb54dc4f9a3c84ac2767bcf, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -8568140077620847469}

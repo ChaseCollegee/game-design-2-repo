@@ -5908,6 +5908,8 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 128
   obstacleCheckDistance: 0.3
+  movementBlocker: {fileID: 0}
+  rb: {fileID: 0}
 --- !u!50 &1217375512
 Rigidbody2D:
   serializedVersion: 5
@@ -7235,7 +7237,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0eb947d906b3c2848bf06a620ade9019, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueActor
-  npDatabase: {fileID: 0}
   actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
   dialogueGraphList: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
   useDialogueGraph: 1
@@ -8692,67 +8693,6 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 4784468771167625546, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
   m_PrefabInstance: {fileID: 4632317553778065516}
   m_PrefabAsset: {fileID: 0}
---- !u!1001 &1734960682
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 2240703925437082581, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
-      propertyPath: m_Name
-      value: GOBLIN ENEMY
-      objectReference: {fileID: 0}
-    - target: {fileID: 8192998017019677627, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 138.59229
-      objectReference: {fileID: 0}
-    - target: {fileID: 8192998017019677627, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 4.7745266
-      objectReference: {fileID: 0}
-    - target: {fileID: 8192998017019677627, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8192998017019677627, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8192998017019677627, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8192998017019677627, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8192998017019677627, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8192998017019677627, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8192998017019677627, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8192998017019677627, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8683424205735447215, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
-      propertyPath: id
-      value: a04d631e-7818-406d-b9b3-b6dca6a8fdd8
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
 --- !u!1 &1735659890
 GameObject:
   m_ObjectHideFlags: 0
@@ -116613,4 +116553,3 @@ SceneRoots:
   - {fileID: 833015524}
   - {fileID: 1013839566}
   - {fileID: 1378461574}
-  - {fileID: 1734960682}

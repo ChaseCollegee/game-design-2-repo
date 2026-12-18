@@ -3,7 +3,7 @@ using UnityEngine;
 [RequireComponent(typeof(Collider2D))]
 public class InflictDamage : MonoBehaviour
 {
-    [Range(0, 10)]
+    [Range(-10, 10)]
     public int damage = 1;
 
     void Awake()
