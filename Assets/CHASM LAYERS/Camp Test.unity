@@ -116260,6 +116260,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2140031103}
   m_CullTransparentMesh: 1
+--- !u!1 &1596662396077105078 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8973865953186684837, guid: 82cb61e8d238ea243a514429d4a70f4b, type: 3}
+  m_PrefabInstance: {fileID: 5209591644058645731}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2144747114163112982
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -117085,6 +117090,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 1544973533577601913, guid: 82cb61e8d238ea243a514429d4a70f4b, type: 3}
+      propertyPath: movementBlocker
+      value: 
+      objectReference: {fileID: 7949176426653416840}
+    - target: {fileID: 1544973533577601913, guid: 82cb61e8d238ea243a514429d4a70f4b, type: 3}
       propertyPath: attacks.Array.size
       value: 1
       objectReference: {fileID: 0}
@@ -117181,7 +117190,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6390860453364482081, guid: 82cb61e8d238ea243a514429d4a70f4b, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1457898605}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8973865953186684837, guid: 82cb61e8d238ea243a514429d4a70f4b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7949176426653416840}
   m_SourcePrefab: {fileID: 100100000, guid: 82cb61e8d238ea243a514429d4a70f4b, type: 3}
 --- !u!1001 &5507215856540990793
 PrefabInstance:
@@ -117249,6 +117261,18 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6390860453364482081, guid: 82cb61e8d238ea243a514429d4a70f4b, type: 3}
   m_PrefabInstance: {fileID: 5209591644058645731}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &7949176426653416840
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1596662396077105078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f7bf0f137b2d8d4c97d3a4cf1587396, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MovementBlocker
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
