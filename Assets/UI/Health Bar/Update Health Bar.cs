@@ -1,5 +1,5 @@
 using UnityEngine;
-using System.Collections;
+using UnityEngine.UI;
 using System.Collections.Generic;
 
 public class UpdateHealthBar : MonoBehaviour
@@ -7,6 +7,20 @@ public class UpdateHealthBar : MonoBehaviour
     public PlayerStatsSO playerStats;
 
     public List<GameObject> hearts;
+
+    [Header("Heart Sprites")]
+    public Sprite fullHeart;
+    public Sprite emptyHeart;
+
+    private readonly List<Image> heartImages = new List<Image>();
+
+    void Awake()
+    {
+        foreach (GameObject heart in hearts)
+        {
+            heartImages.Add(heart != null ? heart.GetComponent<Image>() : null);
+        }
+    }
 
     void OnEnable()
     {
@@ -20,16 +34,20 @@ public class UpdateHealthBar : MonoBehaviour
 
     public void UpdateHealthBarUI(int health)
     {
-        int heartAmount = playerStats.GetHearts();
+        int currentHearts = playerStats.GetHearts();
+        int maxHearts = playerStats.hearts;
+
         for (int i = 0; i < hearts.Count; i++)
         {
-            if (i < heartAmount)
+            // Slots beyond the player's max health stay hidden
+            bool withinMax = i < maxHearts;
+            hearts[i].SetActive(withinMax);
+            if (!withinMax) continue;
+
+            Image image = heartImages[i];
+            if (image != null)
             {
-                hearts[i].SetActive(true);
-            }
-            else
-            {
-                hearts[i].SetActive(false);
+                image.sprite = i < currentHearts ? fullHeart : emptyHeart;
             }
         }
     }
