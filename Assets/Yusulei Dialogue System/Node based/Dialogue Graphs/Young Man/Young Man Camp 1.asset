@@ -1,5 +1,135 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8694467385048419542
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: e45ce199a3c2cef48989236c3f097bbc
+  editorPosition: {x: 2113, y: 683}
+  dialogue: Such arrogance. Think before you speak. The chasm will lay you down eternally before you have a chance at fighting back.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: fc7fc7c99bb54dc4f9a3c84ac2767bcf, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 0}
+--- !u!114 &-6922717689711734058
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 05b2605080eed194a878d13c7509487e
+  editorPosition: {x: 2025, y: -5}
+  dialogue: That's good to hear. There's nothing more valuable in the chasm than still having your mind intact.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: fc7fc7c99bb54dc4f9a3c84ac2767bcf, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 0}
+--- !u!114 &-5267186116714801109
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 44951147021410f4a99529a7e9cbd128
+  editorPosition: {x: 2074, y: 453}
+  dialogue: I find that repeating my name like a mantra helps me remind myself of who I am. Perhaps the same could work for you.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: fc7fc7c99bb54dc4f9a3c84ac2767bcf, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 0}
+--- !u!114 &-2336678991463175924
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: d72d9f49cd5e9c64498ec01fe06217c3
+  editorPosition: {x: 2098.0325, y: 222.99994}
+  dialogue: I see... The chasm's effects must be having its effects on you. It's a slow process, but the change is quite noticeable.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: fc7fc7c99bb54dc4f9a3c84ac2767bcf, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 0}
+--- !u!114 &-761221126595549028
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: b06330eb64e520a41a020d1ebd1a9b87
+  editorPosition: {x: 402, y: 199}
+  dialogue: She had joined the expedition here to the chasm.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: fc7fc7c99bb54dc4f9a3c84ac2767bcf, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 7335732795691827192}
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13,10 +143,20 @@ MonoBehaviour:
   m_Name: Young Man Camp 1
   m_EditorClassIdentifier: Assembly-CSharp::DialogueGraph
   list: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
-  conversationName: 
+  conversationName: Young Man Camp 1
   entryNode: {fileID: 1808476962242842867}
   nodes:
   - {fileID: 1808476962242842867}
+  - {fileID: -761221126595549028}
+  - {fileID: 7335732795691827192}
+  - {fileID: 7418824851549180933}
+  - {fileID: 5417356824464935595}
+  - {fileID: 3733174461233829200}
+  - {fileID: -6922717689711734058}
+  - {fileID: -2336678991463175924}
+  - {fileID: -5267186116714801109}
+  - {fileID: 2763783489473688661}
+  - {fileID: -8694467385048419542}
 --- !u!114 &1808476962242842867
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31,7 +171,157 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   guid: a5c68703a073d8941ad9b269ad487d24
   editorPosition: {x: 81, y: 199}
-  dialogue: 
+  dialogue: I know this woman in your camp.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: fc7fc7c99bb54dc4f9a3c84ac2767bcf, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -761221126595549028}
+--- !u!114 &2763783489473688661
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 014574028f7e61647b76627d2dadc71a
+  editorPosition: {x: 1794, y: 619.645}
+  dialogue: He glares at you, as if offended.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -8694467385048419542}
+--- !u!114 &3733174461233829200
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 3f6b985cc26365f4faf1cdc518a0d523
+  editorPosition: {x: 1692, y: 199}
+  dialogue: What about you? How are you feeling?
+  dialogueOptions:
+  - optionText: Good
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
+    nextNode: {fileID: -6922717689711734058}
+  - optionText: Bad
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
+    nextNode: {fileID: -2336678991463175924}
+  - optionText: Okay
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
+    nextNode: {fileID: -5267186116714801109}
+  - optionText: I'm heading to the bottom of the chasm.
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
+    nextNode: {fileID: 2763783489473688661}
+  actor: {fileID: 11400000, guid: fc7fc7c99bb54dc4f9a3c84ac2767bcf, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 0}
+--- !u!114 &5417356824464935595
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 6929bf94cb00c1a46a3c7c285ea050dd
+  editorPosition: {x: 1362, y: 199}
+  dialogue: I worry that my father will end up like that woman. The thought alone frightens me. I'm lucky to still even remember my name.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: fc7fc7c99bb54dc4f9a3c84ac2767bcf, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 3733174461233829200}
+--- !u!114 &7335732795691827192
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 98dc769e9e0c4bd47884127401d61a63
+  editorPosition: {x: 722, y: 199}
+  dialogue: We never spoke, but I knew she was once a woman who smiled and made friends easily on the ship.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: fc7fc7c99bb54dc4f9a3c84ac2767bcf, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 7418824851549180933}
+--- !u!114 &7418824851549180933
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 6fe033a6cecd0bc42bc1741f1e49e0a8
+  editorPosition: {x: 1047, y: 199}
+  dialogue: To see her like this now... The chasm causes nothing but pain, doesn't it?
   dialogueOptions: []
   actor: {fileID: 0}
   actorPortraitIndex: 0
@@ -42,4 +332,4 @@ MonoBehaviour:
   onLeaveNode:
     m_PersistentCalls:
       m_Calls: []
-  nextNode: {fileID: 0}
+  nextNode: {fileID: 5417356824464935595}

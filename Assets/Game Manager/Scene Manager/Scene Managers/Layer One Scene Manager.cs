@@ -13,5 +13,11 @@ public class LayerOneSceneManager : SceneManager
             SpawnOrSetNPC("Eerie Woman", 0, "Eerie Woman Camp 1");
             SetNPCFacingDirection("Eerie Woman", false); // her sprite naturally faces left, so making it false turns her right
         }
+
+        if (HasInteraction("Met Young Man"))
+        {
+            SpawnOrSetNPC("Young Man", 1, "Young Man Camp 1");
+        }
+
     }
 }

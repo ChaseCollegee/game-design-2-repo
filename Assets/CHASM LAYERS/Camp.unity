@@ -901,26 +901,6 @@ PrefabInstance:
       propertyPath: 'interactionsToGive.Array.data[0]'
       value: 
       objectReference: {fileID: 11400000, guid: e4e2c27062ee1ab4f85dd558dab1bb30, type: 2}
-    - target: {fileID: 6022434977313783409, guid: 15d65da72e2f79b42a55c54c8d3bf11f, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -654001644439941744, guid: 39cb1beb9f644364b8c1cac210efe468, type: 3}
-    - target: {fileID: 6022434977313783409, guid: 15d65da72e2f79b42a55c54c8d3bf11f, type: 3}
-      propertyPath: m_Color.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6022434977313783409, guid: 15d65da72e2f79b42a55c54c8d3bf11f, type: 3}
-      propertyPath: m_Color.g
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6022434977313783409, guid: 15d65da72e2f79b42a55c54c8d3bf11f, type: 3}
-      propertyPath: m_Color.r
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6022434977313783409, guid: 15d65da72e2f79b42a55c54c8d3bf11f, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
     - target: {fileID: 7217803521891419490, guid: 15d65da72e2f79b42a55c54c8d3bf11f, type: 3}
       propertyPath: m_Name
       value: glide artifact
@@ -4084,6 +4064,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2065735837}
+  - {fileID: 2077900833}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &851451273 stripped
@@ -7761,26 +7742,6 @@ PrefabInstance:
       propertyPath: 'interactionsToGive.Array.data[0]'
       value: 
       objectReference: {fileID: 11400000, guid: ac12cfe73f0eff6418be5366bc9d1e7c, type: 2}
-    - target: {fileID: 6022434977313783409, guid: 15d65da72e2f79b42a55c54c8d3bf11f, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -654001644439941744, guid: 39cb1beb9f644364b8c1cac210efe468, type: 3}
-    - target: {fileID: 6022434977313783409, guid: 15d65da72e2f79b42a55c54c8d3bf11f, type: 3}
-      propertyPath: m_Color.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6022434977313783409, guid: 15d65da72e2f79b42a55c54c8d3bf11f, type: 3}
-      propertyPath: m_Color.g
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6022434977313783409, guid: 15d65da72e2f79b42a55c54c8d3bf11f, type: 3}
-      propertyPath: m_Color.r
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6022434977313783409, guid: 15d65da72e2f79b42a55c54c8d3bf11f, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
     - target: {fileID: 7217803521891419490, guid: 15d65da72e2f79b42a55c54c8d3bf11f, type: 3}
       propertyPath: m_Name
       value: teleportartifact
@@ -8638,6 +8599,7 @@ MonoBehaviour:
   Objects: []
   NPCSpawnLocations:
   - {fileID: 2065735836}
+  - {fileID: 2077900832}
   SpawnedNPCReferences: []
 --- !u!4 &1710539033
 Transform:
@@ -115460,6 +115422,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 833015524}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2077900832
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2077900833}
+  m_Layer: 0
+  m_Name: Young Man Spawn Point
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2077900833
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2077900832}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 106, y: 1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 833015524}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2133259507
 GameObject:
   m_ObjectHideFlags: 0
@@ -116380,12 +116373,16 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7238865492312339938, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: interactions.Array.size
-      value: 0
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7238865492312339938, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: 'interactions.Array.data[0]'
       value: 
       objectReference: {fileID: 11400000, guid: 5bfc8495239af1347a17b12b50a86fd1, type: 2}
+    - target: {fileID: 7238865492312339938, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+      propertyPath: 'interactions.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 5d5e6385f21bdc3438a26f76335a89a6, type: 2}
     - target: {fileID: 7507101194255126212, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0

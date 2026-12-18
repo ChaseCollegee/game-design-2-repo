@@ -142,6 +142,7 @@ public abstract class SceneManager : MonoBehaviour
     {
         foreach(GameObject npcInScene in SpawnedNPCReferences)
         {
+            if (npcInScene == null) continue;
             if(npcInScene.name == npcName)
             {
                 return npcInScene;
