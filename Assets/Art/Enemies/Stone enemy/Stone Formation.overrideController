@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Stone Formation
+  m_Controller: {fileID: 9100000, guid: bac352c5c295a8b44b642fce456fa2e7, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: e82d4259927345c41946234952fbc960, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: c7c5445374e2ebb41a2cb29c7fc718b6, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c211232bf22ac10448057e380506cc53, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 789ff96a9f310364abdb4a2c3e21b49a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 2528ff558d366b94d9f7b3c5ebb1061e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: c7c5445374e2ebb41a2cb29c7fc718b6, type: 2}
