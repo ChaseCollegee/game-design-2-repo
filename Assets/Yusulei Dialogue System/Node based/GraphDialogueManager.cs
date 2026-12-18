@@ -107,6 +107,16 @@ public class GraphDialogueManager : MonoBehaviour
 
         dialogueTextBox.text = node.dialogue;
         actorPortrait.sprite = node.GetDesiredPortrait();
+
+        if (node.GetDesiredPortrait() == null)
+        {
+            actorPortrait.enabled = false;
+        }
+        else
+        {
+            actorPortrait.enabled = true;
+        }
+
         actorName.text = node.GetActorName();
         node.InvokeOnExecute();
 

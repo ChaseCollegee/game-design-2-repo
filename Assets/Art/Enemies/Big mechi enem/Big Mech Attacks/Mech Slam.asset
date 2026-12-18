@@ -20,7 +20,7 @@ MonoBehaviour:
   spawnHitPointIndex: 0
   damage: 3
   hitPointIndices: 
-  range: 4
+  range: 16.4
   hitRadius: 3.5
   cooldown: 3
   maxDuration: 4

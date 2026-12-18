@@ -1443,6 +1443,68 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6c453a6f5ea500c48b8bf6b8efc43f9c, type: 3}
+--- !u!1001 &173031867
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1231439789}
+    m_Modifications:
+    - target: {fileID: 118009130644408101, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
+      propertyPath: m_Name
+      value: Treant (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2709538173521483937, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 205.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2709538173521483937, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -16
+      objectReference: {fileID: 0}
+    - target: {fileID: 2709538173521483937, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2709538173521483937, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2709538173521483937, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2709538173521483937, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2709538173521483937, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2709538173521483937, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2709538173521483937, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2709538173521483937, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
+--- !u!4 &173031868 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2709538173521483937, guid: b44a286f64a41e8459a4ef29ce20dde8, type: 3}
+  m_PrefabInstance: {fileID: 173031867}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &215764052
 GameObject:
   m_ObjectHideFlags: 0
@@ -5221,11 +5283,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4908893037309627740, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 144.8
+      value: 35.44
       objectReference: {fileID: 0}
     - target: {fileID: 4908893037309627740, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -27.3
+      value: -11.26
       objectReference: {fileID: 0}
     - target: {fileID: 5197451136308680868, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: m_AnchorMax.y
@@ -10150,7 +10212,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1186011934
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10425,6 +10487,7 @@ Transform:
   - {fileID: 1643526068}
   - {fileID: 118874461}
   - {fileID: 824752679}
+  - {fileID: 173031868}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1234564471
@@ -13217,7 +13280,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1607439403
 Transform:
   m_ObjectHideFlags: 0

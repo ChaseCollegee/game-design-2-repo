@@ -24,12 +24,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2391146486120327426}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -8.756744, y: 13.4, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: 0.9994113, w: 0.034309402}
+  m_LocalPosition: {x: 1.63, y: 2.03, z: 0}
   m_LocalScale: {x: 4, y: 4, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2598532635734715404}
+  m_Father: {fileID: 1151145853540467538}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &8988958438337539117
 PrefabInstance:
@@ -131,6 +131,10 @@ PrefabInstance:
       propertyPath: m_Controller
       value: 
       objectReference: {fileID: 22100000, guid: 98ad29d87eda84449a45cc5b61c54f41, type: 2}
+    - target: {fileID: 8564431866013391136, guid: 82cb61e8d238ea243a514429d4a70f4b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 14.04
+      objectReference: {fileID: 0}
     - target: {fileID: 8973865953186684837, guid: 82cb61e8d238ea243a514429d4a70f4b, type: 3}
       propertyPath: m_Name
       value: Rusted Mech Variant
@@ -139,9 +143,6 @@ PrefabInstance:
     - {fileID: 6569136090662976366, guid: 82cb61e8d238ea243a514429d4a70f4b, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 6390860453364482081, guid: 82cb61e8d238ea243a514429d4a70f4b, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1231935762108458984}
     - targetCorrespondingSourceObject: {fileID: 6390860453364482081, guid: 82cb61e8d238ea243a514429d4a70f4b, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7504005670096307569}
@@ -226,9 +227,17 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -1083693627282030595, guid: 96c3536c4ad86aa4fbe0109aa17990ca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1231935762108458984}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 4843985084834002234, guid: 96c3536c4ad86aa4fbe0109aa17990ca, type: 3}
+--- !u!4 &1151145853540467538 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1083693627282030595, guid: 96c3536c4ad86aa4fbe0109aa17990ca, type: 3}
+  m_PrefabInstance: {fileID: 9154766278916734127}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &7504005670096307569 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -7552582706839291426, guid: 96c3536c4ad86aa4fbe0109aa17990ca, type: 3}
