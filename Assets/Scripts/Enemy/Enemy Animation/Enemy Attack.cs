@@ -59,6 +59,8 @@ public class EnemyAttack : MonoBehaviour
 
     private void Awake()
     {
+        target = FindAnyObjectByType<PlayerStats>().transform;
+
         if (hitPoints.Count == 0)
         {
             hitPoints.Add(transform);
@@ -156,7 +158,7 @@ public class EnemyAttack : MonoBehaviour
             }
             else
             {
-                movementBlocker.Block(this);
+                movementBlocker.Unblock(this);
             }
 
         }
@@ -284,6 +286,11 @@ public class EnemyAttack : MonoBehaviour
     /// </summary>
     public void FinishAttack()
     {
+        if (movementBlocker != null)
+        {
+            movementBlocker.Unblock(this);
+        }
+
         if (!IsAttacking)
             return;
 

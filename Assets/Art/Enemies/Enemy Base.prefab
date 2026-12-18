@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 3963005292566235226}
   - component: {fileID: 8196826641940943837}
   - component: {fileID: 4254059566775717376}
+  - component: {fileID: 6569136090662976366}
   m_Layer: 10
   m_Name: Enemy Base
   m_TagString: Untagged
@@ -76,10 +77,12 @@ MonoBehaviour:
   target: {fileID: 0}
   attacks: []
   globalCooldown: 0.5
-  hitPoint: {fileID: 0}
+  hitPoints: []
   targetLayers:
     serializedVersion: 2
     m_Bits: 64
+  movementBlocker: {fileID: 6569136090662976366}
+  prefabSpawnPoint: {fileID: 0}
 --- !u!114 &856363510380023370
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -195,4 +198,17 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 128
   obstacleCheckDistance: 0.3
+  movementBlocker: {fileID: 6569136090662976366}
   rb: {fileID: 8196826641940943837}
+--- !u!114 &6569136090662976366
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8973865953186684837}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f7bf0f137b2d8d4c97d3a4cf1587396, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MovementBlocker
