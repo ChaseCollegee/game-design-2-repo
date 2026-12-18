@@ -8130,6 +8130,8 @@ MonoBehaviour:
   - {fileID: 226437573}
   - {fileID: 525380312}
   - {fileID: 569917156}
+  fullHeart: {fileID: 0}
+  emptyHeart: {fileID: 0}
 --- !u!1 &1696468709
 GameObject:
   m_ObjectHideFlags: 0
@@ -114526,7 +114528,7 @@ MonoBehaviour:
   m_ChildControlHeight: 0
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
-  m_ReverseArrangement: 1
+  m_ReverseArrangement: 0
 --- !u!114 &1847236793
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -116027,6 +116029,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 194457104839633946, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2605834101989022967, guid: 01c9b0e8eafef744dbf13a7afe967099, type: 3}
     - target: {fileID: 410154588354490998, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: m_SortingLayer
       value: 6
@@ -116111,6 +116117,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2779702404943825771, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2605834101989022967, guid: 01c9b0e8eafef744dbf13a7afe967099, type: 3}
     - target: {fileID: 3036589792702171865, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -116187,6 +116197,10 @@ PrefabInstance:
       propertyPath: m_SortingLayerID
       value: -1026088743
       objectReference: {fileID: 0}
+    - target: {fileID: 4102863869759270514, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2605834101989022967, guid: 01c9b0e8eafef744dbf13a7afe967099, type: 3}
     - target: {fileID: 4238129049055494204, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: m_LocalPosition.x
       value: 187.7
@@ -116235,6 +116249,10 @@ PrefabInstance:
       propertyPath: m_SortingLayerID
       value: -1026088743
       objectReference: {fileID: 0}
+    - target: {fileID: 4755480887593455026, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2605834101989022967, guid: 01c9b0e8eafef744dbf13a7afe967099, type: 3}
     - target: {fileID: 4781427865926105452, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -116315,6 +116333,10 @@ PrefabInstance:
       propertyPath: m_SortingLayerID
       value: -1026088743
       objectReference: {fileID: 0}
+    - target: {fileID: 5537268580890699756, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2605834101989022967, guid: 01c9b0e8eafef744dbf13a7afe967099, type: 3}
     - target: {fileID: 5540475547392744538, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -116339,6 +116361,14 @@ PrefabInstance:
       propertyPath: m_SortingLayerID
       value: -1026088743
       objectReference: {fileID: 0}
+    - target: {fileID: 6386382035995169323, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+      propertyPath: fullHeart
+      value: 
+      objectReference: {fileID: 2605834101989022967, guid: 01c9b0e8eafef744dbf13a7afe967099, type: 3}
+    - target: {fileID: 6386382035995169323, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+      propertyPath: emptyHeart
+      value: 
+      objectReference: {fileID: -2476153376652562024, guid: 584709fba6752404fb19eac7dad9e3c9, type: 3}
     - target: {fileID: 6573633799775073936, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -116371,6 +116401,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7097252283466173408, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2605834101989022967, guid: 01c9b0e8eafef744dbf13a7afe967099, type: 3}
     - target: {fileID: 7238865492312339938, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: interactions.Array.size
       value: 2
@@ -116399,6 +116433,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7604692764233435166, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2605834101989022967, guid: 01c9b0e8eafef744dbf13a7afe967099, type: 3}
     - target: {fileID: 7673574596408471450, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -116471,6 +116509,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7907615832923300257, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2605834101989022967, guid: 01c9b0e8eafef744dbf13a7afe967099, type: 3}
     - target: {fileID: 8051214138156648609, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -116487,6 +116529,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8349679949865850790, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2605834101989022967, guid: 01c9b0e8eafef744dbf13a7afe967099, type: 3}
+    - target: {fileID: 8773617275084108924, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2605834101989022967, guid: 01c9b0e8eafef744dbf13a7afe967099, type: 3}
     - target: {fileID: 8930829867371977223, guid: 15542bd65d3507c44aeb6e5348b5328e, type: 3}
       propertyPath: m_SortingLayer
       value: 6
