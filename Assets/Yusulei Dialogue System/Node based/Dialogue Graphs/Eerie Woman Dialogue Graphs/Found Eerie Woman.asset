@@ -32,6 +32,9 @@ MonoBehaviour:
   onExecute:
     m_PersistentCalls:
       m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
   nextNode: {fileID: 0}
 --- !u!114 &-7230178547730124295
 MonoBehaviour:
@@ -55,6 +58,9 @@ MonoBehaviour:
   onExecute:
     m_PersistentCalls:
       m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
   nextNode: {fileID: 4363081364015367002}
 --- !u!114 &-5787630195823524821
 MonoBehaviour:
@@ -76,6 +82,9 @@ MonoBehaviour:
   actorPortraitIndex: 1
   audioClip: {fileID: 0}
   onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
     m_PersistentCalls:
       m_Calls: []
   nextNode: {fileID: 2116029842784313821}
@@ -125,6 +134,9 @@ MonoBehaviour:
   onExecute:
     m_PersistentCalls:
       m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
   nextNode: {fileID: -8092410706023260790}
 --- !u!114 &2116029842784313821
 MonoBehaviour:
@@ -146,6 +158,9 @@ MonoBehaviour:
   actorPortraitIndex: 1
   audioClip: {fileID: 0}
   onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
     m_PersistentCalls:
       m_Calls: []
   nextNode: {fileID: 3588470263935327669}
@@ -171,6 +186,9 @@ MonoBehaviour:
   onExecute:
     m_PersistentCalls:
       m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
   nextNode: {fileID: 985129291834616830}
 --- !u!114 &4363081364015367002
 MonoBehaviour:
@@ -194,6 +212,9 @@ MonoBehaviour:
   onExecute:
     m_PersistentCalls:
       m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
   nextNode: {fileID: 7518905215165273423}
 --- !u!114 &7518905215165273423
 MonoBehaviour:
@@ -209,7 +230,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   guid: afc34fda8bf328d45881e4e5935304e9
   editorPosition: {x: 2293, y: 123}
-  dialogue: You pity the woman and release her. She tumbles on the floor before quickly scrambling up and fleeing the cave.
+  dialogue: You pity the woman and release her. She tumbles on the floor before scrambling up and fleeing the cave.
   dialogueOptions: []
   actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
   actorPortraitIndex: 1
@@ -229,4 +250,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
   nextNode: {fileID: 0}

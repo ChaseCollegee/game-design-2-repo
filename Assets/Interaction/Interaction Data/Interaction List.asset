@@ -12,6 +12,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dcb9aedec9de1474bb516003b1f5d16b, type: 3}
   m_Name: Interaction List
   m_EditorClassIdentifier: Assembly-CSharp::InteractionListSO
-  interactionDataList:
-  - {fileID: 11400000, guid: dc7b9fd76006fcc4f8b9a3ac5158e09d, type: 2}
-  - {fileID: 11400000, guid: 70e1122a565bb18419e75737837ecd68, type: 2}
+  interactionDataDict:
+  - key: Got Dash
+    value: {fileID: 11400000, guid: 871c3c1115379fb4eb0032ff5cfd33ef, type: 2}
+  - key: Got Teleport
+    value: {fileID: 11400000, guid: ac12cfe73f0eff6418be5366bc9d1e7c, type: 2}
+  - key: Got Glide
+    value: {fileID: 11400000, guid: e4e2c27062ee1ab4f85dd558dab1bb30, type: 2}
+  - key: Met Young Man
+    value: {fileID: 11400000, guid: 5d5e6385f21bdc3438a26f76335a89a6, type: 2}
+  - key: Saved Eerie Woman
+    value: {fileID: 11400000, guid: 5bfc8495239af1347a17b12b50a86fd1, type: 2}
+  - key: Eerie Woman Night Dialogue 1
+    value: {fileID: 11400000, guid: 543d206990a4da746b2fe61e388d08d6, type: 2}
+  - key: Met Suspicious Figure
+    value: {fileID: 11400000, guid: 30a1334a79491804e92c70fc66c94f0d, type: 2}
+  - key: Game Started
+    value: {fileID: 11400000, guid: 70e1122a565bb18419e75737837ecd68, type: 2}
+  - key: Beat Game
+    value: {fileID: 11400000, guid: dc7b9fd76006fcc4f8b9a3ac5158e09d, type: 2}

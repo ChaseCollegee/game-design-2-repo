@@ -8638,8 +8638,7 @@ MonoBehaviour:
   Objects: []
   NPCSpawnLocations:
   - {fileID: 2065735836}
-  SpawnedNPCReferences:
-  - {fileID: 0}
+  SpawnedNPCReferences: []
 --- !u!4 &1710539033
 Transform:
   m_ObjectHideFlags: 0
