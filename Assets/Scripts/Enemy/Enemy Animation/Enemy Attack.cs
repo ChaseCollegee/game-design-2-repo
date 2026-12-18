@@ -176,6 +176,13 @@ public class EnemyAttack : MonoBehaviour
         }
 
         Transform origin = prefabSpawnPoint != null ? prefabSpawnPoint : transform;
+
+        int spawnIndex = currentAttack.spawnHitPointIndex;
+        if (spawnIndex >= 0 && spawnIndex < hitPoints.Count && hitPoints[spawnIndex] != null)
+        {
+            origin = hitPoints[spawnIndex];
+        }
+
         Vector3 position = origin.TransformPoint(currentAttack.spawnOffset);
         Transform parent = currentAttack.parentToSpawnPoint ? origin : null;
 

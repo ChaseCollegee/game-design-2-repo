@@ -117089,9 +117089,17 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1544973533577601913, guid: 82cb61e8d238ea243a514429d4a70f4b, type: 3}
+      propertyPath: hitPoints.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1544973533577601913, guid: 82cb61e8d238ea243a514429d4a70f4b, type: 3}
       propertyPath: 'attacks.Array.data[0]'
       value: 
       objectReference: {fileID: 11400000, guid: ae456fa14a9994a4ab7d2c7d305db9f8, type: 2}
+    - target: {fileID: 1544973533577601913, guid: 82cb61e8d238ea243a514429d4a70f4b, type: 3}
+      propertyPath: 'hitPoints.Array.data[0]'
+      value: 
+      objectReference: {fileID: 324855844}
     - target: {fileID: 3963005292566235226, guid: 82cb61e8d238ea243a514429d4a70f4b, type: 3}
       propertyPath: m_Size.x
       value: 7.678667

@@ -18,6 +18,7 @@ public class AttackData : ScriptableObject
     public GameObject spawnPrefab;
     public Vector3 spawnOffset;
     public bool parentToSpawnPoint;
+    public int spawnHitPointIndex;
 
     [Header("Stats")]
     public int damage = 10;
