@@ -1,5 +1,5 @@
 using UnityEngine;
-
+using System.Collections.Generic;
 /// <summary>
 /// One enemy attack's settings. Create via Assets > Create > Enemies > Attack Data.
 /// The same asset can be shared by several enemy types.
@@ -11,8 +11,20 @@ public class AttackData : ScriptableObject
     [Tooltip("Must match this attack's AttackIndex condition in the Animator Controller.")]
     public int animationIndex;
 
+    [Header("Movement")]
+    public bool stopsMovement;
+
+    [Header("Spawn")]
+    public GameObject spawnPrefab;
+    public Vector3 spawnOffset;
+    public bool parentToSpawnPoint;
+
     [Header("Stats")]
     public int damage = 10;
+
+    [Header("Hit Point Indices")]
+    public List<int> hitPointIndices;
+
 
     [Tooltip("How close the target must be before the enemy will start this attack.")]
     [Min(0f)] public float range = 2f;

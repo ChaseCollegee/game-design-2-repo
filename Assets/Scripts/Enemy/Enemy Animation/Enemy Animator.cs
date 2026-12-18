@@ -1,6 +1,5 @@
 using UnityEngine;
 
-// for enemy animations duh
 public class EnemyAnimator : MonoBehaviour
 {
     [Header("References")]

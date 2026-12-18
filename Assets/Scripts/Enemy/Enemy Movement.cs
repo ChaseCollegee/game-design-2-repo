@@ -42,6 +42,9 @@ public class EnemyMovement : MonoBehaviour
     [Tooltip("How far in front of the enemy to look for obstacles.")]
     [SerializeField] private float obstacleCheckDistance = 0.3f;
 
+    [Header("Movement Block")]
+    [SerializeField] private MovementBlocker movementBlocker;
+
     /// <summary>What the enemy is doing right now. Handy for hooking up animations.</summary>
     public State CurrentState { get; private set; } = State.Patrol;
 
@@ -85,6 +88,12 @@ public class EnemyMovement : MonoBehaviour
     {
         UpdateState();
 
+        if (movementBlocker != null && movementBlocker.IsBlocked)
+        {
+            rb.linearVelocity = Vector2.zero;
+            return;
+        }
+
         float moveDirection = 0f;
         float speed = 0f;
 
@@ -120,12 +129,6 @@ public class EnemyMovement : MonoBehaviour
 
     private void UpdateState()
     {
-        if (player == null)
-        {
-            if (CurrentState == State.Chase) CurrentState = State.Return;
-            return;
-        }
-
         float distanceToPlayer = Vector2.Distance(transform.position, player.position);
         float distanceFromHome = Vector2.Distance(transform.position, homePosition);
         bool tooFarFromHome = maxChaseDistanceFromHome > 0f && distanceFromHome > maxChaseDistanceFromHome;

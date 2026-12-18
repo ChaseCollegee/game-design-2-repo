@@ -16,7 +16,7 @@ MonoBehaviour:
   sneakDetectionRange: 0
   patrolSpeed: 2
   patrolWaitTime: 1
-  chaseSpeed: 0
+  chaseSpeed: 2
   detectionRange: 5
   loseRange: 12
   returnSpeed: 1
