@@ -326,6 +326,17 @@
                     "action": "Open Settings",
                     "isComposite": false,
                     "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "b2fe15b0-82d1-4191-a8b2-ede5d9483fed",
+                    "path": "<Keyboard>/tab",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Open Settings",
+                    "isComposite": false,
+                    "isPartOfComposite": false
                 }
             ]
         },
