@@ -820,6 +820,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8519323049977956803, guid: daf242d7a1ef4e346a455dc46f095c58, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -175
+      objectReference: {fileID: 0}
+    - target: {fileID: 8519323049977956803, guid: daf242d7a1ef4e346a455dc46f095c58, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 315
+      objectReference: {fileID: 0}
     - target: {fileID: 8663136510610860303, guid: daf242d7a1ef4e346a455dc46f095c58, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
