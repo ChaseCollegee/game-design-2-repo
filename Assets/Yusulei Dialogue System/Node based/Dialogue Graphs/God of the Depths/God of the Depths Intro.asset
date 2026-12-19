@@ -1,0 +1,837 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8178572307646283392
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: fa5ced04a2759c74fb67ca9efde7fc63
+  editorPosition: {x: 2593, y: 191}
+  dialogue: You make me blush, little thief. It has certainly been some time since I was last praised.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 7899773807345672604}
+--- !u!114 &-7344619931885585241
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 07b17673b5e1161408e51f250887c815
+  editorPosition: {x: 1076, y: 200}
+  dialogue: I felt your presence the moment you stepped inside the chasm. Why, I couldn't help but feel intrigued by you. Tell me, what is it that you seek?
+  dialogueOptions:
+  - optionText: Is this the bottom of the chasm?
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
+    nextNode: {fileID: 2185140733923078405}
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 0}
+--- !u!114 &-7109887150531761871
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: dc425706a62431d4e8bc590d6683e9ee
+  editorPosition: {x: 472, y: 200}
+  dialogue: An ethereal being stands before you, radiating.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 7428772975791409206}
+--- !u!114 &-5567119189860203217
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: d8489189fa1524342b04c0c21b57f326
+  editorPosition: {x: 3237.45, y: 204.00005}
+  dialogue: Farewell, charmer.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 11400000, guid: b5a488f28a592c0429e8b36d6f1bb1ed, type: 2}
+        m_TargetAssemblyTypeName: SceneTransitionSetting, Assembly-CSharp
+        m_MethodName: Go
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  nextNode: {fileID: 0}
+--- !u!114 &-4911989329744526877
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 18fc6a5b0fac1014297460a536d23eeb
+  editorPosition: {x: 2593.0005, y: 408}
+  dialogue: Before the chasm became what it is today, I blessed the people who worshipped me with the devices you call artifacts.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -1214310307058992798}
+--- !u!114 &-4788490661947823125
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 2bd04af4b9af48349abd3c7e41b63d22
+  editorPosition: {x: 2593, y: -25.999996}
+  dialogue: You are like many I have seen. Perhaps you are not such an interesting individual after all.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 7061013662545116212}
+--- !u!114 &-4763797287944381422
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: dec5184aeb5139448ba2da150d180b58
+  editorPosition: {x: 1749, y: 200}
+  dialogue: Now then, I ask once more. What is it that you seek?
+  dialogueOptions:
+  - optionText: Adventure
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
+    nextNode: {fileID: 3042748001196399040}
+  - optionText: Fortune
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
+    nextNode: {fileID: 2276475585214232624}
+  - optionText: To witness you
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
+    nextNode: {fileID: -1091929524174619683}
+  - optionText: Obtain artifacts and become stronger
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
+    nextNode: {fileID: -1003486285359256045}
+  - optionText: Nothing
+    onExecute:
+      m_PersistentCalls:
+        m_Calls: []
+    nextNode: {fileID: 4555663920792698176}
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 0}
+--- !u!114 &-3408191303706975433
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: d6d9ba89c13446449b0dca36e58f09be
+  editorPosition: {x: 4155.1016, y: 651.0001}
+  dialogue: A smile creeps on her face. It's been a long time since she was this amused by anyone. Your being pleases her very much.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 11400000, guid: b5a488f28a592c0429e8b36d6f1bb1ed, type: 2}
+        m_TargetAssemblyTypeName: SceneTransitionSetting, Assembly-CSharp
+        m_MethodName: Go
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  nextNode: {fileID: 0}
+--- !u!114 &-1527569701603772604
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 5678c631219d2694ba9cb3756282f2ff
+  editorPosition: {x: 2592.831, y: -242.99998}
+  dialogue: Then you may find it if you dive deeper into the chasm.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 3576889237523532145}
+--- !u!114 &-1214310307058992798
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: fc490979a8f036546895bb405fe52949
+  editorPosition: {x: 2927, y: 421}
+  dialogue: If it is the strength and power of the artifacts you seek, then you must prove yourself worthy of them by diving deeper down the chasm.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 5222433853525257876}
+--- !u!114 &-1091929524174619683
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 9ceee060cd0659c459fa92c67761aeb2
+  editorPosition: {x: 2257, y: 188}
+  dialogue: To witness me?
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -8178572307646283392}
+--- !u!114 &-1003486285359256045
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: ba5233645a515494baf44c8fe59fe048
+  editorPosition: {x: 2257, y: 392}
+  dialogue: Finding artifacts?
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -4911989329744526877}
+--- !u!114 &-303802073202773379
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: c7368a97f65914e4eadb208fa9dff701
+  editorPosition: {x: 3237, y: 651.0001}
+  dialogue: You stare without saying a word, holding firm to your previous answer.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -268510962567062167}
+--- !u!114 &-268510962567062167
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: c58904bd98adc7047bb73c4439d25c61
+  editorPosition: {x: 3543.9507, y: 651.0001}
+  dialogue: ..........
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 3117930497116559781}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdbcfb4090ef21c49abb826b04611106, type: 3}
+  m_Name: God of the Depths Intro
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueGraph
+  list: {fileID: 11400000, guid: f2006bc77a2ed394f90356070e98eeb8, type: 2}
+  conversationName: God of the Depths Intro
+  entryNode: {fileID: 4588936341878962512}
+  nodes:
+  - {fileID: 4588936341878962512}
+  - {fileID: -7109887150531761871}
+  - {fileID: 7428772975791409206}
+  - {fileID: -7344619931885585241}
+  - {fileID: 2185140733923078405}
+  - {fileID: -4763797287944381422}
+  - {fileID: 3042748001196399040}
+  - {fileID: 2276475585214232624}
+  - {fileID: -1091929524174619683}
+  - {fileID: -1003486285359256045}
+  - {fileID: 4555663920792698176}
+  - {fileID: -1527569701603772604}
+  - {fileID: 3576889237523532145}
+  - {fileID: -4788490661947823125}
+  - {fileID: 7061013662545116212}
+  - {fileID: -8178572307646283392}
+  - {fileID: 7899773807345672604}
+  - {fileID: -5567119189860203217}
+  - {fileID: -4911989329744526877}
+  - {fileID: -1214310307058992798}
+  - {fileID: 5222433853525257876}
+  - {fileID: 5894194218237994264}
+  - {fileID: 1944397200830291489}
+  - {fileID: -303802073202773379}
+  - {fileID: -268510962567062167}
+  - {fileID: 3117930497116559781}
+  - {fileID: -3408191303706975433}
+--- !u!114 &1944397200830291489
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 088b7407d42adbb4a8ff3aeaa13d564d
+  editorPosition: {x: 2927.0005, y: 651.0001}
+  dialogue: Nothing, you say? I see through you. You wish for something. Say it, and I will grant it for you.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -303802073202773379}
+--- !u!114 &2185140733923078405
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: ceaaf7d06ea20524bae6c3eb081ad2db
+  editorPosition: {x: 1426, y: 200}
+  dialogue: 'Far from it, little thief. Right now, you speak to a fragment of my true self. '
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -4763797287944381422}
+--- !u!114 &2276475585214232624
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 2c0d3b76e9296544aabeae3988c391ec
+  editorPosition: {x: 2257, y: -39}
+  dialogue: Fortune?
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -4788490661947823125}
+--- !u!114 &3042748001196399040
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 0c8a8bdcbb54e8e4e86ae1f191762836
+  editorPosition: {x: 2257, y: -243}
+  dialogue: Adventure?
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -1527569701603772604}
+--- !u!114 &3117930497116559781
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 99f2e91c207977847aa892043e5a80a7
+  editorPosition: {x: 3852.8508, y: 651.0001}
+  dialogue: I do hope to see you again some day, little thief.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -3408191303706975433}
+--- !u!114 &3576889237523532145
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 758e562a579e9d0409380a463cd5e378
+  editorPosition: {x: 2927.479, y: -242.99995}
+  dialogue: Should we meet again, I will reward you greatly.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 11400000, guid: b5a488f28a592c0429e8b36d6f1bb1ed, type: 2}
+        m_TargetAssemblyTypeName: SceneTransitionSetting, Assembly-CSharp
+        m_MethodName: Go
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  nextNode: {fileID: 0}
+--- !u!114 &4555663920792698176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: ad61c4efe280db3478386f0c31e8c39c
+  editorPosition: {x: 2257, y: 596}
+  dialogue: The God of the Depths chuckles.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 5894194218237994264}
+--- !u!114 &4588936341878962512
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 3e7993e0f9804ad4584268f168d9865f
+  editorPosition: {x: 158, y: 200}
+  dialogue: Well come, and well met, little thief.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -7109887150531761871}
+--- !u!114 &5222433853525257876
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: ab63c93932176c446911d5347841127c
+  editorPosition: {x: 3237, y: 434}
+  dialogue: Though... I wonder if you'll make it out alive to show off your new toys.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 11400000, guid: b5a488f28a592c0429e8b36d6f1bb1ed, type: 2}
+        m_TargetAssemblyTypeName: SceneTransitionSetting, Assembly-CSharp
+        m_MethodName: Go
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  nextNode: {fileID: 0}
+--- !u!114 &5894194218237994264
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: c7b3978f82d54b74ab1c3740b1454f22
+  editorPosition: {x: 2593.0005, y: 638.0001}
+  dialogue: Yes, this is a first.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: 1944397200830291489}
+--- !u!114 &7061013662545116212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 56442e1ccf59a4f469f52d8fcaa175fa
+  editorPosition: {x: 2927.0005, y: -13.000011}
+  dialogue: Begone.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 11400000, guid: b5a488f28a592c0429e8b36d6f1bb1ed, type: 2}
+        m_TargetAssemblyTypeName: SceneTransitionSetting, Assembly-CSharp
+        m_MethodName: Go
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  nextNode: {fileID: 0}
+--- !u!114 &7428772975791409206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: 695494126c4e5494ebe873023a665f48
+  editorPosition: {x: 770, y: 200}
+  dialogue: I am formerly known as the God of the Depths. Now, I am nothing more than a woman incapable of death.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -7344619931885585241}
+--- !u!114 &7899773807345672604
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5043b357fd5fa6458389d262f54158f, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
+  guid: e219a1af333c0a84fb4e8360f3a6ce56
+  editorPosition: {x: 2927, y: 204}
+  dialogue: I am pleased with your answer, though I admit it is not one I haven't heard before.
+  dialogueOptions: []
+  actor: {fileID: 11400000, guid: 0ccc2a46c0550d4439e4d8bcaf11aa7f, type: 2}
+  actorPortraitIndex: 0
+  audioClip: {fileID: 0}
+  onExecute:
+    m_PersistentCalls:
+      m_Calls: []
+  onLeaveNode:
+    m_PersistentCalls:
+      m_Calls: []
+  nextNode: {fileID: -5567119189860203217}
