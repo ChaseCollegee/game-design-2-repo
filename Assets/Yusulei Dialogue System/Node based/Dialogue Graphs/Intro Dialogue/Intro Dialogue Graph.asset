@@ -208,7 +208,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   guid: 873a46bf78baf924190d8717aef90652
   editorPosition: {x: 1117, y: 120}
-  dialogue: '"The God of the Depths is the only man worth worshipping. He has brought our long desired salvation."'
+  dialogue: '"The God of the Depths is the only being worth worshipping. They have brought our long desired salvation."'
   dialogueOptions: []
   actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
   actorPortraitIndex: 0
@@ -324,7 +324,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   guid: 9b7379a0099dc7946aa8c810146e07a3
   editorPosition: {x: 1757.1504, y: 120.00003}
-  dialogue: '"The God of the Depths? It''s a name you''ve never heard of before. Who were those people he served?"'
+  dialogue: The God of the Depths? It's a name you've never heard of before. Who were those people he served?
   dialogueOptions: []
   actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
   actorPortraitIndex: 0
@@ -486,7 +486,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueNode
   guid: 29e0a8b78b4cec04d8a69feb4be522fe
   editorPosition: {x: 802, y: 120}
-  dialogue: '"The God of the Depths is a magnanimous being. He once cured my sick child. I begged to repay him in some way, but he dismissed me."'
+  dialogue: '"The God of the Depths is a magnanimous being. They once cured my sick child. I begged to repay them in some way, but they dismissed me."'
   dialogueOptions: []
   actor: {fileID: 11400000, guid: b30b33f9ccd4d7d408dc533b32b0bb5c, type: 2}
   actorPortraitIndex: 0
